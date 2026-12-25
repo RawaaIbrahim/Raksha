@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0e0d0b"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ركشة (نسخة تجربة)</title>
+<meta name="claude:search" content="A Sudanese trivia road-trip game in Arabic, played solo or as a race between two to four teams on one phone. A decorated rickshaw drives through fifteen Sudanese stops answering questions on Kush and Nubian history, proverbs, slang, weddings, music, football, Khartoum life and food. It has a tea-glass timer, petrol cans for lives, a number-plate score, steal chances for teams and lifelines like ask grandma and the family WhatsApp group. Calm sand-studio style with an animated black-and-yellow rickshaw and rotating rickshaw-talk stickers.">
+
+<link href="fonts.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe2c9,#1c1510);--bg2:light-dark(#e3cfab,#2a2018);--ink:light-dark(#2a1a0e,#f4e9d6);--paper:light-dark(#fffaf1,#2c2219);--line:light-dark(#d9c29a,#4a3a2a);--mag:light-dark(#b8432c,#e2674f);--saf:#f2c200;--grn:light-dark(#2f7d4f,#5fcf8f);--red:light-dark(#b8432c,#e2674f);--tq:light-dark(#2f6f8f,#6fb3d6);--onc:#fffaf1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,var(--bg),var(--bg2)) fixed;color:var(--ink);font:17px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip}
+.disp,h1,h2{font-family:Lalezar,Tajawal,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--saf);outline-offset:3px}
+.weave{height:10px;background:repeating-linear-gradient(90deg,#111 0 18px,var(--saf) 18px 36px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;background:#1d140b;color:#fffaf1;border:0;border-radius:14px;padding:8px 28px;font:25px Lalezar,Tajawal,sans-serif;box-shadow:0 8px 18px rgba(42,26,14,.25);text-decoration:none;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(2px);box-shadow:0 3px 8px rgba(42,26,14,.25)}
+.btn.alt{background:var(--saf);color:#1d140b}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="rk" viewBox="0 0 140 90">
+<ellipse cx="70" cy="86" rx="62" ry="3" fill="#000" opacity=".18"/>
+<path d="M12 50 H104 L124 50 Q134 52 134 62 L130 72 H10 Q6 72 6 67 V55 Q6 50 12 50Z" fill="var(--rk,#1c1c1c)" stroke="#111" stroke-width="2"/>
+<path d="M104 50 L124 50 Q134 52 134 62 L130 72 H114 Q112 59 104 55Z" fill="#f2c200" stroke="#111" stroke-width="2"/>
+<rect x="8" y="22" width="64" height="30" rx="3" fill="var(--rk,#1c1c1c)" stroke="#111" stroke-width="2"/>
+<path d="M18 27 H64 Q67 27 67 30 V47 H18Z" fill="#3a3a3a"/>
+<path d="M22 36 H60 V45 H22Z" fill="#6b4a2b"/>
+<path d="M72 22 H98 L104 50 H72Z" fill="#2a2a2a"/>
+<path d="M98 22 H121 L116 49 H104Z" fill="#cfe8f5" stroke="#111" stroke-width="2"/>
+<path d="M101 25 L106 46" stroke="#fff" stroke-width="2" opacity=".7"/>
+<path d="M8 22 Q10 9 28 8 H106 Q118 8 122 18 L123 23 H8Z" fill="#1c1c1c" stroke="#111" stroke-width="2"/>
+<path d="M100 8 H106 Q118 8 122 18 L123 23 H100Z" fill="#f2c200" stroke="#111" stroke-width="2"/>
+<circle cx="86" cy="36" r="6" fill="#4a3426"/><path d="M80 50 Q80 41 86 41 Q93 41 93 50Z" fill="#e8e1d0"/>
+<path d="M92 44 L101 40" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="13" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><circle cx="20" cy="27" r="2.6" fill="#e0256f" stroke="#111" stroke-width=".8"/><circle cx="27" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><circle cx="34" cy="27" r="2.6" fill="#e0256f" stroke="#111" stroke-width=".8"/><circle cx="41" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><circle cx="48" cy="27" r="2.6" fill="#e0256f" stroke="#111" stroke-width=".8"/><circle cx="55" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><circle cx="62" cy="27" r="2.6" fill="#e0256f" stroke="#111" stroke-width=".8"/><circle cx="69" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><circle cx="76" cy="27" r="2.6" fill="#e0256f" stroke="#111" stroke-width=".8"/><circle cx="83" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><circle cx="90" cy="27" r="2.6" fill="#e0256f" stroke="#111" stroke-width=".8"/><circle cx="97" cy="28.5" r="2.6" fill="#ffc42e" stroke="#111" stroke-width=".8"/><g transform="translate(20 56)"><circle r="4.5" fill="#e0256f"/><circle cx="6" cy="0" r="3" fill="#ffc42e"/><circle cx="-6" cy="0" r="3" fill="#ffc42e"/><circle r="2" fill="#fff6e6"/></g><path d="M62 56 q4 -6 8 0 q4 6 8 0" stroke="#3ddc97" stroke-width="2" fill="none"/><circle cx="129" cy="58" r="3.5" fill="#fffbe0" stroke="#111" stroke-width="1.5"/>
+<rect x="6" y="58" width="12" height="4" fill="#d22"/>
+<text transform="translate(88 0) scale(-1 1)" x="46" y="66" font-size="9" fill="#fff6e6" text-anchor="middle" font-family="Lalezar,sans-serif">ماشي</text>
+<path d="M100 72 Q100 60 113 60 Q126 60 126 72" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="32" cy="74" r="12" fill="#111"/><circle cx="32" cy="74" r="6" fill="#c9c9c9"/><circle cx="32" cy="74" r="2" fill="#111"/>
+<circle cx="113" cy="75" r="10" fill="#111"/><circle cx="113" cy="75" r="5" fill="#c9c9c9"/><circle cx="113" cy="75" r="1.8" fill="#111"/>
+</symbol>
+</defs></svg>
+
+<style>
+header{text-align:center;padding:26px 16px 10px}
+header h1{font-size:clamp(56px,14vw,104px);color:var(--ink)}
+header h1 span{display:inline-block;width:.42em;height:.42em;background:var(--saf);border-radius:50%;margin-inline-start:.08em;vertical-align:.1em}
+header p{display:inline-block;margin:10px 0 0;font-weight:800;background:#1d140b;color:var(--saf);padding:4px 16px;border-radius:999px;transform:rotate(-1.5deg)}
+.top-bar{max-width:860px;margin:4px auto 0;padding:0 16px;display:flex;justify-content:space-between;gap:10px}
+.pill{background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:999px;min-height:44px;padding:4px 16px;font-weight:800}
+</style>
+<div class="weave"></div>
+<header>
+<h1>ركشة<span></span></h1>
+<p>رحلة أسئلة من الخرطوم لحدي بيت حبوبة</p>
+</header>
+<div class="top-bar"><button class="pill" id="mute" aria-pressed="false">الصوت: شغال</button><button class="pill" id="home" hidden>القائمة</button></div>
+
+<style>
+main{max-width:860px;margin:14px auto 0;padding:0 16px 36px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 50px rgba(60,40,15,.18);overflow:hidden}
+.stage{position:relative;aspect-ratio:4/5;max-height:600px;width:100%;overflow:hidden;background:#141210}
+.wtitle{position:absolute;inset-inline:0;top:3%;text-align:center;z-index:2;font:clamp(64px,15vw,96px)/1 "Aref Ruqaa",serif;font-weight:700;color:#f2c200;text-shadow:3px 3px 0 #c8301e}
+.w{position:absolute;z-index:1;white-space:nowrap;line-height:1.1}
+.w.die{padding:3px 12px;border:3px solid #fff;border-radius:10px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.ruq{font-family:"Aref Ruqaa",serif;font-weight:700}.kufi{font-family:"Reem Kufi",sans-serif;font-weight:700}.rak{font-family:Rakkas,serif}.jom{font-family:Jomhuria,serif;line-height:.8}.lem{font-family:Lemonada,sans-serif;font-weight:700}.lal{font-family:Lalezar,sans-serif}
+.w1{top:6%;right:4%;font-size:clamp(28px,6vw,40px);transform:rotate(-5deg);color:#f2c200;text-shadow:2px 2px 0 #c8301e}
+.w2{top:7%;left:4%;font-size:clamp(40px,9vw,60px);transform:rotate(4deg);color:#fff;text-shadow:3px 3px 0 #ff3d8b}
+.w3{top:19%;right:34%;font-size:clamp(17px,3.6vw,22px);transform:rotate(3deg);background:#f2c200;color:#141210}
+.w4{top:25%;right:3%;font-size:clamp(17px,3.6vw,22px);transform:rotate(-4deg);background:#ff3d8b;color:#fff}
+.w5{top:29%;left:3%;font-size:clamp(20px,4.4vw,28px);transform:rotate(-3deg);color:#7fd7ff}
+.w6{top:36%;right:28%;font-size:clamp(18px,4vw,24px);transform:rotate(2deg);color:#f2c200}
+.w7{top:40%;right:2%;font-size:clamp(34px,7vw,48px);transform:rotate(5deg);color:#fff;text-shadow:2px 2px 0 #2a7de1}
+.w8{top:43%;left:2%;font-size:clamp(16px,3.4vw,20px);transform:rotate(6deg);background:#fff;color:#141210}
+.w11{top:1%;left:50%;translate:-50% 0;font-size:clamp(16px,3.6vw,22px);transform:rotate(2deg);color:#ff3d8b}
+.w10{top:14%;left:50%;translate:-50% 0;font-size:clamp(15px,3.2vw,19px);transform:rotate(-3deg);background:#2a7de1;color:#fff}
+.w9{top:20%;left:8%;font-size:clamp(16px,3.4vw,20px);transform:rotate(-6deg);background:#18a957;color:#fff}
+.stage .floor{position:absolute;inset:auto 0 0 0;height:22%;background:linear-gradient(#26211b,#1a1612)}
+.stage .shade{position:absolute;left:18%;right:18%;bottom:5%;height:7%;background:radial-gradient(rgba(0,0,0,.5),transparent 70%)}
+.stage .hero{position:absolute;z-index:3;width:min(80%,460px);left:50%;transform:translateX(-50%);bottom:4%}
+.stk{position:absolute;z-index:2;font:clamp(15px,3.4vw,22px) Lalezar,sans-serif;padding:4px 14px;border-radius:8px;box-shadow:0 6px 14px rgba(42,26,14,.2);white-space:nowrap;animation:pop .5s backwards}
+.stk:nth-child(1){top:10%;right:5%;background:var(--red);color:#fffaf1;transform:rotate(6deg)}
+.stk:nth-child(2){top:22%;left:5%;background:var(--saf);color:#1d140b;transform:rotate(-7deg);animation-delay:.15s}
+.stk:nth-child(3){top:46%;right:7%;background:#1d140b;color:var(--saf);transform:rotate(-4deg);animation-delay:.3s}
+.stk:nth-child(4){top:52%;left:7%;background:var(--paper);color:var(--ink);border:2px solid var(--ink);transform:rotate(5deg);animation-delay:.45s}
+@keyframes pop{from{opacity:0;scale:.6}}
+.bob{animation:bob .55s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-3px)}}
+.sway{transform-origin:top;animation:sway 1.8s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.intro{padding:24px clamp(16px,4vw,34px) 30px;text-align:center}
+.intro p{max-width:58ch;margin:0 auto 18px;font-size:18px}
+.rules{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 24px;padding:0;list-style:none}
+.rules li{border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:800;font-size:15px;background:transparent;color:var(--ink)}
+
+
+.acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.best{font-size:15px;margin-top:16px;font-weight:700}
+.lvh{margin:2px 0 4px;font-size:40px}.lvsub{margin:0 0 14px;color:#d9d3c7}
+.lvgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.lv{position:relative;border:0;border-radius:18px;padding:12px 6px 10px;background:#1e1b17;color:#fff;font:inherit;cursor:pointer;box-shadow:0 0 0 2px #35312b;min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.lv b{font:400 30px/1 Lalezar,Tajawal,sans-serif;color:#f2c200}.lv span{font-size:13px;font-weight:800}.lv i{font-style:normal;font-size:14px;letter-spacing:1px;color:#5a544b}.lv i em{font-style:normal;color:#f2c200}
+.lv.cur{box-shadow:0 0 0 3px #f2c200;background:#2a2418}.lv.cur::after{content:'إنت هنا';position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#f2c200;color:#141210;font-size:11px;font-weight:800;padding:1px 8px;border-radius:999px}
+.lv:disabled{cursor:default;opacity:.45}.lv:disabled b{color:#8a8378}
+.lv.home b{color:#ff3d8b}
+.lvstars{font-size:44px;letter-spacing:6px;margin:4px 0 2px;color:#5a544b}.lvstars em{font-style:normal;color:#f2c200;text-shadow:0 0 18px rgba(242,194,0,.5)}
+.gwash{margin:12px 0 4px;text-align:center}.dbar{display:flex;align-items:center;gap:10px;font-weight:800;font-size:14px;justify-content:center}.dbar i{flex:0 1 160px;height:10px;border-radius:99px;background:#2a2620;overflow:hidden}.dbar b{display:block;height:100%;background:linear-gradient(90deg,#c48a4c,#7d5f3c)}
+.tool{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:38px;pointer-events:none;z-index:3;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}.scr{margin:0 0 8px;font-weight:800;color:#7fd7ff}
+.btn.wash{background:#7fd7ff;color:#141210;margin-top:10px}.clean{margin:8px 0 0;font-weight:800;color:#7dff9e}
+.cued{background:#1e1b17;border-radius:16px;padding:12px;margin:-4px 0 14px;display:grid;gap:10px}.cued label{font-weight:800;font-size:14px}.cued input{font:700 18px Tajawal,sans-serif;padding:10px 12px;border-radius:12px;border:2px solid #35312b;background:#0e0d0b;color:#fff;width:100%}
+.cuf,.cuc{display:flex;flex-wrap:wrap;gap:6px}.cuf .pill.on{background:#f2c200;color:#141210}.sw2{width:36px;height:36px;border-radius:50%;border:0;cursor:pointer}.sw2.on{outline:3px solid #fff;outline-offset:2px}
+.cupv{margin:0;font-size:30px;text-align:center;min-height:44px}.emb{font-size:20px}
+.bigplay{display:block;width:100%;font-size:30px;padding:14px 18px 10px;margin:14px 0 12px;line-height:1.1}.bigplay small{display:block;font:700 14px Tajawal,sans-serif;opacity:.85;margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid2 .btn{width:100%;margin:0;font-size:20px;padding:12px 8px 8px}
+.more{margin:14px 0 4px;text-align:center}.more summary{cursor:pointer;font-weight:800;color:#d9d3c7;list-style:none;padding:8px;border-radius:12px;background:#1e1b17}.more summary::-webkit-details-marker{display:none}.more summary::after{content:' ▾'}.more[open] summary::after{content:' ▴'}.more p{font-size:14px;color:#b9b2a5}
+</style>
+<main>
+<section class="box" id="s-start">
+<div class="stage" role="img" aria-label="ركشة سودة وصفرا قدام حيطة عبارات سودانية">
+<div class="floor"></div><div class="shade"></div>
+<div class="stks" id="stk0" hidden></div>
+<span class="w ruq w1">ملكة جانسي</span>
+<span class="w jom w2">ابقو الصمود</span>
+<span class="w die kufi w3">كم المشوار؟</span>
+<span class="w die lal w4">المعقول بس</span>
+<span class="w kufi w5">ما شاء الله</span>
+<span class="w rak w6">عين الحسود فيها عود</span>
+<span class="w jom w7">ماشي؟</span>
+<span class="w die lem w8">على جنب يا حاج</span>
+<span class="w die lal w9">نزلني هنا</span>
+<span class="w die kufi w10">قدمني بس راس الشارع</span>
+<span class="w lem w11">نفسي أقطع الكبري</span>
+<img class="hero" src="img/rk-drive.gif" alt="">
+</div>
+<div class="intro">
+<p>اركب ولف السودان: 20 مرحلة من شوارع الخرطوم لحدي بيت حبوبة.</p>
+<button class="btn bigplay" id="play1">يلا اركب<small id="play1s">المرحلة 1</small></button>
+<div class="grid2"><button class="btn drv" id="drivego">🛺 سوق الركشة</button><button class="btn gar" id="garage">ركشتي</button><button class="btn alt" id="daily">رحلة اليوم</button><button class="btn alt" id="solo">خريطة المراحل</button></div>
+<details class="more"><summary>العب مع ناسك</summary><p>جمع ناسك في فرق وخلوا الركشات تتسابق على موبايل واحد، أو شغلوها في التلفزيون.</p><div class="acts"><button class="btn alt" id="teams">تحدي الفرق</button><button class="btn alt" id="tvmode">وضع التلفزيون</button></div></details>
+<p class="best" id="dinfo"></p>
+
+<p class="best" id="best0"></p>
+</div>
+</section>
+
+<style>
+.setup{padding:24px clamp(16px,4vw,34px) 30px}
+.setup h2{font-size:clamp(36px,8vw,54px);margin-bottom:8px}
+.setup p{margin:0 0 16px}
+.cnt{display:flex;gap:10px;margin-bottom:18px}
+.cnt button{min-width:64px;min-height:50px;border:2px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:26px Lalezar,sans-serif}
+.cnt button[aria-pressed=true]{background:#1d140b;color:var(--saf);border-color:#1d140b}
+.tlist{display:grid;gap:10px;margin-bottom:22px}
+.trow{display:flex;align-items:center;gap:10px}
+.trow i{flex:none;width:40px;height:40px;border-radius:50%;border:3px solid var(--paper);box-shadow:0 0 0 2px var(--line)}
+.trow input{flex:1;min-height:50px;font-size:16px;font-weight:800;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--paper);color:var(--ink)}
+.how{font-size:15px;font-weight:600;background:color-mix(in srgb,var(--saf) 18%,transparent);padding:10px 14px;border-radius:12px}
+</style>
+<style>
+.btn.gar{background:#7fd7ff;color:#141210}
+.garage{padding:24px clamp(16px,4vw,34px) 30px;text-align:center}
+.garage h2{font:clamp(44px,10vw,64px)/1 "Aref Ruqaa",serif;font-weight:700;color:#f2c200;text-shadow:3px 3px 0 #e0301e;margin:0 0 8px}
+.garage .gsub{margin:0 0 14px;font-weight:700}
+.gname{display:flex;flex-direction:column;gap:6px;max-width:360px;margin:16px auto 8px;font-weight:800;text-align:start}
+.gname input{min-height:48px;font-size:16px;font-weight:800;border:2px solid #35312b;border-radius:12px;padding:8px 12px;background:#24201b;color:#f4efe4}
+.ghint{font-size:14px;margin:8px 0 12px}
+.gitems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin-bottom:20px}
+.gi{min-height:64px;border-radius:14px;border:2px solid #35312b;background:#24201b;color:#f4efe4;font-size:22px;padding:8px 10px;line-height:1.15}
+.gi small{display:block;font:700 12px Tajawal,sans-serif;margin-top:4px;opacity:.8}
+.gi[aria-pressed=true]{background:#f2c200;color:#141210;border-color:#fff}
+.gi:disabled{opacity:.4;cursor:default}
+.myrk{max-width:460px;margin:0 auto}
+.myname{font:28px "Aref Ruqaa",serif;font-weight:700;color:#f2c200;margin:0 0 4px}
+.myrk-in{position:relative;container-type:inline-size}
+.myrk-in img{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
+.slots{position:absolute;inset:0}
+.slot{position:absolute;transform:translate(-50%,-50%) rotate(-2deg);text-align:center;line-height:1.05;white-space:normal}
+.slot.s0{left:16%;top:57%;width:26cqw;font-size:4.6cqw}
+.slot.s1{left:16%;top:30%;width:19cqw;font-size:3.6cqw}
+.slot.s2{left:80%;top:60%;width:14cqw;font-size:3.2cqw;transform:translate(-50%,-50%) rotate(3deg)}
+.slot.jom{font-size:6.4cqw;line-height:.8}.slot.s1.jom{font-size:5cqw}.slot.s2.jom{font-size:4.6cqw}
+#endrk{margin:0 auto 12px;max-width:340px}
+#endrk .myname{font-size:22px}
+.marks{display:flex;gap:6px;justify-content:center;margin:0 0 16px}
+.marks i{width:26px;height:26px;border-radius:6px;background:#35312b}
+.marks i.y{background:#f2c200}
+.unl{font-weight:800;color:#f2c200;margin:0 0 16px}
+.coin{color:#f2c200;font-weight:800}
+.btn.drv{background:#18a957;color:#fff}
+.g3d{position:relative;width:100%;aspect-ratio:4/3;max-height:420px;border-radius:20px;overflow:hidden;background:radial-gradient(90% 70% at 50% 35%,#2b2620,#0e0d0b);box-shadow:0 0 0 2px #35312b}
+.g3d canvas{display:block;width:100%!important;height:100%!important;touch-action:none}
+.g3dl{position:absolute;inset:0;display:grid;place-items:center;margin:0;font-weight:800}
+.g3tip{position:absolute;inset-inline:0;bottom:6px;margin:0;font-size:12px;font-weight:700;opacity:.6;pointer-events:none}
+.g3c{display:flex;gap:10px;justify-content:center;margin:10px 0 0}
+.g3c .pill[aria-pressed=true]{background:#18a957;color:#fff}
+.gcat{font:24px Lalezar,sans-serif;color:#f2c200;margin:18px 0 8px;text-align:start}
+.gi .sw{display:block;height:10px;border-radius:5px;margin:0 0 6px}
+.myrk-in{cursor:pointer}
+.ly{position:absolute;display:block;pointer-events:none}
+.ly.smask{inset:0;-webkit-mask:url(img/rk-side.webp) 0 0/100% 100% no-repeat;mask:url(img/rk-side.webp) 0 0/100% 100% no-repeat;z-index:2}
+.ly.stripe{height:3.4%}.ly.sa{left:2.5%;width:28%;top:44.8%;transform:rotate(-.6deg)}.ly.sb{left:71%;width:18%;top:42.8%;transform:rotate(1deg)}
+.myrk-in img{position:relative;z-index:1}
+.ly.led{left:2%;right:2%;top:82%;height:18%;z-index:0;background:radial-gradient(ellipse at 50% 45%,#fff 0,var(--lc) 14%,var(--lc) 32%,transparent 70%);filter:blur(3px) saturate(1.4);animation:glow2 1.4s ease-in-out infinite alternate}
+@keyframes glow2{from{opacity:1}to{opacity:.7}}
+.ly.tas,.slots{z-index:3}
+@keyframes glow{to{opacity:.45}}
+.ly.tas{left:6%;width:66%;top:23.5%;height:5%;display:flex;justify-content:space-between}
+.ly.tas b{width:2.2%;aspect-ratio:1/1.6;border-radius:40% 40% 50% 50%;transform-origin:top;animation:jig 1.6s ease-in-out infinite alternate}
+.ly.tas b:nth-child(2n){animation-delay:.4s}
+@keyframes jig{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+</style>
+<section class="box" id="s-garage" hidden>
+<div class="garage">
+<h2>ركشتي</h2>
+<p class="gsub" id="gsub"></p>
+<div id="gview"></div>
+<label class="gname">اسم ركشتك<input id="gname" maxlength="16" placeholder="مثلاً: الأميرة"></label>
+<p class="ghint">لف ركشتك بإصبعك، واضغط «سوق» عشان تشوفها ماشية.</p>
+<p><button class="btn drv" id="gdrive">🛺 سوق ركشتك في الخرطوم</button></p>
+<p><button class="pill" id="gunlock">افتح كل حاجة (للتجربة بس)</button></p>
+<div id="gitems"></div>
+<div class="acts"><button class="btn alt" id="gback">رجوع</button></div>
+</div>
+</section>
+<style>
+.btn.tvgo{background:#7fd7ff;color:#141210}
+body:has(#s-tv:not([hidden])) main{max-width:1500px}
+body:has(#s-tv:not([hidden])) header,body:has(#s-tv:not([hidden])) footer,body:has(#s-tv:not([hidden])) #mute{display:none}
+.tvbox{padding:0;min-height:80vh;display:flex;flex-direction:column}
+.tvtop{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;padding:14px;background:#000}
+.tvt{flex:1 1 140px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;border-radius:14px;background:var(--c);color:#fff;font:clamp(20px,2.6vw,36px) Lalezar,sans-serif}
+.tvt em{font-style:normal;font-size:1.3em}
+.tvt.lead{box-shadow:0 0 0 4px #f2c200}
+#tvfs{flex:none;background:#1b1916;color:#f4efe4;border:2px solid #35312b;border-radius:12px;padding:0 14px;font-weight:800;min-height:44px}
+.tvmain{flex:1;padding:clamp(16px,3vw,40px);text-align:center;display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,2vh,24px)}
+.tvkick{margin:0;font-weight:800;color:#f2c200;font-size:clamp(16px,1.8vw,26px)}
+.tvq{margin:0;font:clamp(34px,5.6vw,88px)/1.15 Lalezar,sans-serif;color:#fff}
+.tvans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(10px,1.5vw,20px)}
+.tva{display:flex;align-items:center;gap:14px;padding:clamp(10px,1.6vw,22px);border-radius:18px;background:#24201b;border:3px solid #35312b;font:clamp(22px,3vw,48px) Lalezar,sans-serif;color:#f4efe4;text-align:start;transition:opacity .3s,transform .3s}
+.tva i{flex:none;width:1.5em;height:1.5em;border-radius:50%;display:grid;place-items:center;font-style:normal;color:#141210}
+.tva:nth-child(1) i{background:#f2c200}.tva:nth-child(2) i{background:#ff3d8b;color:#fff}.tva:nth-child(3) i{background:#7fd7ff}.tva:nth-child(4) i{background:#18a957;color:#fff}
+.tva.ok{background:#18a957;border-color:#fff;color:#fff;transform:scale(1.03)}
+.tva.dim{opacity:.3}
+.tvfact{margin:0;min-height:1.5em;font-weight:700;font-size:clamp(16px,1.8vw,28px);color:#f4efe4}
+.tvbar{height:14px;background:#35312b}
+.tvbar i{display:block;height:100%;width:100%;background:#f2c200;transition:width .1s linear}
+.tvhost{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:14px;background:#000}
+.tvh{font-weight:800;color:#f4efe4;font-size:clamp(15px,1.6vw,22px)}
+.tvb{min-height:56px;padding:6px 20px;border-radius:14px;border:3px solid #fff;background:var(--c,#f2c200);color:#fff;font:clamp(20px,2.2vw,30px) Lalezar,sans-serif;cursor:pointer}
+.tvb small{font:800 12px Tajawal,sans-serif;opacity:.8;margin-inline-start:6px}
+.tvb.ghost{background:#1b1916;border-color:#35312b;color:#f4efe4}
+.tvb.next{background:#f2c200;color:#141210}
+.tvrank{display:grid;gap:12px;max-width:700px;margin:0 auto;padding:0;list-style:none}
+.tvrank li{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;border-radius:16px;background:var(--c);color:#fff;font:clamp(24px,3vw,44px) Lalezar,sans-serif}
+</style>
+<style>
+.pax{display:flex;align-items:center;gap:12px;max-width:460px;margin:14px auto 0;text-align:start}
+.pax svg{flex:none;width:72px;height:72px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+.bub{position:relative;background:#f4efe4;color:#141210;border-radius:16px;padding:10px 14px}
+.bub::before{content:"";position:absolute;inset-inline-start:-8px;top:24px;border:8px solid transparent;border-inline-end-color:#f4efe4;border-inline-start:0}
+.bub b{display:block;font:20px Lalezar,sans-serif;color:#c8301e}
+.bub p{margin:2px 0 0;font-weight:700;font-size:16px}
+.fb .by{margin:-2px 0 6px;font-weight:800;opacity:.75}
+.fb .by::before{content:"— "}
+</style>
+<style>
+.minil{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:12px 0 0}
+.mini{text-align:center;padding:6px 0}
+.mini .pax{margin:6px auto 16px}
+.trip{display:flex;align-items:center;justify-content:center;gap:10px;font:clamp(20px,5vw,28px) Lalezar,sans-serif;margin:4px 0 2px}
+.trip span{background:#24201b;border:2px solid #35312b;border-radius:10px;padding:2px 12px}
+.trip i{flex:0 1 60px;height:4px;background:repeating-linear-gradient(to left,#f2c200 0 8px,transparent 8px 14px);position:relative}
+.trip i::after{content:"";position:absolute;left:-6px;top:-5px;border:7px solid transparent;border-right-color:#f2c200;border-left:0}
+.tcat{margin:0 0 6px;font-weight:800;color:#f2c200}
+.guide{font-size:13px;font-weight:700;margin:8px 0 0;opacity:.75}
+.price{display:flex;align-items:center;justify-content:center;gap:18px;margin:8px 0 16px}
+.price div{min-width:130px}
+.price b{display:block;font:64px/1 Lalezar,sans-serif;color:#f2c200}
+.price span{font-weight:800}
+.pb2{width:64px;height:64px;border-radius:50%;border:3px solid #fff;background:#24201b;color:#f4efe4;font:36px/1 Lalezar,sans-serif}
+.mini .hint{font-size:14px;font-weight:700;opacity:.85;margin:12px 0 0}
+.mres{font-size:clamp(40px,10vw,64px);color:#f2c200;margin:8px 0}
+.mini .btn{margin-top:8px}
+.tfq{min-height:3.2em;display:flex;align-items:center;justify-content:center}
+.tfb{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tfb .btn{min-height:76px;font-size:32px}
+.btn.tft{background:#18a957}.btn.tff{background:#e0301e}
+.tfbar{height:10px;border-radius:5px;background:#35312b;overflow:hidden;margin:0 0 16px}
+.tfbar i{display:block;height:100%;background:#f2c200}
+</style>
+<section class="box tvbox" id="s-tv" hidden>
+<div class="tvtop"><div id="tvscore" style="display:contents"></div><button id="tvfs">شاشة كاملة</button></div>
+<div class="tvmain"><p class="tvkick" id="tvkick"></p><h2 class="tvq" id="tvq"></h2><div class="tvans" id="tvans"></div><p class="tvfact" id="tvfact"></p></div>
+<div class="tvbar"><i id="tvtime"></i></div>
+<div class="tvhost" id="tvhost"></div>
+</section>
+<section class="box" id="s-setup" hidden>
+<div class="setup">
+<h2>تحدي الفرق</h2>
+<p>كم فريق حيلعب؟</p>
+<div class="cnt" id="cnt"><button data-n="2" aria-pressed="true">2</button><button data-n="3" aria-pressed="false">3</button><button data-n="4" aria-pressed="false">4</button></div>
+<div class="tlist">
+<div class="trow" id="tr0"><i style="background:#1f5fae"></i><input id="tn0" maxlength="20" aria-label="اسم الفريق الأول"></div>
+<div class="trow" id="tr1"><i style="background:#0b7a3b"></i><input id="tn1" maxlength="20" aria-label="اسم الفريق التاني"></div>
+<div class="trow" id="tr2"><i style="background:#c8291f"></i><input id="tn2" maxlength="20" aria-label="اسم الفريق التالت"></div>
+<div class="trow" id="tr3"><i style="background:#e07a10"></i><input id="tn3" maxlength="20" aria-label="اسم الفريق الرابع"></div>
+</div>
+<p class="how">في كل محطة كل فريق بياخد سؤال. لو غلطتوا، الفريق الجاي عندو 10 ثواني يسرق الإجابة بنص النقاط. الركشة بتتقدم مع كل إجابة صاح، والأول في النقاط بيكسب.</p>
+<div class="acts"><button class="btn" id="tstart">يلا نتسابق</button><button class="btn tvgo" id="tvstart">شغلها على التلفزيون</button><button class="btn alt" id="back">رجوع</button></div>
+</div>
+</section>
+
+<style>
+.hud{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(14px,3vw,24px);background:#1d140b;color:#fffaf1}
+.fuel{display:flex;align-items:center;gap:8px;font-weight:800}
+.fuel span{display:flex;gap:5px}
+.fuel i{width:20px;height:25px;border:3px solid #fffaf1;border-radius:5px 5px 4px 4px;position:relative}
+.fuel i.on{background:var(--saf)}
+.fuel i::before{content:"";position:absolute;top:-7px;inset-inline-start:2px;width:7px;height:5px;border:3px solid #fffaf1;border-bottom:0;border-radius:3px 3px 0 0}
+.who{font:22px Lalezar,sans-serif;padding:4px 14px;border-radius:10px;border:3px solid #fffaf1;color:#fff}
+.plate{display:flex;flex-direction:column;align-items:center;background:var(--saf);color:#1d140b;border:2px solid #1d140b;outline:2px solid var(--saf);border-radius:8px;padding:0 14px 2px;line-height:1}
+.plate small{font:800 11px Tajawal,sans-serif;background:#1d140b;color:var(--saf);padding:1px 8px;border-radius:0 0 6px 6px;margin-bottom:2px}
+.plate span{font:28px Lalezar,sans-serif;letter-spacing:1px}
+.streak{font-weight:800;color:var(--saf)}
+.timer{display:flex;align-items:center;gap:6px;font:28px Lalezar,sans-serif}
+.timer.low{color:#ff6b5e;animation:pulse .5s infinite alternate}
+@keyframes pulse{to{transform:scale(1.08)}}
+#board{background:linear-gradient(light-dark(#efe2c9,#2a2018),light-dark(#e2cba3,#241b13));border-bottom:1px solid var(--line)}
+.route{position:relative;height:92px;margin:4px clamp(22px,4vw,34px) 0}
+.route::before{content:"";position:absolute;inset-inline:0;top:60px;height:8px;border-radius:4px;background:#3a2c1f}
+.route::after{content:"";position:absolute;inset-inline:0;top:63px;height:2px;background:repeating-linear-gradient(to left,var(--saf) 0 10px,transparent 10px 18px)}
+.stop{position:absolute;top:54px;transform:translateX(50%);display:flex;flex-direction:column;align-items:center;width:84px;z-index:1}
+.stop i{width:20px;height:20px;border-radius:50%;border:3px solid #1d140b;background:#fffaf1}
+.stop.done i{background:var(--grn)}
+.stop.now i{background:var(--mag);box-shadow:0 0 0 5px color-mix(in srgb,var(--mag) 35%,transparent)}
+.stop b{display:none;font-size:13px;font-weight:800;white-space:nowrap;margin-top:2px}
+.stop.now b,.stop.home b{display:block}
+.rkm{position:absolute;top:0;width:76px;height:50px;transform:translateX(50%);transition:inset-inline-start 1s cubic-bezier(.5,1.5,.45,1);z-index:2}
+.rkm img{display:block;width:100%;height:100%;object-fit:contain}
+.lane .rkm img{filter:drop-shadow(2px 0 0 var(--rk)) drop-shadow(-2px 0 0 var(--rk)) drop-shadow(0 2px 0 var(--rk)) drop-shadow(0 -2px 0 var(--rk))}
+.lanes{display:grid;gap:4px;padding:10px clamp(14px,3vw,24px) 8px}
+.lane{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr) 3.4em;align-items:end;gap:8px;font-weight:800;font-size:14px;padding:2px 8px;border-radius:10px}
+.lane.act{background:color-mix(in srgb,var(--mag) 18%,transparent)}
+.lane b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trk{position:relative;height:44px;border-bottom:5px solid #1d140b}
+.trk::after{content:"";position:absolute;inset-inline-end:0;bottom:0;width:24px;height:24px;background:var(--mag);border:2px solid #1d140b;clip-path:polygon(50% 0,100% 45%,88% 45%,88% 100%,12% 100%,12% 45%,0 45%)}
+.trk .rkm{top:2px;width:58px;height:38px;transform:none}
+.lane em{font-style:normal;font:22px Lalezar,sans-serif;text-align:end}
+@media(max-width:560px){.stop b{font-size:12px}.rkm{width:58px;height:38px;top:14px}}
+</style>
+<section class="box" id="s-play" hidden>
+<div class="hud">
+<div id="who"></div>
+<div class="streak" id="streak"></div>
+<div class="timer" id="timer"><svg width="30" height="42" viewBox="0 0 40 56" aria-hidden="true"><defs><clipPath id="gl"><path d="M6 4 H34 L30 52 H10Z"/></clipPath></defs><rect id="tea" x="0" y="4" width="40" height="56" fill="#c4521c" clip-path="url(#gl)"/><path d="M6 4 H34 L30 52 H10Z" fill="none" stroke="#fffaf1" stroke-width="3.5" stroke-linejoin="round"/></svg><span id="secs">20</span></div>
+<div class="plate"><small id="slab">النقاط</small><span id="score">0</span></div>
+</div>
+<div id="board"></div>
+
+<style>
+.card{padding:20px clamp(14px,4vw,34px) 26px}
+.card.shk{animation:shk .4s}
+@keyframes shk{25%{transform:translateX(8px)}50%{transform:translateX(-8px)}75%{transform:translateX(4px)}}
+.kick{display:inline-block;margin:0 0 12px;font-weight:800;font-size:14px;background:#1d140b;color:var(--saf);border:0;border-radius:8px;padding:2px 12px;transform:rotate(-1.5deg)}
+.q{font-size:clamp(28px,5.4vw,40px);margin:0 0 20px}
+.qimg{display:block;width:100%;max-height:320px;object-fit:cover;border-radius:18px;margin:0 0 16px;box-shadow:0 14px 30px rgba(60,40,15,.2)}
+.ans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.a{position:relative;overflow:hidden;text-align:start;min-height:60px;padding:12px 16px;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-inline-start:8px solid var(--c,var(--saf));border-radius:14px;box-shadow:0 6px 14px rgba(60,40,15,.08);font-weight:800;font-size:18px;transition:transform .1s}
+.ans .a:nth-child(2){--c:#1d140b}.ans .a:nth-child(3){--c:var(--red)}.ans .a:nth-child(4){--c:var(--line)}
+.a:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(60,40,15,.14)}
+.a:disabled{cursor:default}
+.a.ok{background:var(--grn);color:#fff;--c:#1d140b}
+.a.no{background:var(--red);color:#fff;--c:#1d140b}
+.a span,.a em{position:relative}
+.pb{position:absolute;inset-block:0;inset-inline-start:0;width:var(--w);background:color-mix(in srgb,var(--tq) 28%,transparent)}
+.a em{float:inline-end;font-style:normal;font-size:15px}
+.msg{margin:18px 0 0;padding:10px 14px;border:3px dashed var(--tq);border-radius:12px;font-weight:700}
+.fb{margin-top:20px;padding:16px 18px;border:2px solid var(--line);border-radius:18px}
+.fb.good{background:color-mix(in srgb,var(--grn) 18%,var(--paper))}
+.fb.bad{background:color-mix(in srgb,var(--red) 16%,var(--paper))}
+.fb .big{font-size:34px}
+.fb p{margin:6px 0}
+.fb .btn{margin-top:10px}
+.city{text-align:center;padding:14px 0 6px}
+.city{position:relative}.city h2{display:inline-block;font-size:clamp(52px,12vw,90px);padding:6px 22px}
+.city .stk{top:4%;right:4%;left:auto;background:var(--red);color:#fffaf1;transform:rotate(8deg)}
+.city .tag{display:inline-block;background:var(--saf);color:#1d140b;border-radius:8px;padding:2px 16px;font-weight:800;margin:10px 0 4px}
+.city p{margin:6px 0}
+.city .kick{transform:rotate(2deg)}
+.city .btn{margin-top:16px}
+.city .drive{display:block;width:min(240px,62%);height:auto;margin:0 auto 4px}
+[hidden]{display:none!important}
+.turn h2{font-size:clamp(40px,9vw,64px)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;padding:0 clamp(14px,4vw,34px) 24px}
+.life{display:flex;align-items:center;gap:10px;min-height:62px;padding:8px 12px;background:var(--saf);color:#1d140b;border:0;border-radius:16px;box-shadow:0 6px 14px rgba(60,40,15,.15);text-align:start;line-height:1.2}
+.life:nth-child(2){background:#e9dcc4}.life:nth-child(3){background:#f2b8a6}
+.life svg{flex:none;width:42px;height:42px}
+.life b{display:block;font:20px Lalezar,sans-serif}
+.life small{font-weight:700;font-size:13px}
+.life:disabled{opacity:.35;box-shadow:none;transform:translate(4px,4px);cursor:default}
+.zag{position:fixed;inset-inline:0;top:38%;text-align:center;font-size:clamp(44px,11vw,80px);color:var(--saf);-webkit-text-stroke:2px #1d140b;text-shadow:0 8px 20px rgba(0,0,0,.25);pointer-events:none;animation:zag 1.5s ease-out forwards;z-index:9}
+@keyframes zag{0%{opacity:0;transform:scale(.5) rotate(-6deg)}20%{opacity:1;transform:scale(1.1) rotate(2deg)}100%{opacity:0;transform:translateY(-120px) scale(1)}}
+</style>
+<div class="card" id="card"></div>
+<div class="tools" id="tools">
+<button class="life" id="lh"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 46 Q6 22 24 20 Q42 22 42 46Z" fill="#e0256f" stroke="#1d140b" stroke-width="2.5"/><path d="M10 26 Q24 2 38 26 Q36 30 24 30 Q12 30 10 26Z" fill="#fffaf1" stroke="#1d140b" stroke-width="2.5"/><circle cx="24" cy="24" r="8" fill="#7a4a2e" stroke="#1d140b" stroke-width="2"/><path d="M18 22 h4 M26 22 h4" stroke="#fffaf1" stroke-width="2"/><path d="M21 27 q3 2 6 0" stroke="#1d140b" stroke-width="1.6" fill="none"/></svg><span><b>اسأل حبوبة</b><small>بتشيل ليك إجابتين غلط</small></span></button>
+<button class="life" id="lw"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8 H40 Q44 8 44 12 V30 Q44 34 40 34 H20 L10 42 V34 H8 Q4 34 4 30 V12 Q4 8 8 8Z" fill="#fffaf1" stroke="#1d140b" stroke-width="2.5"/><rect x="11" y="15" width="18" height="3" rx="1.5" fill="#11855a"/><rect x="11" y="21" width="26" height="3" rx="1.5" fill="#1d140b"/><rect x="11" y="27" width="12" height="3" rx="1.5" fill="#e0256f"/></svg><span><b>قروب الواتساب</b><small>الأهل بيصوتوا… بس ما مضمونين</small></span></button>
+<button class="life" id="lj"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 v6" stroke="#1d140b" stroke-width="3" stroke-linecap="round"/><path d="M20 10 H28 L27 20 H21Z" fill="#7a3b1c" stroke="#1d140b" stroke-width="2.5"/><circle cx="24" cy="32" r="13" fill="#7a3b1c" stroke="#1d140b" stroke-width="2.5"/><path d="M35 28 Q44 22 46 12" fill="none" stroke="#1d140b" stroke-width="3" stroke-linecap="round"/><path d="M14 32 q10 5 20 0" stroke="#ffc42e" stroke-width="2.5" fill="none"/></svg><span><b>جبنة بريك</b><small>فنجان قهوة والزمن يرجع</small></span></button>
+</div>
+</section>
+
+<style>
+.end{padding:28px clamp(16px,4vw,34px) 32px;text-align:center}
+.end .where{display:inline-block;font-weight:800;margin:0 0 12px;background:#1d140b;color:var(--saf);padding:3px 14px;border-radius:8px}
+.end h2{font-size:clamp(46px,11vw,84px)}
+.end .sub{font-size:19px;font-weight:700;margin:12px 0 20px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 auto 24px;max-width:540px}
+.stats div{border:0;border-radius:14px;padding:8px 4px;background:var(--saf);color:#1d140b}
+.stats div:nth-child(2){background:#1d140b;color:var(--saf)}.stats div:nth-child(3){background:#e9dcc4}
+.stats b{display:block;font:36px Lalezar,sans-serif;line-height:1.1}
+.stats span{font-size:14px;font-weight:800}
+.rank{display:grid;gap:10px;max-width:540px;margin:0 auto 24px;padding:0;list-style:none}
+.rank li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;align-items:center;gap:10px;text-align:start;border:2px solid var(--line);border-radius:14px;padding:8px 14px;background:var(--paper);color:var(--ink);font-weight:800}
+.rank li:first-child{background:var(--saf);color:#1d140b;border-color:var(--saf)}
+.rank li i{width:30px;height:30px;border-radius:50%;border:3px solid #1d140b;font:18px Lalezar,sans-serif;font-style:normal;display:grid;place-items:center;color:#fff}
+.rank li em{font:26px Lalezar,sans-serif;font-style:normal}
+.rank li small{display:block;font-weight:500;font-size:13px}
+.endrk{display:block;width:min(340px,78%);height:auto;margin:0 auto 14px;filter:drop-shadow(0 14px 14px rgba(60,40,15,.25))}
+.copied{min-height:24px;font-weight:700;margin-top:12px}
+</style>
+<section class="box" id="s-levels" hidden>
+<p class="kick">لعب فردي</p>
+<h2 class="lvh disp">المراحل</h2>
+<p class="lvsub" id="lvsub"></p>
+<div class="lvgrid" id="lvgrid"></div>
+<div class="acts"><button class="btn alt" id="lvback">رجوع</button><button class="btn alt" id="lvfull">الرحلة كاملة مرة وحدة</button></div>
+</section>
+<section class="box" id="s-end" hidden>
+<div class="end">
+<div id="endrk"></div>
+<p class="where" id="where"></p>
+<h2 id="title"></h2>
+<p class="sub" id="sub"></p>
+<div id="res"></div>
+<div class="acts"><button class="btn" id="lnext" hidden>المرحلة الجاية ◀</button>
+<button class="btn" id="story">صورة للستوري</button>
+<a class="btn" id="wa" href="#" target="_blank" rel="noopener">شارك في الواتساب</a>
+<button class="btn alt" id="copy">انسخ النتيجة</button>
+<button class="btn alt" id="again">العب تاني</button><button class="btn alt" id="lmap" hidden>خريطة المراحل</button>
+</div>
+<p class="copied" id="copied" aria-live="polite"></p>
+</div>
+</section>
+</main>
+
+<style>
+footer{text-align:center;font-size:14px;padding:0 16px 20px;font-weight:700}
+</style>
+<style>
+/* ثيم أسود كامل */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0e0d0b;--bg2:#161411;--ink:#f4efe4;--paper:#1b1916;--line:#35312b;--mag:#ff3d8b;--red:#e0301e;--grn:#18a957;--tq:#7fd7ff}
+body{background:#0e0d0b;color:#f4efe4}
+.box{border-color:#000;box-shadow:0 0 0 3px #f2c200,0 24px 50px rgba(0,0,0,.5)}
+.btn{background:#ff3d8b;color:#fff;border:3px solid #fff;box-shadow:0 4px 0 rgba(0,0,0,.5)}
+.btn.alt{background:#f2c200;color:#141210}
+header h1{color:#f2c200;font-family:"Aref Ruqaa",serif;font-weight:700;text-shadow:3px 3px 0 #e0301e}
+header h1 span{background:#ff3d8b}
+header p{background:#f2c200;color:#141210}
+.pill{background:#1b1916;color:#f4efe4;border-color:#35312b}
+.intro p,.best{color:#f4efe4}
+.rules li{border-color:#35312b;color:#f4efe4}
+.hud{background:#000}
+#board{background:#141210;border-color:#35312b}
+.route::before{background:#35312b}
+.stop i{background:#1b1916;border-color:#f4efe4}
+.stop.done i{background:#f2c200}
+.kick{background:#f2c200;color:#141210}
+.q{color:#f4efe4}
+.a{background:#24201b;color:#f4efe4;border-color:#35312b}
+.ans .a:nth-child(1){--c:#f2c200}.ans .a:nth-child(2){--c:#ff3d8b}.ans .a:nth-child(3){--c:#7fd7ff}.ans .a:nth-child(4){--c:#18a957}
+.a.ok{background:#18a957;color:#fff}.a.no{background:#e0301e;color:#fff}
+.life:nth-child(1){background:#f2c200;color:#141210}.life:nth-child(2){background:#18a957;color:#fff}.life:nth-child(3){background:#ff3d8b;color:#fff}
+.city h2{font-family:Jomhuria,serif;font-weight:400;line-height:.85;font-size:clamp(90px,22vw,140px);color:#f4efe4;text-shadow:4px 4px 0 #ff3d8b}
+.city .tag{background:#f2c200;color:#141210;font-family:"Aref Ruqaa",serif;font-weight:700;font-size:20px}
+.end h2,.setup h2{color:#f4efe4;text-shadow:4px 4px 0 #ff3d8b}
+.end .where{background:#f2c200;color:#141210}
+.stats div{background:#f2c200;color:#141210}.stats div:nth-child(2){background:#ff3d8b;color:#fff}.stats div:nth-child(3){background:#18a957;color:#fff}
+.rank li{background:#24201b;color:#f4efe4;border-color:#35312b}.rank li:first-child{background:#f2c200;color:#141210;border-color:#f2c200}
+.cnt button,.trow input{background:#24201b;color:#f4efe4;border-color:#35312b}
+.cnt button[aria-pressed=true]{background:#ff3d8b;color:#fff;border-color:#fff}
+.how{background:#24201b}
+.msg{border-color:#7fd7ff}
+.fb{border-color:#35312b}.fb.good{background:color-mix(in srgb,#18a957 22%,#1b1916)}.fb.bad{background:color-mix(in srgb,#e0301e 20%,#1b1916)}
+footer{color:#bdb5a6}
+</style>
+<style>
+#cmodal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}
+#cmodal[hidden]{display:none!important}
+#cm-img{max-height:70vh;max-width:100%;border-radius:16px;box-shadow:0 0 0 3px #f2c200;background:#141210;min-height:200px;aspect-ratio:9/16}
+#cm-msg{color:#f4efe4;font-weight:800;text-align:center;margin:0;min-height:24px}
+#cmodal .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+</style>
+<div id="cmodal" hidden role="dialog" aria-label="صورة النتيجة"><img id="cm-img" alt="صورة نتيجتك في ركشة"><p id="cm-msg" aria-live="polite"></p><div class="row"><button class="btn" id="cm-save" hidden>حفظ الصورة</button><button class="btn alt" id="cm-close">قفل</button></div></div>
+<footer>الأسئلة نسخة أولى للتجربة.</footer>
+<div class="weave"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+/* كل سؤال: [السؤال، الصاح، غلط، غلط، غلط، معلومة، صورة اختيارية] */
+const STOPS=[{"c":"الخرطوم","t":"حياة الخرطوم","n":"الخرطوم: مواصلات وأسواق وقعدات","q":[["أكبر محطة مواصلات في الخرطوم كانت شنو؟","جاكسون","صينية بري","الكلاكلة اللفة","الجريف","الكماسرة في جاكسون بينادوا: عربي عربي عربي!"],["المنطقة دي اسمها شنو؟","أتني","شمبات","شارع النيل","جامعة الخرطوم","أتني في وسط الخرطوم، ملتقى الشفيفين والشفيفات والرسامين.","img/atni.webp"],["الكمساري هو منو؟","الزول البيلم الأجرة في الحافلة","سواق الحافلة","صاحب الدكان","عسكري المرور","الكمساري بيحفظ كل محطة وكل فكة."],["الأمجاد في المواصلات هي شنو؟","عربية تاكسي صغيرة","بص سفري","ركشة","قطر","الأمجاد أسرع من الحافلة وأرخص من التاكسي."],["سوق ليبيا في ياتو مدينة؟","أم درمان","بحري","الخرطوم","مدني","من أكبر الأسواق في السودان، تلقى فيهو أي حاجة."],["جزيرة توتي وين بالضبط؟","في ملتقى النيل الأزرق والأبيض","في نص النيل الأبيض جنوب جبل أولياء","في نهر عطبرة","في نهر النيل شمال شمبات","توتي في المقرن، وأهلها بيقولوا ليها جزيرة الخرطوم."],["جامعة الخرطوم اسمها القديم كان شنو؟","كلية غردون التذكارية","كلية فكتوريا","المعهد العلمي","كلية بخت الرضا","اتأسست كلية غردون سنة 1902 وبقت جامعة الخرطوم بعد الاستقلال."],["القصر الجمهوري في الخرطوم مطل على ياتو نيل؟","النيل الأزرق","النيل الأبيض","نهر النيل","نهر عطبرة","القصر في شارع النيل على ضفة النيل الأزرق."],["الخرطوم اتأسست كمدينة في أيام ياتو حكم؟","الحكم التركي المصري","السلطنة الزرقاء","المهدية","الحكم الإنجليزي المصري","الأتراك عملوها معسكر في عشرينات القرن التسعتاشر وبقت عاصمتهم."],["منو الحاكم الإنجليزي الاتكتل في الخرطوم سنة 1885؟","غردون","كتشنر","هكس باشا","ونجت","قوات المهدي دخلت الخرطوم سنة 1885 وغردون اتكتل في السراية."],["شوارع منطقة العمارات في الخرطوم بتتسمى كيف؟","بالأرقام","بأسماء الأشجار","بالحروف","بأسماء المدن","شارع 1 لحدي شارع 61، وكل الناس بتوصف بيهم."]]},{"c":"بحري","t":"فن وتريند","n":"بحري: غنا وتريندات","q":[["فنان أغنية شمس المزاد منو؟","محمود عبدالعزيز","جمال فرفور","الكاشف","طه سليمان","محمود عبدالعزيز من أكتر الفنانين المحبوبين عند الشباب."],["منو القال قوموا حتو الغبار؟","عشة الجبل","مودة الحنينة","محمد الأمين","حسين الصادق","مقطع اشتهر شديد في السوشيال ميديا."],["الحوت لقب منو؟","محمود عبدالعزيز","محمد وردي","طه سليمان","الجابري","معجبينو لحدي هسه بيسموا نفسهم الحواته."],["حلفاية الملوك في ياتو مدينة؟","بحري","أم درمان","كسلا","الدامر","من أقدم مناطق بحري، واسمها من أيام العبدلاب."],["شمبات في ياتو مدينة؟","بحري","أم درمان","الخرطوم","مدني","فيها كلية الزراعة بتاعة جامعة الخرطوم."],["أغاني البنات بتتغنى غالباً بشنو؟","الدلوكة","العود","الكمان","الأورغن","الدلوكة والشتم والتصفيق، وخلاص الحفلة قامت."],["الطمبور آلة مشهورة عند منو؟","الشايقية في الشمال","الفور في الغرب","ناس الجزيرة","ناس النيل الأزرق","الطمبور آلة وترية، وصوتها مربوط بغنا الشمال."],["أغنية «الطير المهاجر» لمنو؟","محمد وردي","عثمان حسين","عبد الكريم الكابلي","أحمد المصطفى","الطير المهاجر من كلام صلاح أحمد إبراهيم وغناها وردي."],["صلاح أحمد إبراهيم ومحجوب شريف وهاشم صديق، ديل كانو شنو؟","شعراء","لعيبة كورة","ممثلين","رسامين","ديل من أشهر الشعراء السودانيين، وكتير من أغاني الفنانين من كلامهم."],["المنطقة الصناعية الكبيرة في العاصمة كانت في ياتو مدينة؟","بحري","أم درمان","الخرطوم","سوبا","المنطقة الصناعية بحري كانت قلب المصانع في العاصمة."],["فرقة البلابل كانت مكونة من منو؟","تلاتة أخوات","تلاتة أخوان","أربعة صاحبات","زوج وزوجتو","البلابل تلاتة أخوات غنن من السبعينات وبقن من أشهر الفرق."]]},{"c":"أم درمان","t":"فن وكورة","n":"العاصمة الوطنية: غنا وكورة","q":[["أغنية عزة في هواك لمنو؟","خليل فرح","محمد وردي","عثمان حسين","عبد الكريم الكابلي","عزة في الأغنية رمز للسودان، وكانت أغنية وطنية أيام الاستعمار."],["السودان فاز بكأس الأمم الأفريقية سنة كم؟","1970","1957","1963","1976","فاز بيها في الخرطوم، وكان هو البلد المستضيف."],["أول كأس أمم أفريقية اتلعبت وين؟","الخرطوم","القاهرة","أديس أبابا","أكرا","سنة 1957، وكان فيها تلاتة منتخبات بس: السودان ومصر وإثيوبيا."],["ألوان نادي الهلال؟","أزرق وأبيض","أحمر وأصفر","أخضر وأبيض","أسود وأبيض","الأحمر والأصفر ألوان المريخ، والأزرق للهلال."],["منو صممت أول علم للسودان بعد الاستقلال؟","السريرة مكي الصوفي","خالدة زاهر","مهيرة بت عبود","حواء الطقطاقة","العلم الأول كان أزرق وأصفر وأخضر، واتغير بالعلم الحالي سنة 1970."],["الخرطوم وبحري وأم درمان بيقولوا ليها شنو؟","العاصمة المثلثة","العاصمة الكبرى","مدن المقرن","الجزيرة","وفي نص التلاتة جزيرة توتي."],["ياتو فنان غنى سيد الاسم؟","الجابري","العطبراوي","محمد وردي","شرحبيل","من أشهر أغاني أحمد الجابري العاطفية."],["ملعب الهلال بيسموهو شنو؟","الجوهرة الزرقاء","القلعة الحمراء","ستاد الخرطوم","الملعب الأخضر","والقلعة الحمراء ده ملعب المريخ."],["بيت الخليفة في أم درمان بقى شنو هسه؟","متحف","مدرسة","سوق","مستشفى","البيت بقى متحف لتاريخ المهدية."],["منو أول روائية سودانية؟","ملكة الدار","ليلى أبو العلا","استيلا قايتانو","بثينة خضر مكي","ملكة الدار محمد كتبت رواية الفراغ العريض، والناس بيعتبروها أول روائية سودانية."],["عقد الجلاد هي شنو؟","فرقة غنائية سودانية","عقد دهب للعروس","رقصة شعبية","سوق في أم درمان","عقد الجلاد فرقة بدأت في الثمانينات، واشتهرت بالغنا الجماعي."],["عربات مريم الشجاعة كانت شنو؟","تاكسي","بصات سفرية","عربات كارو","عربات إسعاف","اسمها بقى جزء من ذاكرة مواصلات أم درمان."],["إذاعة أم درمان كانت بتبدا بياتو جملة؟","هنا أم درمان","هنا الخرطوم","صباح الخير يا سودان","من قلب السودان","«هنا أم درمان» جملة حافظنها أجيال كاملة."],["ألوان نادي المريخ؟","أحمر وأصفر","أزرق وأبيض","أخضر وأبيض","أسود وأبيض","المريخ أحمر وأصفر، والهلال أزرق وأبيض."],["الطوابي في أم درمان كانت شنو؟","حصون دفاعية أيام المهدية","أسواق قديمة","مدارس خلاوي","آبار موية","الطوابي اتبنت على النيل عشان تحمي أم درمان."]]},{"c":"عطبرة","t":"كلام سوداني","n":"مدينة الحديد والنار: كلام ولاد البلد","q":[["كتاحة يعني شنو؟","عاصفة ترابية","مطرة شديدة","حر شديد","برد قارس","الكتاحة بتقفل السما بالتراب وتلقاهو في سنونك."],["كلمة عفارم أصلها من ياتو لغة؟","التركية","الإنجليزية","الفرنسية","النوبية","جات من التركية aferin يعني برافو، من أيام التركية السابقة."],["تر لغادي يعني شنو؟","أبعد شوية لي هناك","تعال جنبي","أقيف هنا","أمشي معاي","بتسمعها كتير في الركشة والحافلة لمن المحل يضيق."],["العنقريب هو شنو؟","سرير خشب منسوج بالحبال","برش من السعف","كنبة خشب","سرير حديد","العنقريب ما بيغيب من حوش بيت سوداني."],["البوري في الشارع هو شنو؟","بوق العربية","صفارة العسكري","ماسورة العادم","نور العربية","أضرب بوري قبل ما تدخل الشارع."],["إنت مكنة يعني شنو؟","إنت شاطر وجامد","إنت تعبان","إنت بطيء","إنت كضاب","أحسن مدحة ممكن تسمعها من سوداني."],["أصبر كدي يعني شنو؟","أصبر شوية","أصبر لبكرة","ما تصبر","أصبر براك","كدي كلمة صغيرة بس ما بيقولها غير السودانيين."],["بطل النقة يعني شنو؟","بطل الشكية والتذمر","بطل الأكل","بطل النوم","بطل الجري","النقة هي الشكية الما بتنتهي."],["ماشي البلد في السودان غالباً معناها شنو؟","ماشي منطقة أهلك الأصلية","ماشي السوق","ماشي المطار","ماشي الخرطوم","حتى لو ساكن في الخرطوم، البلد هي قريتك ومنطقة أهلك."],["الدغش يعني شنو؟","أول الصباح قبل ما الدنيا تنور","الضهر الحار","المغربية","نص الليل","«قمنا من الدغش» يعني صحينا بدري شديد."],["«جيت ساي» يعني شنو؟","جيت بدون سبب، بس كدا","جيت بسرعة","جيت متأخر","جيت براي","ساي يعني ساكت، بدون سبب معين."]]},{"c":"ود مدني","t":"أعراس وتقاليد","n":"ود مدني: عرس على الأصول","q":[["قولة الخير هي شنو؟","أول خطوة لطلب يد العروس","ليلة الحنة","يوم العقد","يوم السفر","بعدها بتجي الشيلة والعقد والحنة والجرتق."],["الحريرة في الجرتق هي شنو؟","خيط حرير أحمر بيتربط للعرسان","خيط دهب بيتلبس في الرقبة","حرير أخضر بيلبسو العريس","شال أحمر للعروس","بيربطوها في اليد أو الجبهة، والناس بيقولوا بتحمي العرسان."],["الدخان للعروس بيتعمل بخشب شنو؟","الطلح","الصندل","الزيتون","النخيل","خشب الطلح بيدي ريحة ولون مميزين."],["الصبحية هي شنو؟","قعدة الصباح البعد العرس","فطور رمضان","صلاة الصبح","أول يوم شغل","الأهل والصاحبات بيجوا يباركوا ويونسوا."],["السيرة في العرس هي شنو؟","موكب العريس لبيت العروس","أكل يوم العقد","فستان العروس","قصة العرسان","السيرة بتمشي بالغنا والزغاريد لحدي بيت العروس."],["الدلوكة هي شنو؟","طبل فخار لأغاني البنات","طبل نحاس للمديح","صفارة خشب","آلة وترية","الدلوكة ما بتغيب من ليلة حنة."],["يعني شنو جورسيه؟","الشعر الأسود البيتحط في الجدلة","حنة سودا للرجلين","توب حرير للعروس","عطر بخور للعرسان","الجورسيه بيطول الجدلة ويخليها أتخن."],["القون في رقيص العروس يعني شنو؟","العروس وقعت والعريس ما مسكها","العريس رقص مع العروس","العروس رقصت براها","العريس مسكها قبل ما تقع","لحظة القون بتخلي الحفلة كلها تضحك وتصفق."],["حسب الحكاية القديمة، العمة السودانية طويلة عشان ممكن تبقى شنو؟","الكفن","خيمة","حبل للبير","مصلاية","زمان كانوا بيقولوا العمة الطويلة بتنفع كفن لو الزول مات في السفر."],["ود مدني عاصمة ياتو ولاية؟","الجزيرة","سنار","النيل الأزرق","القضارف","ود مدني عاصمة ولاية الجزيرة."],["ود مدني على ياتو نيل؟","النيل الأزرق","النيل الأبيض","نهر عطبرة","نهر النيل","ود مدني على ضفة النيل الأزرق."],["الدلكة هي شنو؟","عجينة بتدلك بيها العروس جلدها","رقصة للعريس","أكلة للصبحية","هدية من أهل العريس","الدلكة من تجهيز العروس مع الدخان والحنة."]]},{"c":"النيل الأبيض","t":"الدويم وكوستي","n":"على النيل الأبيض: بخت الرضا وكنانة","q":[["وين كانت بتتعمل المناهج التعليمية في السودان؟","بخت الرضا","كوستي","القطينة","ربك","معهد بخت الرضا في الدويم اتأسس سنة 1934، وطلع منو أجيال من المعلمين والكتب المدرسية."],["خزان جبل أولياء على ياتو نيل؟","النيل الأبيض","النيل الأزرق","نهر النيل","نهر عطبرة","الخزان جنوب الخرطوم، والصيادين حولو كتار."],["مصنع سكر كنانة في ياتو ولاية؟","النيل الأبيض","الجزيرة","سنار","الخرطوم","كنانة من أكبر مصانع السكر في المنطقة."],["عاصمة ولاية النيل الأبيض؟","ربك","كوستي","الدويم","القطينة","ربك وكوستي قراب من بعض، الاتنين على النيل الأبيض."],["كوستي كانت مشهورة بشنو؟","ميناء نهري للبواخر الماشة جنوب","مطار دولي","ميناء على البحر","سوق الدهب","البواخر من كوستي كانت بتطلع للجنوب في رحلة بتاخد أيام."],["النيل الأبيض بيطلع من ياتو بحيرة؟","بحيرة فيكتوريا","بحيرة تانا","بحيرة ناصر","بحيرة تشاد","الأبيض من بحيرة فيكتوريا، والأزرق من بحيرة تانا في إثيوبيا."],["معهد بخت الرضا قريب من ياتو مدينة؟","الدويم","كوستي","ربك","الجبلين","بخت الرضا في الدويم، ومنها طلعت مناهج المدارس سنين طويلة."],["كوستي وربك بيفصل بيناتهم شنو؟","النيل الأبيض","النيل الأزرق","بحر العرب","خور أبو حبل","كوستي في الضفة الغربية وربك في الضفة الشرقية، وبيربطهم كبري."],["خزان جبل أولياء في ياتو ولاية؟","الخرطوم","النيل الأبيض","سنار","الجزيرة","الخزان على النيل الأبيض، بس جوه ولاية الخرطوم جنوب العاصمة."],["مدينة الجبلين في ياتو ولاية؟","النيل الأبيض","النيل الأزرق","سنار","جنوب كردفان","الجبلين في جنوب ولاية النيل الأبيض."]]},{"c":"سنار","t":"السلطنة الزرقاء","n":"سنار: السلطنة الزرقاء ومشروع الجزيرة","q":[["السلطنة الزرقاء كانت عاصمتها؟","سنار","سوبا","الفاشر","الأبيض","السلطنة قامت حوالي 1504 وحكمت قرون."],["السلطنة الزرقاء قامت بتحالف الفونج مع منو؟","العبدلاب","الأتراك","المماليك","الأحباش","عمارة دنقس وعبد الله جماع، والتحالف هزم مملكة علوة."],["خزان سنار اتبنى عشان يسقي شنو؟","مشروع الجزيرة","مشروع حلفا","مشروع الرهد","مصنع كنانة","الخزان اكتمل سنة 1925، ومشروع الجزيرة بقى من أكبر المشاريع المروية في العالم."],["مشروع الجزيرة اشتهر بزراعة شنو للتصدير؟","القطن","البن","الرز","الشاي","القطن السوداني طويل التيلة كان من أجود الأقطان في العالم."],["سلطنة الفور في دارفور كانت عاصمتها الأخيرة؟","الفاشر","سنار","نيالا","الجنينة","سلطنة دارفور حكمت لحدي سنة 1916."],["خزان سنار اتفتح في ياتو سنة تقريباً؟","1925","1902","1958","1966","خزان سنار خلص سنة 1925 عشان يسقي مشروع الجزيرة."],["مؤسس السلطنة الزرقاء من ناحية الفونج منو؟","عمارة دنقس","علي دينار","المك نمر","الزبير باشا","عمارة دنقس اتحالف مع عبد الله جماع زعيم العبدلاب وأسسوا السلطنة."],["السلطنة الزرقاء قامت في ياتو قرن؟","القرن السادس عشر","القرن العاشر","القرن التاسع عشر","القرن العشرين","قامت حوالي سنة 1504 واستمرت لحدي 1821."],["عاصمة ولاية سنار شنو؟","سنجة","سنار","الدمازين","ود مدني","عاصمة الولاية سنجة، مع إنو الاسم من مدينة سنار."],["خزان الروصيرص على ياتو نيل؟","النيل الأزرق","النيل الأبيض","نهر عطبرة","نهر النيل","خزان الروصيرص في الدمازين على النيل الأزرق."]]},{"c":"كسلا","t":"أمثال وحكايات","n":"تحت جبال التاكا: أمثال للخبرا بس","q":[["التسوي كريت في القرض …","تلقاهو في جلدها","تاكلو براها","ترجع ليها بكرة","تنساهو طوالي","الجزاء من جنس العمل، زي المعزة الأكلت القرض والقرض بيدبغ جلدها."],["أبو سنينة بيضحك على …","أبو سنينتين","أبو راس","أبو عيون","أبو كرعين","الزول بيعاير غيرو بعيب هو ذاتو عندو منو."],["الما عندو قديم …","ما عندو جديد","ما عندو أهل","ما عندو بيت","ما بينوم","الزول البيفرط في أصلو وناسو ما بيلقى مستقبل."],["الما بتلحقو …","جدعو","أتركو","أنساهو","أطلبو","الحاجة الما بتقدر تنالها، الناس بتعيبها أو بترميها بحجر."],["حسب حكاية كسلا، الزول البيشرب من موية توتيل…؟","لازم يرجع لكسلا","بيعرس سريع","بيبقى شاعر","بيعيش مية سنة","توتيل عين موية تحت جبل التاكا، والحكاية دي بيحكوها لكل زائر."],["نهر القاش في كسلا…؟","موسمي وبيجري في الخريف بس","بيجري طول السنة","بيصب في البحر الأحمر","نابع من جبال التاكا","القاش جاي من إريتريا، وفيضانو ساعات بيغرق كسلا."],["كسلا مشهورة بشنو؟","بساتين الفواكه","مصانع الحديد","الصمغ العربي","صيد السمك","سواقي كسلا على القاش مليانة موز وقريب فروت ومانجو."],["جبال التاكا في ياتو مدينة؟","كسلا","سنار","الأبيض","بورتسودان","جبال التاكا هي الجبال المشهورة الواقفة فوق مدينة كسلا."],["نهر القاش جاي من ياتو بلد؟","إريتريا","إثيوبيا","تشاد","مصر","القاش بيطلع من هضبة إريتريا وبيجي كسلا في الخريف."],["القلم ما …","بزيل بلم","بكتب براهو","بشيل الهم","بقيف براهو","يعني القراية براها ما بتشيل الغباء."],["خزان خشم القربة في ياتو ولاية؟","كسلا","القضارف","سنار","نهر النيل","خشم القربة على نهر عطبرة في ولاية كسلا."]]},{"c":"سواكن","t":"البحر الأحمر","n":"سواكن: الجزيرة المرجانية","q":[["بيوت سواكن القديمة مبنية من شنو؟","حجر المرجان","الطين","الخشب","الطوب الأحمر","المرجان كان بيتقطع من البحر، وكتير من البيوت هسي أطلال."],["بورتسودان اتبنت في بداية القرن العشرين عشان تكون بديل لميناء؟","سواكن","مصوع","جدة","عدن","ميناء سواكن ما كان بيستحمل السفن الكبيرة، فاتبنى ميناء جديد."],["سنقنيب هو شنو؟","حيد مرجاني ومحمية بحرية","جبل في البحر الأحمر","سوق قديم","سفينة غرقانة","سنقنيب ودنقناب مسجلين في التراث العالمي من 2016."],["شعب البجا في الشرق مشهور بطقوس شنو؟","الجبنة","الحنة","السيرة","الجرتق","قهوة البجا مشهورة بالجنزبيل وقعدتها الطويلة."],["البحر الأحمر قدام بورتسودان مشهور عالمياً بشنو؟","الغطس والشعاب المرجانية","صيد الحيتان","الجزر البركانية","الرمل الأبيض بس","موية البحر الأحمر صافية، والشعاب حولها من أجمل أماكن الغطس."],["سواكن في ياتو ولاية؟","البحر الأحمر","كسلا","القضارف","نهر النيل","سواكن في ولاية البحر الأحمر، جنوب بورتسودان."],["عاصمة ولاية البحر الأحمر شنو؟","بورتسودان","سواكن","طوكر","هيا","بورتسودان عاصمة الولاية وأكبر ميناء في السودان."],["دلتا طوكر في البحر الأحمر كانت مشهورة بزراعة شنو؟","القطن","القمح","البن","الرز","دلتا طوكر كانت بتزرع قطن على موية خور بركة."],["من أشهر قبائل البجا؟","الهدندوة","الشايقية","البقارة","الجعليين","الهدندوة من قبائل البجا الكبيرة في الشرق."],["لغة البجا اسمها شنو؟","البداويت","النوبية","الفوراوية","الدنقلاوية","البداويت لغة البجا في شرق السودان."]]},{"c":"الأبيض","t":"كردفان","n":"الأبيض عروس الرمال: كنوز كردفان","q":[["الأبيض بيقولوا ليها شنو؟","عروس الرمال","مدينة الحديد والنار","العاصمة الوطنية","بوابة الشرق","الأبيض حاضرة شمال كردفان."],["الصمغ العربي بيجي أغلبو من شجرة؟","الهشاب","النيم","التبلدي","الدوم","السودان من أكبر منتجين الصمغ العربي في العالم."],["عصير القنقليس من ثمرة شنو؟","التبلدي","الدوم","النبق","الكركدي","التبلدي شجرة ضخمة، وفي كردفان بيخزنوا الموية جوه جذعها."],["الصمغ العربي بيدخل في شنو من الحاجات دي؟","المشروبات الغازية والحلويات","البنزين","الأسمنت","الزجاج","بيستخدموهو مثبت في أكل ومشروبات كتيرة حول العالم."],["رقصة المردوم مشهورة في ياتو منطقة؟","كردفان ودارفور","الشرق","الشمالية","النيل الأزرق","المردوم من فنون البقارة، وبيتغنى ويترقص في المناسبات."],["الأبيض عاصمة ياتو ولاية؟","شمال كردفان","جنوب كردفان","غرب كردفان","النيل الأبيض","الأبيض عاصمة شمال كردفان."],["معركة شيكان سنة 1883 قرب الأبيض، المهدي انتصر فيها على منو؟","هكس باشا","غردون","كتشنر","الزبير باشا","جيش هكس باشا اتهزم في شيكان، وكانت من أكبر انتصارات المهدية."],["شجرة التبلدي بيسموها في العالم شنو؟","الباوباب","النيم","السنط","الدوم","التبلدي هي الباوباب، وبتعيش مئات السنين وبتخزن الموية في جذعها."],["عاصمة جنوب كردفان؟","كادقلي","الأبيض","الدلنج","النهود","كادقلي عاصمة جنوب كردفان."],["جبال النوبة في ياتو ولاية؟","جنوب كردفان","شمال كردفان","الشمالية","النيل الأزرق","جبال النوبة في جنوب كردفان، وما عندها علاقة بالنوبة في الشمال."]]},{"c":"البجراوية","t":"مروي والكنداكات","n":"أهرامات البجراوية: مدينة الحديد القديمة","q":[["الكنداكة في مملكة كوش كانت منو؟","الملكة أو الملكة الأم","بنت الملك الكبيرة","كاهنة آمون","قائدة حرس القصر","الكنداكات حكموا وقادوا جيوش، وأشهرهم أماني ريناس."],["الكنداكة أماني ريناس اشتهرت بحربها ضد منو؟","الرومان","الفرس","الأحباش","اليونان","حاربت الرومان حوالي 25 قبل الميلاد، والحرب انتهت باتفاق سلام."],["مروي اشتهرت بصناعة شنو لدرجة سموها برمنغهام أفريقيا؟","الحديد","الدهب","القطن","الزجاج","لسه أكوام خبث الحديد القديم موجودة حول مروي."],["أهرامات مروي بتختلف عن أهرامات الجيزة في شنو؟","أصغر وأكثر انحداراً","أكبر بكتير","مبنية من خشب","ما فيها مدافن","زواياها حادة، وأغلبها ما أطول من 30 متر."],["أهرامات البجراوية قريبة من ياتو مدينة؟","شندي","كسلا","الأبيض","سنار","البجراوية شمال شندي، وممكن تزورها في يوم من الخرطوم."],["معبد الأسد في النقعة كان لإله اسمو شنو؟","أبادماك","آمون","حورس","آتون","أبادماك إله كوشي براسو أسد، وما عندو مقابل في مصر."],["مملكة مروي كانت بتكتب بياتو خط؟","الخط المروي","الخط العربي","الخط اليوناني","الخط القبطي","المرويين كان عندهم خط خاص بيهم، لسه ما اتفهمت لغتو كلها."],["أهرامات البجراوية في ياتو ولاية؟","نهر النيل","الشمالية","الخرطوم","كسلا","البجراوية قريبة من شندي في ولاية نهر النيل."],["النقعة والمصورات الصفرا آثار من ياتو حضارة؟","مروي","الفونج","المقرة","المهدية","معابد النقعة والمصورات من حضارة مروي."],["أهرامات البجراوية حوالي كم هرم؟","حوالي 200","حوالي 3","حوالي 20","أكتر من 2000","في البجراوية حوالي 200 هرم، أكتر من أهرامات مصر كلها."]]},{"c":"كريمة","t":"جبل البركل","n":"تحت جبل البركل: الجبل المقدس","q":[["جبل البركل كان مقدس لياتو إله؟","آمون","رع","حورس","أوزيريس","الكوشيين كانوا شايفين الجبل بيت الإله آمون."],["جبل البركل والمواقع حوله مسجلة في قائمة شنو؟","التراث العالمي لليونسكو","عجائب الدنيا السبع","المحميات الطبيعية","ولا قائمة","اتسجلت سنة 2003، وجزيرة مروي اتسجلت 2011."],["سد مروي مبني على ياتو شلال؟","الشلال الرابع","الشلال الأول","الشلال السادس","الشلال التاني","سد مروي من أكبر مشاريع الكهرباء في السودان."],["من الشلالات الستة الكلاسيكية للنيل، كم واحد في السودان؟","خمسة","واحد","تلاتة","ستة","الشلال الأول في أسوان بمصر، والباقين من التاني للسادس في السودان."],["منطقة نوري جنب كريمة فيها شنو؟","أهرامات ملوك كوش","أكبر سوق في الشمال","ميناء نهري قديم","كنيسة من المقرة","في نوري أهرامات ترهاقا وملوك كتار بعدو."],["كريمة في ياتو ولاية؟","الشمالية","نهر النيل","الخرطوم","البحر الأحمر","كريمة في الولاية الشمالية جنب جبل البركل."],["منو الملك الكوشي الفتح مصر كلها حوالي 730 قبل الميلاد؟","بعانخي","ترهاقا","أماني ريناس","رمسيس التاني","بعانخي طلع من نبتة جنب جبل البركل وفتح مصر لحدي البحر."],["سد مروي اتفتح في ياتو سنة تقريباً؟","2009","1964","1985","2020","سد مروي على الشلال الرابع واتفتح سنة 2009."],["منطقة الكرو جنب كريمة فيها شنو؟","مقابر وأهرامات ملوك كوش","ميناء قديم","سوق كبير","خزان موية","في الكرو مقابر ملوك زي بعانخي."],["الشلال الرابع اتغطى بموية شنو؟","بحيرة سد مروي","بحيرة السد العالي","خزان سنار","خزان جبل أولياء","لمن اتبنى سد مروي، الشلال الرابع غرق تحت البحيرة."]]},{"c":"دنقلا","t":"ممالك النوبة","n":"دنقلا العجوز: ممالك ما بتعرفها","q":[["دنقلا العجوز كانت عاصمة ياتو مملكة؟","المقرة","علوة","نوباتيا","كوش","المقرة كانت مملكة نوبية مسيحية قوية في العصور الوسطى."],["عاصمة مملكة علوة كانت؟","سوبا","دنقلا","نبتة","كرمة","سوبا قريبة من الخرطوم الحالية، على النيل الأزرق."],["مدينة كرمة الأثرية في ياتو ولاية؟","الشمالية","دارفور","كسلا","النيل الأزرق","كرمة من أقدم الحضارات في أفريقيا جنوب الصحراء."],["الدفوفة في كرمة هي شنو؟","مباني ضخمة من الطوب اللبن","طبول قديمة","أهرامات حجر","قوارب ملكية","الدفوفة الغربية من أقدم وأكبر مباني الطين في أفريقيا."],["دنقلا عاصمة ياتو ولاية؟","الشمالية","نهر النيل","الخرطوم","كسلا","دنقلا على النيل، والنخيل حولها في كل حتة."],["بلح البركاوي والقنديلة مشهور في ياتو منطقة؟","الشمالية","كردفان","الشرق","النيل الأزرق","بلح الشمالية بيتشال لكل السودان، والقنديلة من أغلى الأنواع."],["منو كتب رواية موسم الهجرة إلى الشمال؟","الطيب صالح","حمور زيادة","أمير تاج السر","ليلى أبو العلا","الطيب صالح من كرمكول في الشمالية، وبيلقبوه عبقري الرواية العربية."],["الممالك النوبية المسيحية التلاتة: المقرة وعلوة و…؟","نوباديا","كوش","الفونج","تقلي","نوباديا كانت في الشمال واتحدت بعدين مع المقرة."],["الساقية زمان كانت بتشتغل بشنو؟","التيران والبهايم","الكهرباء","الريح","الموية براها","البهايم بتلف الساقية عشان ترفع الموية للحواشات."],["مملكة المقرة عملت اتفاقية مع المسلمين في مصر اسمها شنو؟","البقط","الحديبية","سايكس بيكو","مياه النيل","اتفاقية البقط عاشت حوالي 600 سنة."]]},{"c":"وادي حلفا","t":"كوش والنوبة","n":"بوابة النوبة: تاريخ قبل التاريخ","q":[["عاصمة مملكة كوش قبل ما تنتقل لمروي كانت؟","نبتة","سوبا","سنار","دنقلا","نبتة كانت جنب جبل البركل، وبعدها العاصمة انتقلت جنوب لمروي."],["وادي حلفا القديمة غرقت بسبب شنو؟","بحيرة السد العالي","فيضان كبير","زلزال","تحويل مجرى النيل","في الستينات موية السد العالي غطت المدينة وآثار كتيرة حولها."],["الأسرة الخامسة والعشرين الحكمت مصر جات من وين؟","مملكة كوش","مملكة أكسوم","الحبشة","ليبيا","ملوك كوش حكموا مصر حوالي قرن، وبيسموهم الفراعنة السود."],["أشهر ملك كوشي حكم مصر؟","ترهاقا","رمسيس التاني","أخناتون","توت عنخ آمون","ترهاقا مذكور حتى في التوراة، وهرمو في نوري من أكبر أهرامات السودان."],["من لغات النوبة في الشمال؟","النوبين والدنقلاوي","البجاوية","الفوراوية","الزغاوية","النوبيين عندهم لغاتهم الخاصة، وكتير منهم بيتكلموها لحدي هسه."],["الشلال التاني كان قريب من ياتو مدينة؟","وادي حلفا","الخرطوم","كوستي","كسلا","الشلال التاني هسه غرقان تحت موية بحيرة النوبة."],["أهل وادي حلفا اتهجروا لمدينة جديدة اسمها شنو؟","حلفا الجديدة","حلفاية الملوك","الدامر","دنقلا","لمن السد العالي غرق حلفا، الناس اتهجروا لحلفا الجديدة في الشرق."],["وادي حلفا بتطل على ياتو بحيرة؟","بحيرة النوبة","بحيرة تانا","بحيرة فيكتوريا","بحيرة تشاد","بحيرة النوبة هي الجزء السوداني من بحيرة السد العالي."],["معبد أبو سمبل قريب من حلفا، بس في ياتو بلد؟","مصر","السودان","ليبيا","إثيوبيا","أبو سمبل في مصر قريب من الحدود."],["الباخرة البين حلفا وأسوان بتمشي في شنو؟","بحيرة السد العالي","البحر الأحمر","نهر عطبرة","قناة السويس","الباخرة بتعدي بحيرة النوبة وبحيرة ناصر لحدي أسوان."]]},{"c":"بيت حبوبة","t":"أكل حبوبة","n":"المحطة الأخيرة: الصينية جات","q":[["التقلية ملاح بيتعمل بشنو؟","شرموط وبامية ناشفة مطحونة","لحم مفروم وبامية خضراء","شرموط وملوخية ناشفة","سمك ناشف وبصل","الشرموط لحم بيتقطع شرائح وينشفوهو في الشمس."],["الكول بيتعمل من شنو؟","أوراق نبات مخمرة","سمك مجفف","لبن رايب","دقيق ذرة","ريحتو قوية جداً، بس الملاح بيه ما بيتقاوم."],["الحلو مر بيقولوا ليهو كمان؟","الآبري الأحمر","الآبري الأبيض","المديدة","الشربوت","والآبري الأبيض رقايق ذرة بتتشرب مع الموية والسكر."],["الشربوت بيتعمل من شنو؟","البلح","الذرة","الكركدي","العرديب","الشربوت مشروب عيد الضحية، بيتعمل من البلح والبهارات."],["الدمعة هي شنو؟","ملاح لحم وطماطم وبصل","ملاح بامية خضراء","ملاح ويكة باللحم","ملاح روب","الدمعة مع القراصة أو الرغيف وجبة سودانية كاملة."],["الويكة هي شنو؟","بامية ناشفة مطحونة","ملوخية","بصل محمر","شطة","الويكة بتدي الملاح قوامو اللزج."],["الكبكبي يعني شنو؟","الحمص","العدس","الفول","اللوبيا","بليلة الكبكبي من أشهر حاجات الصباح."],["الكسرة بتتعوس على شنو؟","الصاج","الطاوة","الفرن","الكانون","العواسة فن، والكسرة لازم تطلع رقيقة."],["كمل الجملة: مديدة اللتي ال…","الحلبة","البلح","الدخن","الفول","مديدة الحلبة من أشهر أنواع المديدة في البيوت السودانية."],["العصيدة بتتاكل مع شنو غالباً؟","ملاح زي التقلية أو النعيمية","سكر بس","شاي","رز","العصيدة والتقلية من أكل رمضان المشهور."],["القراصة بتتعمل من شنو؟","دقيق القمح","الدخن","الرز","العدس","القراصة عجينة قمح بتتعمل في الطوة."],["البليلة هي شنو؟","حبوب مسلوقة زي اللوبيا والعدسية","حلاوة بالسمسم","شوربة لحم","عصير تمر","البليلة بتتعمل في الكرامات والمناسبات."]]}];
+const DAILY=[{"c": "جغرافيا", "q": [["النيل الأزرق نابع من ياتو بحيرة؟", "بحيرة تانا", "بحيرة فكتوريا", "بحيرة ناصر", "بحيرة تشاد", "بحيرة تانا في إثيوبيا."], ["النيل الأزرق والأبيض بلتقوا وين؟", "المقرن في الخرطوم", "عطبرة", "مروي", "كوستي", "من المقرن بيبدا نهر النيل الواحد ويمشي شمال."], ["ياتو بلد فيها أهرامات أكتر؟", "السودان", "مصر", "المكسيك", "العراق", "السودان فيهو أكتر من 200 هرم."], ["نهر عطبرة بصب في شنو؟", "نهر النيل", "البحر الأحمر", "النيل الأبيض", "بحيرة تانا", "نهر عطبرة آخر رافد بيدخل النيل."], ["عطبرة بيسموها شنو؟", "مدينة الحديد والنار", "عروس الرمال", "العاصمة الوطنية", "بوابة الشرق", "عشان سكة حديد السودان."], ["بورتسودان على ياتو بحر؟", "البحر الأحمر", "البحر المتوسط", "بحر العرب", "بحر قزوين", "بورتسودان ميناء السودان الأساسي."], ["كبري توتي بيربط جزيرة توتي بشنو؟", "الخرطوم", "أم درمان", "سوبا", "الجيلي", "قبل الكبري كان الناس بيعدوا للجزيرة بالمراكب."]]}, {"c": "فن وكورة", "q": [["الهلال والمريخ من ياتو مدينة؟", "أم درمان", "الخرطوم بحري", "ود مدني", "بورتسودان", "قمة الهلال والمريخ من أكبر الديربيات في أفريقيا."], ["منتخب السودان بلقبوه شنو؟", "صقور الجديان", "نسور قرطاج", "الفراعنة", "أسود الأطلس", "صقر الجديان هو الطير الفي شعار السودان."], ["محمد وردي بلقبوه شنو؟", "فنان أفريقيا الأول", "العندليب", "سلطان الطرب", "الإمبراطور", "وردي من النوبة، وغنى بالعربي والنوبي."], ["«حقيبة الفن» هي شنو؟", "لون غنائي سوداني قديم", "شنطة سفر", "برنامج طبخ", "فرقة كورة", "أغاني الحقيبة من بدايات القرن العشرين."], ["قبة المهدي في ياتو مدينة؟", "أم درمان", "كسلا", "سنار", "الأبيض", "القبة من أشهر معالم أم درمان."]]}, {"c": "عادات وتقاليد", "q": [["الجرتق بيحصل في شنو؟", "العرس", "العيد", "رمضان", "أول يوم مدرسة", "في الجرتق العرسان بيلبسوا الحرير الأحمر."], ["العراقي هو شنو؟", "قميص رجالي تقليدي", "أكلة", "آلة موسيقية", "نوع شاي", "العراقي بيتلبس تحت الجلابية أو براهو في البيت."], ["التوب السوداني بتلبسو منو؟", "النسوان", "العرسان الرجال", "الأطفال", "العساكر", "لكل مناسبة توب، ولكل جيل موضة."], ["الشيلة في العرس هي شنو؟", "هدايا أهل العريس للعروس", "موكب العريس", "أكل يوم العقد", "رقصة البنات", "فيها هدوم وعطور ودهب."], ["السماية هي شنو؟", "تسمية المولود في يومو السابع", "ليلة الحنة", "أول يوم صيام", "وداع المسافر", "في السماية بيدبحوا ويعزموا الأهل."], ["النفير هو شنو؟", "عمل جماعي لمساعدة زول", "سوق أسبوعي", "رقصة شعبية", "نوع موسيقى", "لما زول بيبني أو بيحصد، الحلة كلها بتجي تساعد."], ["الضرا هو شنو؟", "مكان الرجال بياكلوا فيهو جماعة", "غرفة النوم", "مخزن الأكل", "دكان الحلة", "الضرا قدام البيت، والصواني بتجي من كل بيت."], ["الكرامة هي شنو؟", "أكل أو ذبيحة صدقة وشكر", "حفلة تخرج", "لعبة شفع", "سوق ليلي", "بيعملوا الكرامة لما يرجع مسافر أو تنحل مشكلة."]]}, {"c": "حياة يومية", "q": [["ست الشاي بتعمل شنو؟", "بتبيع شاي وقهوة في الشارع", "بتبيع خضار", "بتدرس شفع", "بتخيط هدوم", "قعدة ست الشاي هي مقهى السودان الحقيقي."], ["عملة السودان اسمها شنو؟", "الجنيه السوداني", "الريال", "الدينار الأردني", "الدرهم", "السودان استخدم الدينار فترة، بس رجع للجنيه."], ["السودان استقل سنة كم؟", "1956", "1946", "1962", "1966", "الاستقلال اتعلن في أول يناير."]]}, {"c": "أمثال", "q": [["دنيا دبنقا …", "دردقي بشيش", "أمسكيها شديد", "خليها تقيف", "دوريها لي ورا", "الدنيا زي الدبنقا، اتعامل معاها بالراحة وما تستعجل."], ["عايرة …", "وادوها سوط", "وربطوها في الضل", "ومشت براها", "ورجعت البيت", "الدابة الجامحة لو اديتها سوط بتزيد جموح. يعني ما تشجع الغلطان على غلطو."], ["اتغدى واتمدى …", "واتعشى واتمشى", "واتعشى ونوم", "واشرب شاي", "وأقعد في الضل", "نصيحة صحية: ارتاح بعد الغدا، وأمشي بعد العشا."], ["مد رجليك …", "قدر لحافك", "قدر قروشك", "لحدي الباب", "قدر بيتك", "صرف على قدر إمكانيتك."], ["الطلع من ديارو …", "قل مقدارو", "زاد مقدارو", "نسى أهلو", "لقى دارو", "الغريب ما بيلقى المكانة الكانت عندو وسط أهلو."], ["الحسنة في المنعول …", "زي الشرارة في القندول", "زي الموية في الرمل", "زي الملح في الطعام", "زي الدهب في التراب", "الإحسان للزول اللئيم ضايع، وممكن يرجع ليك بشر."], ["كان عشقت أعشق قمر …", "وكان سرقت أسرق جمل", "وكان أكلت أكل لحم", "وكان سافرت سافر بعيد", "وكان غنيت غني صاح", "لو حتعمل حاجة، أعملها كبيرة وكاملة."], ["التسوي بي إيدك …", "يغلب أجاويدك", "تلقاهو بكرة", "ما بيضيع", "يرجع ليك", "الضرر العملتو بإيدك حتى الأجاويد ما بيقدروا يصلحوهو."], ["الشقى يلقى العضم …", "في المرارة", "في الكسرة", "في الملاح", "في الفول", "المرارة ما فيها عضم أصلاً! يعني سيء الحظ المشاكل بتلقاهو وين ما مشى."], ["يكتل الكتيل …", "ويمشي في جنازتو", "ويقعد في بيتو", "ويهرب بعيد", "ويضحك براهو", "عن الزول البيأذيك وبعدين يعمل فيها حزين عليك."], ["البفكك من ريحة التوم …", "قل أكلو", "كتر أكلو", "شم الريحة", "غسل إيدو", "لو ما داير النتيجة، ابعد من سببها."], ["طيرة في اليد …", "أخير من عشرة على الشجرة", "أخير من طيرتين", "بتطير بكرة", "ما بتنفع زول", "القليل المضمون أحسن من الكتير الموعود."], ["مفطوم اللبن …", "ما بسكتو اللولاي", "ما بنوم بالليل", "بيبكي ساي", "بيمشي براهو", "الزول المتعود على حاجة حقيقية ما بترضيهو الوعود والكلام."]]}];
+const COLORS=['#1f5fae','#0b7a3b','#c8291f','#e07a10'],DEFN=['النيل الأزرق','التاكا','البركل','سواكن'];
+const SOLO_PER=2,T=20,TS=10,FUEL=5,TOTAL=STOPS.length*SOLO_PER;
+
+const DAILY_N=10;let SS=STOPS;
+const D0=new Date(2026,11,22);
+const fmt=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>fmt(new Date());
+const yday=()=>{const d=new Date();d.setDate(d.getDate()-1);return fmt(d)};
+const dayNo=()=>{const d=new Date();d.setHours(0,0,0,0);return Math.round((d-D0)/864e5)+1};
+const ls={get(k,v){try{const x=localStorage.getItem(k);return x==null?v:JSON.parse(x)}catch(e){return v}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function seeded(n){let a=n>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function dailySeq(day){day=Math.max(1,day||dayNo());const all=[];DAILY.forEach((s,i)=>s.q.forEach((_,j)=>all.push({d:i,qi:j})));const per=Math.floor(all.length/DAILY_N),cyc=Math.floor((day-1)/per),idx=(day-1)%per,r=seeded(7919+cyc*104729);for(let i=all.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[all[i],all[j]]=[all[j],all[i]]}return all.slice(idx*DAILY_N,idx*DAILY_N+DAILY_N)}
+const buildSS=seq=>seq.map(x=>({c:DAILY[x.d].c,t:DAILY[x.d].c,n:'',q:[DAILY[x.d].q[x.qi]]}));
+const streakNow=()=>{const s=ls.get('rk-streak',{last:'',n:0});return s.last===today()||s.last===yday()?s.n:0};
+const ITEMS=[{t:'ملكة جانسي',f:'ruq',need:0,c:'#f2c200',s:'#c8301e'},{t:'ما شاء الله',f:'kufi',need:5,c:'#f2c200',s:'#141210'},{t:'ابقو الصمود',f:'jom',need:10,c:'#fff',s:'#ff3d8b'},{t:'عين الحسود فيها عود',f:'rak',need:20,c:'#f2c200',s:'#141210'},{t:'المعقول بس',f:'lal',need:30,c:'#ff3d8b',s:'#fff'},{t:'نفسي أقطع الكبري',f:'lem',need:45,c:'#7fd7ff',s:'#141210'},{t:'قدمني بس راس الشارع',f:'kufi',need:60,c:'#fff',s:'#2a7de1'},{t:'ماشي؟',f:'jom',need:80,c:'#f2c200',s:'#c8301e'}];
+const total=()=>ls.get('rk-total',0);
+const garage=()=>ls.get('rk-garage',{sel:[0],name:''});
+const PPRICE=[0,20,30,40,50,60,70,90];
+const SHOP=[{id:'t-pink',cat:'tassel',n:'شراشيب فوشي',p:40,c:['#ff3d8b','#f2c200']},{id:'t-green',cat:'tassel',n:'شراشيب خضرا',p:40,c:['#18a957','#fff']},{id:'t-rain',cat:'tassel',n:'شراشيب ألوان',p:90,c:['#ff3d8b','#f2c200','#18a957','#7fd7ff']},
+{id:'s-red',cat:'stripe',n:'خط أحمر',p:30,c:['#e0301e']},{id:'s-gold',cat:'stripe',n:'خط دهبي',p:60,c:['#f2c200']},{id:'s-flag',cat:'stripe',n:'خط بألوان العلم',p:80,c:['#d21034','#fff','#000','#007229']},
+{id:'l-blue',cat:'led',n:'أنوار زرقا',p:70,c:['#7fd7ff']},{id:'l-pink',cat:'led',n:'أنوار فوشي',p:70,c:['#ff3d8b']},
+{id:'h-two',cat:'horn',n:'بوري دبل',p:50},{id:'h-tune',cat:'horn',n:'بوري مزيكا',p:100}];
+const CATN={tassel:'شراشيب',stripe:'خطوط',led:'أنوار تحت الركشة',horn:'البوري'};
+const BACKS=[{id:'b-sumud',t:'ابقو الصمود',f:'jom',c:'#ffffff',s:'#ff3d8b',p:40},{id:'b-jansi',t:'ملكة جانسي',f:'ruq',c:'#f2c200',s:'#c8301e',p:40},{id:'b-mashi',t:'ماشي؟',f:'lem',c:'#ff3d8b',s:'#ffffff',p:30},{id:'b-hasud',t:'عين الحسود فيها عود',f:'rak',c:'#f2c200',s:'#141210',p:50},{id:'b-ras',t:'قدمني بس راس الشارع',f:'lal',c:'#7fd7ff',s:'#141210',p:50},{id:'b-yuma',t:'دعواتك يا يمه',f:'kufi',c:'#f2c200',s:'#141210',p:60}];
+const EMBS=[{id:'heart',n:'قلب',e:'❤️',p:30},{id:'star',n:'نجمة',e:'⭐',p:30},{id:'flower',n:'وردة',e:'🌸',p:30},{id:'eye',n:'عين زرقا',e:'🧿',p:40},{id:'flag',n:'علم السودان',e:'🇸🇩',p:50}];
+const DECO=[
+ {cat:'curt',id:'c-red',n:'ستارة حمرا مخمل',e:'🟥',p:40,v:'#a0102a'},{cat:'curt',id:'c-gold',n:'ستارة دهبية',e:'🟨',p:40,v:'#c99a12'},{cat:'curt',id:'c-pink',n:'ستارة فوشي',e:'🩷',p:40,v:'#e0287a'},{cat:'curt',id:'c-green',n:'ستارة خضرا',e:'🟩',p:40,v:'#137a3a'},
+ {cat:'seat',id:'s-leo',n:'فرو نمر',e:'🐆',p:50,v:'leopard'},{cat:'seat',id:'s-redv',n:'قطيفة حمرا',e:'🟥',p:35,v:'red'},{cat:'seat',id:'s-sheep',n:'فروة خروف',e:'🐑',p:45,v:'sheep'},
+ {cat:'mir',id:'mir',n:'مرايات كتيرة',e:'🪞',p:45,v:1},
+ {cat:'beads',id:'b-brown',n:'مسبحة يسر',e:'📿',p:25,v:'#5a2e12'},{cat:'beads',id:'b-green',n:'مسبحة خضرا',e:'💚',p:25,v:'#18a957'},
+ {cat:'spk',id:'spk',n:'مسجل وسماعات بأنوار',e:'🔊',p:70,v:1},
+ {cat:'rim',id:'r-gold',n:'جنوط دهبية',e:'🟡',p:40,v:'#e0b020'},{cat:'rim',id:'r-red',n:'جنوط حمرا',e:'🔴',p:35,v:'#d42a1c'},{cat:'rim',id:'r-green',n:'جنوط خضرا',e:'🟢',p:35,v:'#18a957'}];
+const DECON={curt:'ستاير الشبابيك',seat:'فرش الكراسي',mir:'مرايات',beads:'مسبحة في المراية',spk:'مسجل وسماعات',rim:'جنوط'};
+const CUSTOM_P=100,WASH_P=15,CFONTS=[['ruq','رقعة'],['kufi','كوفي'],['jom','جمهورية'],['rak','ركاز'],['lal','لاله زار'],['lem','ليمونادة']],CCOLS=[['#f2c200','#141210'],['#ffffff','#ff3d8b'],['#ff3d8b','#ffffff'],['#7fd7ff','#141210'],['#3dff8b','#141210']];
+const dirtOf=()=>ls.get('rk-dirt',{d:0,red:false});
+const backOf=g=>{const k=(g.eq||{}).back;if(!k)return null;if(k==='b-custom')return g.custom&&g.custom.t?g.custom:null;const b=BACKS.find(x=>x.id===k);return b?{t:b.t,f:b.f,c:b.c,s:b.s}:null};
+const coins=()=>ls.get('rk-coins',0);
+const addCoins=n=>{ls.set('rk-coins',Math.max(0,coins()+n))};
+const owned=()=>ls.get('rk-owned',[]);
+const phraseOwn=i=>PPRICE[i]===0||owned().includes('p'+i);
+function eqOf(){const g=garage();return g.eq||{}}
+function layersHTML(eq){let s='';const t=SHOP.find(x=>x.id===eq.tassel),st=SHOP.find(x=>x.id===eq.stripe),l=SHOP.find(x=>x.id===eq.led);
+  if(st){const bg=st.c.length>1?`linear-gradient(${st.c.join(',')})`:st.c[0];s+=`<i class="ly smask"><i class="ly stripe sa" style="background:${bg}"></i><i class="ly stripe sb" style="background:${bg}"></i></i>`}
+  
+  if(t)s+=`<i class="ly tas">${Array.from({length:14},(_,k)=>`<b style="background:${t.c[k%t.c.length]}"></b>`).join('')}</i>`;
+  return s}
+function rkHTML(){const g=garage();const sel=g.sel.filter(i=>ITEMS[i]&&phraseOwn(i)).slice(0,3);return `<div class="myrk">${g.name?`<p class="myname">ركشة ${esc(g.name)}</p>`:''}<div class="myrk-in">${(()=>{const l=SHOP.find(x=>x.id===(g.eq||{}).led);return l?`<i class="ly led" style="--lc:${l.c[0]}"></i>`:''})()}<img src="img/rk-side.webp" alt="ركشتك">${layersHTML(g.eq||{})}<div class="slots">${sel.map((i,k)=>{const it=ITEMS[i];return `<span class="slot s${k} ${it.f}" style="color:${it.c};text-shadow:2px 2px 0 ${it.s}">${it.t}</span>`}).join('')}</div></div></div>`}
+function honk(id){const a=au();if(!a)return;try{const t=a.currentTime,seq=id==='h-tune'?[[523,.12],[659,.12],[784,.12],[1047,.25]]:id==='h-two'?[[440,.18],[554,.18],[440,.18],[554,.25]]:[[330,.15],[0,.07],[300,.25]];let o=t;seq.forEach(([f,d])=>{if(f){const os=a.createOscillator(),g=a.createGain();os.type='square';os.frequency.value=f;g.gain.setValueAtTime(.09,o);g.gain.setValueAtTime(0,o+d*.9);os.connect(g);g.connect(a.destination);os.start(o);os.stop(o+d)}o+=d})}catch(e){}}
+function buy(id,price){if(owned().includes(id))return true;if(coins()<price){$('gsub').textContent=`محتاج ${price-coins()} قرش زيادة. جاوب أسئلة أكتر!`;beep(false);return false}addCoins(-price);ls.set('rk-owned',[...owned(),id]);zag('اشتريتها!');beep(true);return true}
+
+const R3=(()=>{let ready=null,api=null;
+const FAM3={ruq:'700 #px "Aref Ruqaa"',kufi:'700 #px "Reem Kufi"',jom:'#px Jomhuria',rak:'#px Rakkas',lal:'#px Lalezar',lem:'700 #px Lemonada'};
+const load=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)});
+const ensure=()=>ready||(ready=(window.THREE?Promise.resolve():load('lib/three.min.js')).then(()=>THREE.OrbitControls?0:load('lib/OrbitControls.js')));
+function build(stage){const FAM=FAM3;let anim=null;const st={tassel:null,stripe:null,led:null,phr:[],drive:false};
+
+const W=()=>stage.clientWidth,H=()=>stage.clientHeight;
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));renderer.setSize(W(),H());
+renderer.outputEncoding=THREE.sRGBEncoding;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+stage.prepend(renderer.domElement);
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(35,W()/H(),.1,50);cam.position.set(3.4,2.1,4.2);
+const ctrl=new THREE.OrbitControls(cam,renderer.domElement);ctrl.target.set(0,.85,0);ctrl.enableDamping=true;ctrl.autoRotate=true;ctrl.autoRotateSpeed=1.4;ctrl.minDistance=3;ctrl.maxDistance=8;ctrl.maxPolarAngle=Math.PI*.49;ctrl.enablePan=false;ctrl.update();
+scene.add(new THREE.HemisphereLight(0xfff4e0,0x16120e,.45));
+const sun=new THREE.DirectionalLight(0xffffff,1.1);sun.position.set(3,6,4);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-3,right:3,top:3,bottom:-3});scene.add(sun);
+const rim=new THREE.DirectionalLight(0xffd27a,.5);rim.position.set(-4,3,-3);scene.add(rim);
+const ground=new THREE.Mesh(new THREE.CircleGeometry(3.2,64),new THREE.MeshStandardMaterial({color:0x100e0c,roughness:1}));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
+
+const M=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.45,metalness:.1},o));
+const BLK=M(0x070707,{roughness:.3,metalness:.25}),CAN=M(0x0d0d0d,{roughness:.95}),YEL=M(0xf2c200,{roughness:.35}),GRY=M(0x262626),SIL=M(0xc9c9c9,{metalness:.8,roughness:.3}),TIRE=M(0x0b0b0b,{roughness:.9});
+const GLS=new THREE.MeshStandardMaterial({color:0xbfe6ff,transparent:true,opacity:.35,roughness:.05,metalness:.2});
+const rk=new THREE.Group();scene.add(rk);
+const body=new THREE.Group();rk.add(body);
+const add=(g,m,x,y,z,p=body)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;p.add(o);return o};
+const box=(x1,x2,y1,y2,w,m)=>add(new THREE.BoxGeometry(x2-x1,y2-y1,w),m,(x1+x2)/2,(y1+y2)/2,0);
+function ext(shape,depth,m){const g=new THREE.ExtrudeGeometry(shape,{depth,bevelEnabled:true,bevelSize:.03,bevelThickness:.03,bevelSegments:3,curveSegments:16});g.translate(0,0,-depth/2);return add(g,m,0,0,0)}
+// rear lower body
+{const s=new THREE.Shape();s.moveTo(-1.25,.5);s.quadraticCurveTo(-1.25,.42,-1.15,.42);s.lineTo(-.38,.42);s.lineTo(-.38,1.02);s.lineTo(-1.22,1.02);s.quadraticCurveTo(-1.25,1.02,-1.25,.98);s.lineTo(-1.25,.5);ext(s,1.26,BLK)}
+// floor sill
+box(-.38,.74,.42,.54,1.28,BLK);
+// front cowl
+{const s=new THREE.Shape();s.moveTo(.72,.42);s.lineTo(.72,1.04);s.lineTo(1.0,1.04);s.quadraticCurveTo(1.2,.98,1.21,.72);s.quadraticCurveTo(1.19,.47,.98,.42);s.lineTo(.72,.42);ext(s,1.02,BLK)}
+// yellow front upper + roof cap
+{const s=new THREE.Shape();s.moveTo(.72,1.04);s.lineTo(1.03,1.04);s.lineTo(1.03,1.16);s.lineTo(.72,1.16);s.lineTo(.72,1.04);ext(s,1.02,YEL)}
+box(.74,1.04,1.56,1.7,1.4,YEL);
+// windshield + yellow frame posts
+{const g=add(new THREE.BoxGeometry(.02,.46,1.0),GLS,.97,1.37,0);g.rotation.z=.26;g.castShadow=false;
+ for(const z of[-.52,.52]){const p=add(new THREE.BoxGeometry(.05,.48,.05),YEL,.97,1.37,z);p.rotation.z=.26}}
+// rear canvas upper + roof
+box(-1.27,-.38,1.02,1.6,1.3,CAN);
+box(-1.29,.76,1.56,1.66,1.4,CAN);
+{const g=new THREE.CylinderGeometry(.7,.7,2.05,32);g.rotateZ(Math.PI/2);const c=add(g,CAN,-.27,1.66,0);c.scale.set(1,.14,1)}
+// side windows on rear canvas
+for(const z of[-.652,.652]){const w=add(new THREE.PlaneGeometry(.24,.2),M(0x9aa3a8,{roughness:.2}),-.55,1.38,z);w.rotation.y=z>0?0:Math.PI}
+{const w=add(new THREE.PlaneGeometry(.5,.22),M(0x9aa3a8,{roughness:.2}),-1.272,1.36,0);w.rotation.y=-Math.PI/2}
+// pillars
+for(const z of[-.63,.63]){add(new THREE.CylinderGeometry(.025,.025,1.06,8),BLK,.18,1.08,z);add(new THREE.CylinderGeometry(.025,.025,.56,8),BLK,.73,1.32,z*.85)}
+// seats
+box(-.38,-.02,.54,.74,1.1,GRY);box(-.38,-.28,.74,1.12,1.1,GRY);box(.3,.62,.66,.8,.5,GRY);box(.3,.38,.8,1.05,.5,GRY);
+// handlebar
+{const h=add(new THREE.CylinderGeometry(.02,.02,.6,8),SIL,.78,1.12,0);h.rotation.x=Math.PI/2}
+// headlight + indicators + mirrors
+{const hl=add(new THREE.CylinderGeometry(.08,.08,.06,20),M(0xfffbe0,{emissive:0xfff3b0,emissiveIntensity:.8}),1.22,.84,0);hl.rotation.z=Math.PI/2;
+ for(const z of[-.36,.36])add(new THREE.BoxGeometry(.02,.05,.14),M(0xff9a1f,{emissive:0xff7a00,emissiveIntensity:.5}),1.04,1.1,z);
+ for(const z of[-.68,.68]){add(new THREE.CylinderGeometry(.01,.01,.22,6),BLK,.9,1.32,z*.93);const mm=add(new THREE.SphereGeometry(.06,16,12),BLK,.9,1.46,z);mm.scale.set(.5,1,1)}}
+// tail lights
+for(const z of[-.5,.5])add(new THREE.BoxGeometry(.02,.12,.08),M(0xe0301e,{emissive:0xa01010,emissiveIntensity:.6}),-1.285,.8,z);
+{const c=document.createElement('canvas');c.width=320;c.height=150;const x=c.getContext('2d');x.fillStyle='#ffffff';x.fillRect(0,0,320,150);x.strokeStyle='#141210';x.lineWidth=10;x.strokeRect(5,5,310,140);
+ x.fillStyle='#c8301e';x.fillRect(10,10,300,38);x.fillStyle='#fff';x.font='bold 28px Tajawal, Arial, sans-serif';x.textAlign='center';x.textBaseline='middle';x.direction='rtl';x.fillText('السودان  SUDAN',160,30);
+ x.fillStyle='#141210';x.font='bold 74px Arial, sans-serif';x.direction='ltr';x.fillText('249',95,102);x.font='bold 70px Tajawal, Arial, sans-serif';x.fillText('٢٤٩',228,102);x.fillRect(158,62,4,74);
+ const tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;tx.anisotropy=4;const pm=new THREE.MeshStandardMaterial({map:tx,roughness:.5});
+ const back=add(new THREE.BoxGeometry(.012,.17,.36),M(0x141210),-1.288,.8,0);const rp=add(new THREE.PlaneGeometry(.34,.16),pm,-1.297,.8,0);rp.rotation.y=-Math.PI/2;rp.castShadow=false;
+ const fp=add(new THREE.PlaneGeometry(.22,.103),pm,1.224,.6,0);fp.rotation.y=Math.PI/2;fp.rotation.x=0;fp.castShadow=false}
+// wheels
+const wheels=[];
+function wheel(x,z,r){const g=new THREE.Group();g.position.set(x,r,z);rk.add(g);const t=new THREE.Mesh(new THREE.CylinderGeometry(r,r,.16,28),TIRE);t.rotation.x=Math.PI/2;t.castShadow=true;g.add(t);const hub=new THREE.Mesh(new THREE.CylinderGeometry(r*.55,r*.55,.17,20),SIL);hub.rotation.x=Math.PI/2;g.add(hub);const n=new THREE.Mesh(new THREE.BoxGeometry(r*1.1,.04,.175),GRY);g.add(n);wheels.push({g,r});return g}
+wheel(-.85,.62,.27);wheel(-.85,-.62,.27);wheel(1.02,0,.25);
+{const mg=add(new THREE.TorusGeometry(.3,.05,8,24,Math.PI),BLK,1.02,.27,0,rk);mg.position.y=.27;for(const z of[-.08,.08])add(new THREE.CylinderGeometry(.018,.018,.42,8),SIL,1.06,.47,z,rk).rotation.z=-.15}
+
+// decorations
+const deco=new THREE.Group();body.add(deco);
+const glowTex=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const g=x.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.6)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c)})();
+let ledMesh=null,ledLight=null,tassels=[];
+function phraseMesh(p,w,h){const c=document.createElement('canvas');c.width=1024;c.height=Math.round(1024*h/w);const x=c.getContext('2d');x.direction='rtl';x.textAlign='center';x.textBaseline='middle';let sz=c.height*(p.f==='jom'?1.05:.62);x.font=FAM[p.f].replace('#',sz);while(x.measureText(p.t).width>c.width*.94&&sz>10){sz*=.93;x.font=FAM[p.f].replace('#',sz)}x.fillStyle=p.s;x.fillText(p.t,c.width/2+8,c.height/2+8);x.fillStyle=p.c;x.fillText(p.t,c.width/2,c.height/2);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:t,transparent:true,depthWrite:false}))}
+
+const EMBDRAW={heart(x){x.fillStyle='#e0301e';x.beginPath();x.moveTo(128,212);x.bezierCurveTo(20,140,30,40,128,90);x.bezierCurveTo(226,40,236,140,128,212);x.fill();x.strokeStyle='#fff';x.lineWidth=10;x.stroke()},
+ eye(x){[[110,'#123e8c'],[86,'#ffffff'],[58,'#58b4ff'],[28,'#0b0b0b']].forEach(([r,c])=>{x.fillStyle=c;x.beginPath();x.arc(128,128,r,0,7);x.fill()})},
+ flag(x){x.fillStyle='#d21034';x.fillRect(16,56,224,48);x.fillStyle='#fff';x.fillRect(16,104,224,48);x.fillStyle='#000';x.fillRect(16,152,224,48);x.fillStyle='#007229';x.beginPath();x.moveTo(16,56);x.lineTo(110,128);x.lineTo(16,200);x.fill()},
+ star(x){x.fillStyle='#f2c200';x.strokeStyle='#c8301e';x.lineWidth=10;x.beginPath();for(let i=0;i<10;i++){const r=i%2?46:110,a=-Math.PI/2+i*Math.PI/5;x.lineTo(128+r*Math.cos(a),134+r*Math.sin(a))}x.closePath();x.fill();x.stroke()},
+ flower(x){x.fillStyle='#ff3d8b';for(let i=0;i<6;i++){const a=i*Math.PI/3;x.beginPath();x.ellipse(128+52*Math.cos(a),128+52*Math.sin(a),40,28,a,0,7);x.fill()}x.fillStyle='#f2c200';x.beginPath();x.arc(128,128,30,0,7);x.fill()}};
+const embCache={};function embTex(id){if(embCache[id])return embCache[id];const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');(EMBDRAW[id]||EMBDRAW.star)(x);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return embCache[id]=t}
+const DMATS=[BLK,CAN,YEL,GRY,SIL,TIRE],DC0=DMATS.map(m=>m.color.clone()),DRC0=DMATS.map(m=>m.roughness);
+function applyDirt(d,red){d=Math.max(0,Math.min(1,d||0));const dc=new THREE.Color(red?0x93402a:0x7d5f3c);DMATS.forEach((m,i)=>{m.color.copy(DC0[i]).lerp(dc,d*(m===YEL?.32:m===SIL?.45:.4));m.roughness=DRC0[i]+(1-DRC0[i])*d*.7})}
+
+const SEATS=[];body.traverse(o=>{if(o.isMesh&&o.material===GRY&&o.geometry.type==='BoxGeometry')SEATS.push(o)});
+const HUBS=[];wheels.forEach(w=>w.g.children.forEach(c=>{if(c.isMesh&&c.material===SIL)HUBS.push(c)}));
+const RIMM=M(0xf2c200,{metalness:.7,roughness:.25}),SEATM=new THREE.MeshStandardMaterial({roughness:.95});const texC={};
+function patTex(k){if(texC[k])return texC[k];const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
+ if(k==='leopard'){x.fillStyle='#d9a441';x.fillRect(0,0,256,256);for(let i=0;i<46;i++){const px=Math.random()*256,py=Math.random()*256,r=7+Math.random()*7;x.strokeStyle='#2a1a0c';x.lineWidth=4;x.beginPath();x.arc(px,py,r,0,5.2);x.stroke();x.fillStyle='#a8711f';x.beginPath();x.arc(px,py,r*.55,0,7);x.fill()}}
+ else if(k==='red'){x.fillStyle='#8a1022';x.fillRect(0,0,256,256);for(let i=0;i<256;i+=16){x.fillStyle='rgba(255,255,255,.06)';x.fillRect(0,i,256,8)}}
+ else if(k==='sheep'){x.fillStyle='#efe9dc';x.fillRect(0,0,256,256);for(let i=0;i<300;i++){x.fillStyle='rgba(180,170,150,.35)';x.beginPath();x.arc(Math.random()*256,Math.random()*256,4+Math.random()*5,0,7);x.fill()}}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.wrapS=t.wrapT=THREE.RepeatWrapping;return texC[k]=t}
+function curtTex(col){const k='c'+col;if(texC[k])return texC[k];const c=document.createElement('canvas');c.width=512;c.height=96;const x=c.getContext('2d');
+ x.fillStyle=col;x.fillRect(0,0,512,46);for(let i=0;i<512;i+=32){x.fillStyle='rgba(0,0,0,.18)';x.fillRect(i,0,4,46);x.fillStyle=col;x.beginPath();x.arc(i+16,46,16,0,Math.PI);x.fill()}
+ x.fillStyle='#f2c200';x.fillRect(0,40,512,5);for(let i=0;i<512;i+=16){x.fillStyle='#f2c200';x.fillRect(i+6,58,4,26);x.beginPath();x.arc(i+8,88,5,0,7);x.fill()}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return texC[k]=t}
+let spkRings=[];
+const SLOTS=[[-.8,.73,.7,.3,.684],[-.86,1.24,.62,.26,.654],[.93,.76,.36,.18,.546]];
+const rebuild=()=>{
+  while(deco.children.length)deco.remove(deco.children[0]);tassels=[];
+  if(ledMesh){rk.remove(ledMesh);ledMesh=null}if(ledLight){rk.remove(ledLight);ledLight=null}
+  const s=st.stripe?{c:st.stripe}:null;
+  if(s&&s.c){const h=.07,segs=[[-1.25,-.38,.985,.684],[.72,1.0,1.0,.546]];for(const[x1,x2,y,zz]of segs)for(const side of[-1,1])s.c.forEach((col,k)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(x2-x1,h/s.c.length,.006),M(col,{roughness:.4}));m.position.set((x1+x2)/2,y-k*h/s.c.length,side*zz);deco.add(m)})}
+  const t=st.tassel?{c:st.tassel}:null;
+  if(t&&t.c){let k=0;const mk=(x,z,i)=>{const g=new THREE.Group();g.position.set(x,1.56,z);const col=t.c[i%t.c.length];const cord=new THREE.Mesh(new THREE.CylinderGeometry(.006,.006,.08,4),M(col));cord.position.y=-.04;g.add(cord);const ball=new THREE.Mesh(new THREE.SphereGeometry(.035,12,10),M(col,{roughness:.8}));ball.position.y=-.1;ball.scale.y=1.4;g.add(ball);g.userData.ph=Math.random()*6;deco.add(g);tassels.push(g)};
+    let i=0;for(let x=-1.22;x<=.76;x+=.12,i++){mk(x,.705,i);mk(x,-.705,i)}i=0;for(let z=-.6;z<=.61;z+=.12,i++)mk(-1.3,z,i)}
+  const l=st.led?{c:st.led}:null;
+  if(l&&l.c){ledMesh=new THREE.Mesh(new THREE.PlaneGeometry(3.2,2.1),new THREE.MeshBasicMaterial({map:glowTex,color:l.c,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));ledMesh.rotation.x=-Math.PI/2;ledMesh.position.set(0,.012,0);rk.add(ledMesh);ledLight=new THREE.PointLight(l.c,1.6,2.2,2);ledLight.position.set(0,.22,0);rk.add(ledLight)}
+  st.phr.slice(0,3).forEach((p,k)=>{[x,y,w,h,zz]=SLOTS[k];for(const side of[-1,1]){const m=phraseMesh(p,w,h);m.position.set(x,y,side*zz);if(side<0)m.rotation.y=Math.PI;deco.add(m)}});
+  if(st.back&&st.back.t){const m=phraseMesh(st.back,1.0,.26);m.position.set(-1.299,.56,0);m.rotation.y=-Math.PI/2;deco.add(m)}
+  if(st.emb){const tx=embTex(st.emb);for(const z of[-.45,.45]){const m=new THREE.Mesh(new THREE.PlaneGeometry(.22,.22),new THREE.MeshBasicMaterial({map:tx,transparent:true,depthWrite:false}));m.position.set(-1.285,1.36,z);m.rotation.y=-Math.PI/2;deco.add(m)}}
+
+  SEATM.map=st.seat?patTex(st.seat):null;SEATM.color.set(st.seat?0xffffff:0x262626);SEATM.needsUpdate=true;SEATS.forEach(o=>o.material=st.seat?SEATM:GRY);
+  if(st.rim)RIMM.color.set(st.rim);HUBS.forEach(o=>o.material=st.rim?RIMM:SIL);
+  if(st.curt){const cm=new THREE.MeshStandardMaterial({map:curtTex(st.curt),transparent:true,alphaTest:.3,side:THREE.DoubleSide,roughness:.9});
+    for(const z of[-.672,.672]){const v=new THREE.Mesh(new THREE.PlaneGeometry(1.12,.21),cm);v.position.set(.17,1.5,z);if(z<0)v.rotation.y=Math.PI;deco.add(v);
+      const pm=M(new THREE.Color(st.curt).getHex(),{roughness:.9,side:THREE.DoubleSide});for(const x of[-.33,.12]){const p=new THREE.Mesh(new THREE.CylinderGeometry(.05,.03,.5,8),pm);p.position.set(x,1.25,z*.99);deco.add(p);const tie=new THREE.Mesh(new THREE.TorusGeometry(.045,.012,6,12),M(0xf2c200,{metalness:.5}));tie.position.set(x,1.12,z*.99);tie.rotation.x=Math.PI/2;deco.add(tie)}}}
+  if(st.mir){const mg=new THREE.CircleGeometry(.04,16),cm=new THREE.MeshStandardMaterial({color:0xdfeaf2,metalness:.35,roughness:.08,emissive:0x5a6a78,emissiveIntensity:.55}),rimm=M(0xc9c9c9,{metalness:.8,roughness:.3}),rg=new THREE.CylinderGeometry(.046,.046,.014,16);
+    for(const s of[-1,1]){const bar=new THREE.Mesh(new THREE.CylinderGeometry(.007,.007,.26,5),rimm);bar.position.set(.93,1.33,s*.76);deco.add(bar);
+      for(let row=0;row<2;row++)for(let col=0;col<1;col++){const y=1.3+row*.1,z=s*.76;const r=new THREE.Mesh(rg,rimm);r.rotation.z=Math.PI/2;r.position.set(.925,y,z);deco.add(r);const m=new THREE.Mesh(mg,cm);m.position.set(.916,y,z);m.rotation.y=-Math.PI/2;deco.add(m)}}}
+  if(st.beads){const bm=M(new THREE.Color(st.beads).getHex(),{roughness:.4}),bg=new THREE.SphereGeometry(.016,8,6);for(let i=0;i<22;i++){const a=i/22*Math.PI*2,b=new THREE.Mesh(bg,bm);b.position.set(.86,1.42+Math.cos(a)*.11,Math.sin(a)*.05);deco.add(b)}
+    const tz=new THREE.Mesh(new THREE.ConeGeometry(.02,.08,6),M(0xf2c200));tz.position.set(.86,1.27,0);tz.rotation.z=Math.PI;deco.add(tz)}
+  spkRings=[];if(st.spk){const sb=M(0x3a1010,{roughness:.45}),trim=M(0xc9c9c9,{metalness:.8,roughness:.3}),cone=M(0x111111,{roughness:.7}),dust=M(0x9a9a9a,{metalness:.7,roughness:.3});
+    for(const s of[-1,1]){const sp=new THREE.Group();sp.position.set(-.3,1.31,s*.3);sp.rotation.y=-s*.38;deco.add(sp);
+      const box=new THREE.Mesh(new THREE.BoxGeometry(.16,.44,.38),sb);box.castShadow=true;sp.add(box);
+      const fr=new THREE.Mesh(new THREE.PlaneGeometry(.36,.42),trim);fr.position.x=.081;fr.rotation.y=Math.PI/2;sp.add(fr);const fi=new THREE.Mesh(new THREE.PlaneGeometry(.33,.39),sb);fi.position.x=.083;fi.rotation.y=Math.PI/2;sp.add(fi);
+      for(const [y,r] of[[.07,.12],[-.14,.05]]){const c=new THREE.Mesh(new THREE.CircleGeometry(r,28),cone);c.position.set(.085,y,0);c.rotation.y=Math.PI/2;sp.add(c);const cap=new THREE.Mesh(new THREE.CircleGeometry(r*.32,14),dust);cap.position.set(.087,y,0);cap.rotation.y=Math.PI/2;sp.add(cap);
+        const rm=new THREE.MeshBasicMaterial({color:0xff3d8b,side:THREE.DoubleSide});const ring=new THREE.Mesh(new THREE.RingGeometry(r,r+.022,32),rm);ring.position.set(.088,y,0);ring.rotation.y=Math.PI/2;sp.add(ring);spkRings.push(rm)}
+      const rm=new THREE.MeshBasicMaterial({color:0x7fd7ff});const strip=new THREE.Mesh(new THREE.BoxGeometry(.16,.025,.38),rm);strip.position.y=.235;sp.add(strip);spkRings.push(rm)}}
+  applyDirt(st.dirt,st.dirtRed);
+};
+//(document.fonts&&document.fonts.load)?Promise.all(['700 40px "Aref Ruqaa"','40px Jomhuria','40px Lalezar','700 40px "Reem Kufi"','40px Rakkas','700 40px Lemonada'].map(f=>document.fonts.load(f,'ركشة').catch(()=>{}))):Promise.resolve();
+
+const clock=new THREE.Clock();let dist=0;
+function size(){renderer.setSize(W(),H());cam.aspect=W()/H();cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(size);ro.observe(stage);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)ctrl.autoRotate=false;
+function loop(){requestAnimationFrame(loop);if(stage.offsetParent===null)return;if(anim)anim(performance.now());const dt=Math.min(.05,clock.getDelta()),t=clock.elapsedTime;
+  if(st.drive){dist+=dt*2.2;wheels.forEach(w=>w.g.rotation.z=-dist/w.r);body.position.y=Math.abs(Math.sin(t*9))*.018;body.rotation.z=Math.sin(t*5)*.006}else{body.position.y*=.9;body.rotation.z*=.9}
+  const amp=st.drive?.35:.12;tassels.forEach(g=>{g.rotation.x=Math.sin(t*3+g.userData.ph)*amp;g.rotation.z=Math.cos(t*2.4+g.userData.ph)*amp*.6});
+  if(ledMesh)ledMesh.material.opacity=.75+Math.sin(t*3)*.2;
+  ctrl.update();renderer.render(scene,cam)}
+
+loop();
+return{stage,set(cfg){Object.assign(st,cfg);rebuild()},drive(on){st.drive=on},
+ scrub(ui){const el=renderer.domElement,ray=new THREE.Raycaster(),v2=new THREE.Vector2(),targets=[];rk.traverse(o=>{if(o.isMesh&&o.material&&!o.material.transparent)targets.push(o)});const grp=new THREE.Group();rk.add(grp);const bm=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.4,transparent:true,opacity:.95}),sg=new THREE.SphereGeometry(1,8,6),dm=new THREE.MeshBasicMaterial({color:0x7fd7ff,transparent:true,opacity:.85}),dg=new THREE.SphereGeometry(.028,6,4);const NEED=240,WH=new THREE.Color(0xffffff),soap=k=>DMATS.forEach(m=>m.color.lerp(WH,k));const blanket=()=>{for(let i=0;i<170;i++){const b=new THREE.Mesh(sg,bm);let x=-1.3+Math.random()*2.5,y=.42+Math.random()*1.3,z=(Math.random()<.5?-1:1)*(.6+Math.random()*.12);const q=Math.random();if(q<.2){x=-1.33;z=(Math.random()-.5)*1.3}else if(q<.32){y=1.72;z=(Math.random()-.5)*1.3}b.position.set(x,y,z);b.userData.r=.07+Math.random()*.08;b.userData.g=0;b.scale.setScalar(.001);grp.add(b);foam.push(b)}};let phase=1,foam=[],drops=[],down=false,last=0,over=false;const d0=st.dirt||0,was={en:ctrl.enabled,ar:ctrl.autoRotate,sp:ctrl.autoRotateSpeed};ctrl.enabled=false;ctrl.autoRotate=true;ctrl.autoRotateSpeed=2.4;const tool=document.createElement('div');tool.className='tool';tool.textContent='🧽';stage.appendChild(tool);const hit=e=>{const r=el.getBoundingClientRect();v2.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(v2,cam);return ray.intersectObjects(targets,false)[0]};const move=e=>{const r=stage.getBoundingClientRect();tool.style.left=(e.clientX-r.left)+'px';tool.style.top=(e.clientY-r.top)+'px';if(!down||over)return;const now=performance.now();if(now-last<30)return;last=now;const hh=hit(e);if(!hh)return;const p=rk.worldToLocal(hh.point.clone());if(phase===1){for(let i=0;i<5;i++){const b=new THREE.Mesh(sg,bm);b.position.copy(p).add(new THREE.Vector3((Math.random()-.5)*.24,(Math.random()-.5)*.24,(Math.random()-.5)*.24));b.userData.r=.06+Math.random()*.08;b.userData.g=0;b.scale.setScalar(.001);grp.add(b);foam.push(b)}tool.style.transform='translate(-50%,-50%) rotate('+(Math.sin(now/60)*20)+'deg)';const pct=Math.min(1,foam.length/NEED/2.5);applyDirt(d0*(1-.4*pct),st.dirtRed);soap(pct*.8);ui.prog(1,pct);if(pct>=1){blanket();phase=2;tool.textContent='🚿';ui.prog(2,0)}}else{for(let i=0;i<3;i++){const d=new THREE.Mesh(dg,dm);d.position.copy(p).add(new THREE.Vector3((Math.random()-.5)*.12,.2+Math.random()*.25,(Math.random()-.5)*.12));d.userData.v=0;grp.add(d);drops.push(d)}foam.forEach(b=>{if(!b.userData.gone&&b.position.distanceTo(p)<.36)b.userData.gone=1});const left=foam.filter(b=>!b.userData.gone).length/foam.length;applyDirt(d0*.6*left,st.dirtRed);soap(left*.8);ui.prog(2,1-left);if(left<.1)finish(true)}};const dn=e=>{down=true;try{el.setPointerCapture(e.pointerId)}catch(_){}move(e)},up=()=>{down=false};['pointerdown','pointermove','pointerup','pointercancel'].forEach((ev,i)=>el.addEventListener(ev,[dn,move,up,up][i]));anim=()=>{foam.forEach(b=>{if(b.userData.gone){b.scale.multiplyScalar(.82);b.position.y-=.012}else if(b.userData.g<1){b.userData.g=Math.min(1,b.userData.g+.12);b.scale.setScalar(b.userData.r*b.userData.g)}});for(let i=drops.length-1;i>=0;i--){const d=drops[i];d.userData.v+=.004;d.position.y-=d.userData.v;if(d.position.y<0){grp.remove(d);drops.splice(i,1)}}};function finish(ok){if(over)return;over=true;['pointerdown','pointermove','pointerup','pointercancel'].forEach((ev,i)=>el.removeEventListener(ev,[dn,move,up,up][i]));tool.remove();foam.forEach(b=>b.userData.gone=1);setTimeout(()=>{rk.remove(grp);anim=null;if(ok){st.dirt=0;applyDirt(0)}else applyDirt(st.dirt,st.dirtRed);ctrl.enabled=was.en;ctrl.autoRotate=was.ar;ctrl.autoRotateSpeed=was.sp;ui.done(ok)},650)}return{cancel:()=>finish(false)}},
+ wash(done){const grp=new THREE.Group();rk.add(grp);const bm=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.4,transparent:true,opacity:.96}),sg=new THREE.SphereGeometry(1,10,8),bs=[];
+  for(let i=0;i<110;i++){const b=new THREE.Mesh(sg,bm);let x=-1.3+Math.random()*2.5,y=.42+Math.random()*1.3,z=(Math.random()<.5?-1:1)*(.6+Math.random()*.12);if(Math.random()<.22){x=-1.33;z=(Math.random()-.5)*1.3}b.position.set(x,y,z);b.userData.r=.05+Math.random()*.09;b.userData.dl=Math.random()*.9;b.scale.setScalar(.001);grp.add(b);bs.push(b)}
+  const drops=[],dm=new THREE.MeshBasicMaterial({color:0x7fd7ff,transparent:true,opacity:.75}),dg=new THREE.CylinderGeometry(.012,.012,.2,4);const t0=performance.now(),d0=st.dirt||0;
+  anim=now=>{const t=(now-t0)/1000;
+   if(t<2.3)bs.forEach(b=>{const k=Math.max(0,Math.min(1,(t-b.userData.dl)/.6));b.scale.setScalar(b.userData.r*k)});
+   else if(t<4.5){if(drops.length<140)for(let i=0;i<5;i++){const dr=new THREE.Mesh(dg,dm);dr.position.set(-1.4+Math.random()*2.7,2.2+Math.random()*.3,(Math.random()-.5)*1.7);grp.add(dr);drops.push(dr)}
+     drops.forEach(dr=>{dr.position.y-=.07;if(dr.position.y<.05)dr.position.y=2.3});const k=(t-2.3)/2.2;bs.forEach(b=>{b.scale.setScalar(b.userData.r*Math.max(0,1-k*1.4));b.position.y-=.003});applyDirt(d0*(1-k),st.dirtRed)}
+   else{rk.remove(grp);st.dirt=0;applyDirt(0);anim=null;if(done)done()}}}};}
+return{async show(stage,cfg){await ensure();if(!api||api.stage!==stage){stage.querySelector('.g3dl')?.remove();api=build(stage)}api.set(cfg);try{await Promise.all(['700 40px "Aref Ruqaa"','40px Jomhuria','40px Lalezar','700 40px "Reem Kufi"','40px Rakkas','700 40px Lemonada'].map(f=>document.fonts.load(f,'ركشة')))}catch(e){}api.set(cfg);return api},get api(){return api}};})();
+function cfg3(){const g=garage(),eq=g.eq||{},f=id=>SHOP.find(s=>s.id===id),dd=dirtOf();return{tassel:f(eq.tassel)?.c||null,stripe:f(eq.stripe)?.c||null,led:f(eq.led)?.c[0]||null,phr:g.sel.filter(i=>ITEMS[i]&&phraseOwn(i)).slice(0,3).map(i=>ITEMS[i]),back:backOf(g),emb:eq.emb||null,...Object.fromEntries(Object.keys(DECON).map(k=>{const d=DECO.find(x=>x.id===eq['d_'+k]);return[k,d?d.v:null]})),dirt:dd.d,dirtRed:dd.red}}
+function garageView(){
+  const g=garage(),eq=g.eq||{};
+  $('gsub').innerHTML=`عندك <b class="coin">${coins()} قرش</b>. كل إجابة صاح بـ10 قروش.`;
+  if(!$('g3d')){$('gview').innerHTML=`<p class="myname" id="g3name"></p><div class="g3d" id="g3d"><p class="g3dl">بنجهز ركشتك…</p><p class="g3tip">اسحب عشان تلف</p></div><div class="g3c"><button class="pill" id="g3drive" aria-pressed="false">سوق</button><button class="pill" id="g3horn">بوري</button></div>`;
+    $('g3horn').onclick=()=>honk((garage().eq||{}).horn);$('g3drive').onclick=()=>{const on=$('g3drive').getAttribute('aria-pressed')!=='true';$('g3drive').setAttribute('aria-pressed',on);$('g3drive').textContent=on?'وقف':'سوق';if(R3.api)R3.api.drive(on);if(on)honk((garage().eq||{}).horn)}}
+  $('g3name').textContent=g.name?'ركشة '+g.name:'';
+  if(!washing)R3.show($('g3d'),cfg3()).catch(()=>{$('gview').innerHTML=rkHTML()});
+  if(!washing){const dd=dirtOf(),pc=Math.round(dd.d*100);let wb=$('gwash');if(!wb){wb=document.createElement('div');wb.id='gwash';wb.className='gwash';$('gview').appendChild(wb)}
+   wb.innerHTML=`<div class="dbar"><span>وساخة الركشة ${dd.red&&pc?'(غبار أحمر) ':''}${pc}%</span><i><b style="width:${pc}%"></b></i></div>${pc>=5?`<button class="btn wash" id="gwashb" ${washing?'disabled':''}>🧽 اجلخ الركشة بـ${WASH_P} قرش</button>`:'<p class="clean">نضيفة ولامعة ✨</p>'}${pc>=60?'<p class="tag">الركاب ما بحبو الركشة الوسخانة، وبيدفعو أقل!</p>':''}`;
+   if($('gwashb'))$('gwashb').onclick=()=>{if(washing)return;if(coins()<WASH_P){$('gsub').textContent=`محتاج ${WASH_P-coins()} قرش زيادة عشان تجلخها.`;beep(false);return}if(!R3.api||!R3.api.scrub){addCoins(-WASH_P);ls.set('rk-dirt',{d:0,red:false});garageView();return}
+     addCoins(-WASH_P);washing=true;$('g3d').scrollIntoView({behavior:'smooth',block:'center'});
+     const wb=$('gwash');wb.innerHTML=`<p class="scr" id="scrt">🧽 ليف الركشة بإصبعك، حك عليها لحدي ما تتملي صابون</p><div class="dbar"><span id="scrl">الصابون</span><i><b id="scrb" style="width:0%;background:#fff"></b></i></div>`;
+     R3.api.scrub({prog(ph,p){if(ph===2&&!wb.dataset.p2){wb.dataset.p2=1;$('scrt').textContent='🚿 هسي اشطفها بالموية، مرق إصبعك على الصابون';$('scrl').textContent='الشطيف';$('scrb').style.background='#7fd7ff';beep(true)}$('scrb').style.width=Math.round(p*100)+'%'},
+       done(ok){washing=false;delete wb.dataset.p2;if(ok){ls.set('rk-dirt',{d:0,red:false});zag('لمعت!');beep(true)}garageView()}})}}
+  if($('gname').value!==g.name)$('gname').value=g.name;
+  const card=(key,label,price,own,on,extra='')=>`<button class="gi" data-k="${key}" data-p="${price}" aria-pressed="${on}">${extra}${label}<small>${on?'على الركشة':own?'عندك، اضغط عشان تلبسها':`${price} قرش`}</small></button>`;
+  let html=`<h3 class="gcat">عبارات (لحدي 3)</h3><div class="gitems">${ITEMS.map((it,i)=>card('p'+i,`<span class="${it.f}">${it.t}</span>`,PPRICE[i],phraseOwn(i),g.sel.includes(i))).join('')}</div>`;
+  const cu=g.custom||{t:'',f:'ruq',c:'#f2c200',s:'#141210'},cuOwn=owned().includes('b-custom');
+  html+=`<h3 class="gcat">ضهر الركشة: الكتابة</h3><div class="gitems">${BACKS.map(b=>card(b.id,`<span class="${b.f}">${b.t}</span>`,b.p,owned().includes(b.id),eq.back===b.id)).join('')}${card('b-custom','✍️ اكتب العاوزو',CUSTOM_P,cuOwn,eq.back==='b-custom')}</div>`;
+  if(cuOwn)html+=`<div class="cued"><label for="cut">كتابتك (لحدي 18 حرف)</label><input id="cut" maxlength="18" value="${esc(cu.t)}" placeholder="مثلاً: ود الحلة"><div class="cuf">${CFONTS.map(([f,n])=>`<button class="pill${cu.f===f?' on':''}" data-cf="${f}"><span class="${f}">${n}</span></button>`).join('')}</div><div class="cuc">${CCOLS.map(([c,s],i)=>`<button class="sw2${cu.c===c?' on':''}" data-cc="${i}" style="background:${c};box-shadow:inset 0 0 0 4px ${s}" aria-label="لون ${i+1}"></button>`).join('')}</div><p class="cupv ${cu.f}" style="color:${cu.c};text-shadow:2px 2px 0 ${cu.s}">${esc(cu.t)||'…'}</p></div>`;
+  for(const cat of Object.keys(DECON))html+=`<h3 class="gcat">${DECON[cat]}</h3><div class="gitems">${DECO.filter(d=>d.cat===cat).map(d=>card('d:'+d.id,`<span class="emb">${d.e}</span> ${d.n}`,d.p,owned().includes(d.id),eq['d_'+cat]===d.id)).join('')}</div>`;
+  html+=`<h3 class="gcat">ضهر الركشة: رسمة</h3><div class="gitems">${EMBS.map(e=>card('e:'+e.id,`<span class="emb">${e.e}</span> ${e.n}`,e.p,owned().includes('e-'+e.id),eq.emb===e.id)).join('')}</div>`;
+  for(const cat of ['tassel','stripe','led','horn'])html+=`<h3 class="gcat">${CATN[cat]}</h3><div class="gitems">${SHOP.filter(s=>s.cat===cat).map(s=>card(s.id,s.n,s.p,owned().includes(s.id),eq[cat]===s.id,s.c?`<i class="sw" style="background:linear-gradient(90deg,${s.c.length>1?s.c.join(','):s.c[0]+','+s.c[0]})"></i>`:'')).join('')}</div>`;
+  $('gitems').innerHTML=html;
+  $('gitems').querySelectorAll('.gi').forEach(b=>b.onclick=()=>{const k=b.dataset.k,p=+b.dataset.p,g=garage();g.eq=g.eq||{};
+    if(k.startsWith('d:')){const d=DECO.find(x=>x.id===k.slice(2));if(!owned().includes(d.id)&&!buy(d.id,p))return;const kk='d_'+d.cat;g.eq[kk]=g.eq[kk]===d.id?null:d.id}
+    else if(k.startsWith('e:')){const id=k.slice(2);if(!owned().includes('e-'+id)&&!buy('e-'+id,p))return;g.eq.emb=g.eq.emb===id?null:id}
+    else if(k.startsWith('b-')){if(!owned().includes(k)&&!buy(k,p))return;g.eq.back=g.eq.back===k?null:k;if(k==='b-custom'&&!g.custom)g.custom={t:'',f:'ruq',c:'#f2c200',s:'#141210'}}
+    else if(k[0]==='p'){const i=+k.slice(1);if(!phraseOwn(i)&&!buy(k,p))return;g.sel=g.sel.includes(i)?g.sel.filter(x=>x!==i):[...g.sel,i].slice(-3)}
+    else{const s=SHOP.find(x=>x.id===k);if(!owned().includes(k)&&!buy(k,p))return;g.eq[s.cat]=g.eq[s.cat]===k?null:k;if(s.cat==='horn'&&g.eq.horn)honk(k)}
+    ls.set('rk-garage',g);garageView()});
+  if($('cut')){const save=f=>{const g=garage();g.custom=Object.assign(g.custom||{t:'',f:'ruq',c:'#f2c200',s:'#141210'},f);g.eq=g.eq||{};g.eq.back='b-custom';ls.set('rk-garage',g)};
+    let tm;$('cut').oninput=e=>{const v=e.target.value.slice(0,18);save({t:v});const pv=$('gitems').querySelector('.cupv');if(pv)pv.textContent=v||'…';clearTimeout(tm);tm=setTimeout(()=>{if(R3.api)R3.api.set(cfg3())},350)};
+    $('gitems').querySelectorAll('[data-cf]').forEach(b=>b.onclick=()=>{save({f:b.dataset.cf});garageView()});
+    $('gitems').querySelectorAll('[data-cc]').forEach(b=>b.onclick=()=>{const [c,s]=CCOLS[+b.dataset.cc];save({c,s});garageView()})}
+}
+let washing=false;
+const RIGHT=['لولولولولي!','مكنة!','عليك الله إنت سمح!','ده الكلام!','حبوبة بتزغرد ليك!'];
+const STK=['ماشي؟','نفسي أقطع الكبري','قدمني بس راس الشارع','المعقول بس','كم المشوار؟','على جنب يا حاج','نزلني هنا','قدام شوية','عين الحسود فيها عود','أركب أركب'];
+const WRONG=['سجمي!','يا زول ركز!','الركشة كحت…','لا لا لا يا حبيب'];
+const HAB=['حبوبة قالت: ديل الاتنين غلط عديل، الباقي عليكم.','حبوبة رفعت نضارتها وشطبت اتنين.','حبوبة: يا جنا ده كلام؟ وشالت اتنين.'];
+const GRP=['عمك عثمان: متأكد مية المية.','خالتك آمنة: ربنا يوفقكم يا جنا.','ود خالتك: ما عارف بس صوت.','زول ما معروف دخل القروب وصوت.','جارتكم: السؤال ده سألت منو بتي.'];
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S,best=0,tm=null,left=T,snd=true,ac=null;
+try{best=+localStorage.getItem('rk-best')||0}catch(e){}
+
+
+const PAX=[
+{n:'ست الشاي',f:1,hat:'tob',c:'#e0256f',c2:'#ff8fb8',bg:'#f2c200',hi:['يا ولدي وديني السوق، بس جاوبني دي أول.','قبل ما أنزل، عندي ليك سؤال على حساب الشاي.'],ok:['عليك الله ده شاي على حسابي!','سمح، أشرب كبايتك بالهناء.'],no:['سجمي! أشرب ليك كباية شاي وفكر تاني.','الشاي برد وإنت لسه ما عرفتها؟']},
+{n:'طالب جامعة',hat:'hair',gl:1,c:'#2a7de1',bg:'#7fd7ff',hi:['محاضرتي فاتت خلاص، خليني أسألك سؤال.','عندي امتحان بكرة، أختبرك إنت أول.'],ok:['ده كلام دكاترة يا زول!','لو كنت معانا في الدفعة كنت طلعت الأول.'],no:['حتى أنا كنت بعرفها، والله!','دي ما في المنهج… بس كان المفروض تعرفها.']},
+{n:'حاج راجع من السوق',hat:'emma',c:'#f4f1ea',bg:'#18a957',hi:['قيف قيف! خت القفة دي ورا وجاوبني.','يا ولدي، ناس الليلة ديل بيعرفوا دي؟'],ok:['بارك الله فيك، ربنا يزيدك.','ده الكلام! أبوك رباك صاح.'],no:['ناس الليلة ديل ما بيعرفوا حاجة.','لا حول ولا قوة إلا بالله…']},
+{n:'عريس مستعجل',hat:'hair',c:'#c8301e',bg:'#ff3d8b',hi:['أسرع يا زول، العرس فاتني! بس جاوب دي.','الجرتق بعد ساعة، أسألك وإنت سايق.'],ok:['لولولولي! إنت معزوم في العرس.','عفارم! بختك المرة الجاية إنت.'],no:['يا زول ركز، العروس منتظرة!','كدا حنصل بعد ما العرس يخلص.']},
+{n:'حبوبة',f:1,hat:'tob',gl:1,c:'#f4f1ea',c2:'#f4f1ea',bg:'#c97a1c',hi:['يا جنا وديني بيت بتي، وأسألك قبل ما نصل.','تعال يا جنا، خليني أشوف أمك علمتك شنو.'],ok:['ربنا يحفظك يا جنا.','ده ولدي ده! تعال أديك قرشين.'],no:['يا جنا إنت اتربيت وين؟','أمشي أسأل أمك، ما تجي تاني.']},
+{n:'مغترب راجع',hat:'cap',gl:1,c:'#35312b',c2:'#f2c200',bg:'#2a7de1',hi:['جاي من الخليج بعد عشرة سنين، خليني أشوف لسه سوداني ولا.','الخرطوم اتغيرت شديد! بس دي لسه بعرفها؟'],ok:['والله ما نسيت!','الغربة ما غيرتك يا زول.'],no:['ده إنت طولت بره أكتر مني.','الغربة لعبت بيك.']},
+{n:'كمساري الحافلة',hat:'hair',c:'#18a957',bg:'#f2c200',hi:['زح يا سواق، خليني أسألك أنا المرة دي.','عربي عربي! بس قبل ما أنزل جاوبني.'],ok:['أركب أركب، عفارم!','إنت حافلة كاملة يا زول!'],no:['نزل نزل!','الفكة ما معاك والإجابة كمان؟']},
+{n:'عروس الحنة',f:1,hat:'tob',c:'#c8301e',c2:'#e8a020',bg:'#f2c200',hi:['وديني الكوافير، الحنة الليلة! بس دي أول.','صاحباتي منتظراتني، أسألك سؤال على الطريق.'],ok:['زغرودة ليك! لولولولي!','حطيتك في قائمة المعزومين.'],no:['الحنة حتبرد يا زول!','كدا حتفوتني الدلوكة.']}];
+function paxSVG(p){
+  const head=p.hat==='tob'?`<path d="M20 42 Q20 13 40 13 Q60 13 60 42 Q60 54 52 58 L28 58 Q20 54 20 42Z" fill="${p.c2}"/>`:'';
+  const top=p.hat==='emma'?`<ellipse cx="40" cy="23" rx="17" ry="9" fill="#fff" stroke="#d8d2c4" stroke-width="2"/><path d="M27 22 Q40 15 53 22" stroke="#d8d2c4" stroke-width="2" fill="none"/>`:p.hat==='cap'?`<path d="M26 29 Q40 14 54 29Z" fill="${p.c2}"/><rect x="40" y="27" width="20" height="4" rx="2" fill="${p.c2}"/>`:p.hat==='hair'?`<path d="M26 33 Q40 16 54 33 Q50 25 40 24 Q30 25 26 33Z" fill="#1a1410"/>`:'';
+  const r=p.hat==='tob'?11:13,cy=p.hat==='tob'?38:36;
+  return `<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="40" fill="${p.bg}"/><path d="M12 80 Q12 56 40 54 Q68 56 68 80Z" fill="${p.c}"/>${head}<circle cx="40" cy="${cy}" r="${r}" fill="#8a5a3c"/>${top}<circle cx="35" cy="${cy}" r="1.8" fill="#1a1410"/><circle cx="45" cy="${cy}" r="1.8" fill="#1a1410"/><path d="M35 ${cy+5} Q40 ${cy+9} 45 ${cy+5}" stroke="#1a1410" stroke-width="1.8" fill="none"/>${p.gl?`<g stroke="#1a1410" stroke-width="1.5" fill="none"><circle cx="35" cy="${cy}" r="4"/><circle cx="45" cy="${cy}" r="4"/><path d="M39 ${cy} h2"/></g>`:''}</svg>`;
+}
+const paxNow=()=>PAX[(S.pax||[0])[S.st%((S.pax||[0]).length)]];
+function paxHTML(){const p=paxNow();return `<div class="pax">${paxSVG(p)}<div class="bub"><b>${p.n} ${p.f?'ركبت':'ركب'} معاك</b><p>«${rnd(p.hi)}»</p></div></div>`}
+function fresh(mode,names){
+  if(mode==='daily'){const seq=dailySeq();SS=buildSS(seq);return{mode,scr:'q',per:1,plan:SS.map(()=>[0]),seq,marks:[],unl:[],st:0,k:0,fuel:FUEL,teams:[{n:'إنت',c:COLORS[0],score:0,right:0,streak:0,help:{h:1,w:1,j:1}}],ord:null,ans:null,hid:[],poll:null,msg:'',steal:null,first:null,tlim:T,stall:false,setup:S.setup}}
+  SS=STOPS;
+  const tn=mode==='solo'?['إنت']:names,per=mode==='solo'?SOLO_PER:tn.length;
+  return{mode,scr:'city',per,plan:SS.map(s=>shuf(s.q.map((_,i)=>i)).slice(0,per)),st:0,k:0,fuel:FUEL,
+    teams:tn.map((n,i)=>({n,c:COLORS[i],score:0,right:0,streak:0,help:{h:1,w:1,j:1}})),
+    ord:null,ans:null,hid:[],poll:null,msg:'',steal:null,first:null,tlim:T,stall:false,unl:[],setup:S.setup};
+}
+const turnT=()=>S.mode==='solo'?0:(S.k+S.st)%S.teams.length;
+const actT=()=>S.steal?S.steal.t:turnT();
+const team=()=>S.teams[actT()];
+const cur=()=>SS[S.st].q[S.plan[S.st][S.k]];
+const pos=i=>i*(100/(SS.length-1));
+function show(id){for(const s of['start','setup','play','end','garage','tv','levels'])$('s-'+s).hidden=s!==id;$('home').hidden=id==='start'}
+
+function boardInit(){
+  if(S.mode==='solo'){
+    $('board').innerHTML=`<div class="route">${SS.map((s,i)=>`<div class="stop${i===SS.length-1?' home':''}" style="inset-inline-start:${pos(i)}%"><i></i><b>${s.c}</b></div>`).join('')}<div class="rkm" id="rk0"><img src="img/rk-side-l.webp" alt=""></div></div>`;
+  }else{
+    $('board').innerHTML=`<div class="lanes">${S.teams.map((t,i)=>`<div class="lane" id="ln${i}"><b>${esc(t.n)}</b><div class="trk"><div class="rkm" id="rk${i}" style="--rk:${t.c}"><img src="img/rk-side-l.webp" alt=""></div></div><em id="sc${i}">0</em></div>`).join('')}</div>`;
+  }
+}
+function boardUpd(){
+  if(S.mode==='solo'){
+    document.querySelectorAll('.stop').forEach((e,i)=>{e.classList.toggle('done',i<S.st);e.classList.toggle('now',i===S.st)});
+    $('rk0').style.insetInlineStart=pos(S.st)+'%';
+  }else{
+    const a=actT(),q=S.scr==='q'||S.scr==='turn';
+    S.teams.forEach((t,i)=>{
+      $('rk'+i).style.insetInlineStart=`calc((100% - 50px)*${Math.min(1,t.right/SS.length)})`;
+      $('sc'+i).textContent=t.score;
+      $('ln'+i).classList.toggle('act',q&&i===a);
+    });
+  }
+}
+function hud(){
+  const t=team(),q=S.scr==='q';
+  if(S.mode==='daily')$('who').innerHTML=`<span class="who" style="background:#ff3d8b">رحلة اليوم #${dayNo()}</span>`;
+  else if(S.mode==='solo'&&S.lvl!=null)$('who').innerHTML=`<div class="fuel">المرحلة ${S.lvl+1} · البنزين <span>${Array.from({length:LV_F},(_,i)=>`<i class="${i<S.fuel?'on':''}"></i>`).join('')}</span></div>`;
+  else if(S.mode==='solo')$('who').innerHTML=`<div class="fuel">البنزين <span>${Array.from({length:FUEL},(_,i)=>`<i class="${i<S.fuel?'on':''}"></i>`).join('')}</span></div>`;
+  else $('who').innerHTML=`<span class="who" style="background:${t.c}">${S.steal?'سرقة: ':''}${esc(t.n)}</span>`;
+  $('slab').textContent=S.mode==='solo'?'النقاط':'نقاط الفريق';
+  $('score').textContent=t.score;
+  $('streak').textContent=t.streak>=2?`${t.streak} صاح ورا بعض`:'';
+  $('timer').style.visibility=q?'visible':'hidden';
+  $('tools').hidden=!q;
+  for(const k of['h','w','j'])$('l'+k).disabled=!t.help[k]||!!S.ans||!q;
+}
+function glass(){
+  const f=left/(S.tlim||T);
+  $('tea').setAttribute('y',4+(1-f)*48);
+  $('secs').textContent=Math.ceil(left);
+  $('timer').classList.toggle('low',left<6&&!S.ans);
+}
+function startT(sec){stopT();S.tlim=sec;left=sec;glass();tm=setInterval(()=>{left=Math.max(0,left-.1);glass();if(left<=0)pick(-1)},100)}
+function stopT(){clearInterval(tm);tm=null}
+
+function render(){
+  $('best0').textContent=best?`أعلى نتيجة فردية عندك: ${best} نقطة`:'';
+  if(S.mode==='tv'&&(S.scr==='tv'||S.scr==='tvend')){tvRender();return}
+  if(S.scr==='garage'){show('garage');garageView();return}
+  if(S.scr==='start'){const dn=ls.get('rk-daily-'+today(),null);$('daily').textContent=dn?'نتيجة اليوم':'رحلة اليوم';$('dinfo').textContent=`رحلة اليوم #${dayNo()}: ${dn?`جبت ${dn.right} من ${DAILY_N}، تعال بكرة`:'10 أسئلة جديدة كل يوم'} · عداد الأيام: ${streakNow()} · قروشك: ${coins()}`;{const nl=nextLv();$('play1s').textContent=`المرحلة ${nl+1}: ${LVS[nl].c}`}show('start');$('stk0').innerHTML=shuf(STK).slice(0,4).map(x=>`<span class="stk">${x}</span>`).join('');return}
+  if(S.scr==='setup'){show('setup');setupView();return}
+  if(S.scr==='levels'){show('levels');levelsView();return}
+  if(S.scr==='end'){show('end');endView();return}
+  show('play');boardUpd();hud();
+  if(S.scr==='mini'){miniRender();return}
+  if(S.scr==='nofuel'){const cc=$('card'),w=coins(),stp=SS[S.st];
+    cc.innerHTML=`<div class="city"><img class="drive" src="img/rk-side-l.webp" alt="" style="filter:grayscale(.4)"><p class="kick">المرحلة ${S.st+1} · ${stp.c} · سؤال ${S.k+1} من ${S.per}</p><h2>البنزين خلص!</h2><p>الركشة وقفت في نص الشارع. املا البنزين وكمل من نفس المكان، بس المرحلة حتديك نجمة وحدة بس.</p><p class="coin">قروشك: ${w} قرش</p>
+    <div class="acts"><button class="btn" id="nfbuy" ${w<REFUEL?'disabled':''}>املا البنزين بـ${REFUEL} قرش</button><button class="btn drv" id="nfdrive">🛺 سوق الركشة ولم قروش</button><button class="btn alt" id="nfre">عيد المرحلة من الأول</button></div>${w<REFUEL?`<p class="tag">ناقصك ${REFUEL-w} قرش. سوق الركشة، لقط ركاب وقروش، وارجع املا البنزين.</p>`:''}</div>`;
+    $('nfbuy').onclick=()=>{if(coins()<REFUEL)return;ls.set('rk-coins',coins()-REFUEL);ls.set('rk-lvhold',null);S.fuel=LV_F;S.refuel=1;S.scr='q';zag('اتملت!');next()};
+    $('nfdrive').onclick=()=>{ls.set('rk-lvhold',S);ls.set('rk-drive-cfg',cfg3());location.href=new URL('drive.html',location.href).href};
+    $('nfre').onclick=()=>playLevel(S.lvl);return}
+  const s=SS[S.st],c=$('card');
+  if(S.scr==='city'){
+    c.innerHTML=`<div class="city"><img class="drive" src="img/rk-drive.gif" alt=""><span class="stk">${rnd(STK)}</span><p class="kick">${S.lvl!=null?'المرحلة':'المحطة'} ${S.st+1} من ${SS.length}</p><h2>${s.c}</h2><p class="tag">${s.t}</p><p>${s.n}</p>${paxHTML()}<button class="btn" id="go">${S.st&&S.lvl==null?'يلا نواصل':'يلا نمشي'}</button></div>`;
+    $('go').onclick=()=>{au();honk(eqOf().horn);if(S.mode==='team'){S.scr='turn';render()}else{S.scr='q';newQ()}};
+    $('go').focus({preventScroll:true});return;
+  }
+  if(S.scr==='turn'){
+    const t=S.teams[turnT()];
+    c.innerHTML=`<div class="city turn"><p class="kick">${s.c} · ${s.t}</p><h2 style="color:${t.c}">الدور على فريق ${esc(t.n)}</h2><p>أدوا الموبايل للفريق. أول ما تضغطوا، الشاي بيبدأ يبرد.</p><button class="btn" id="go">جاهزين</button></div>`;
+    $('go').onclick=()=>{S.scr='q';newQ()};
+    $('go').focus({preventScroll:true});return;
+  }
+  const q=cur(),a=S.ans,firstO=S.first!=null&&S.first>=0?S.ord[S.first]:null;
+  const btns=S.ord.map((o,i)=>{
+    const hid=S.hid.includes(o),wrong1=i===S.first;
+    const cls=a?(o===0?'ok':(i===a.i||wrong1?'no':'')):(wrong1?'no':'');
+    const pb=S.poll&&S.poll[o]!=null?`<span class="pb" style="--w:${S.poll[o]}%"></span><em>${S.poll[o]}%</em>`:'';
+    return `<button class="a ${cls}" data-i="${i}" ${a||hid||wrong1?'disabled':''} ${hid?'style="visibility:hidden"':''}>${pb}<span>${q[o+1]}</span></button>`;
+  }).join('');
+  const last=S.k===S.per-1,stall=S.mode==='solo'&&S.fuel<=0&&!(S.lvl!=null&&last);
+  const nl=stall?(S.lvl!=null?'البنزين خلص':'شوف نتيجتك'):(last&&S.lvl!=null)?'شوف نجومك':(last?(S.st===SS.length-1?'وصلنا!':'المحطة الجاية'):(S.mode==='team'?'الفريق الجاي':'السؤال الجاي'));
+  let info='';
+  if(a){
+    const by=S.teams[a.ti];
+    if(a.ok)info=`<p><b>+${a.pts} نقطة${S.mode==='team'?' لفريق '+esc(by.n):''}</b>${a.bonus?' · فيها بونص الزغرودة':''}${a.coins?` · <span class="coin">+${a.coins} قرش</span>`:''}</p>`;
+    else if(S.mode==='team')info='<p>ولا فريق جاب الإجابة المرة دي.</p>';
+    else info=S.fuel>0?`<p>صرفت جالون بنزين، فضل ${S.fuel}.</p>`:'<p>البنزين خلص والركشة وقفت.</p>';
+  }
+  const fb=a?`<div class="fb ${a.ok?'good':'bad'}"><p class="disp big">${a.line}</p>${a.by?`<p class="by">${a.by}</p>`:''}${a.ok?'':`<p><b>الإجابة:</b> ${q[1]}</p>`}<p>${q[5]}</p>${info}<button class="btn" id="nx">${nl}</button></div>`:'';
+  const who=(S.mode==='team'?` · فريق ${esc(S.teams[turnT()].n)}`:` · سؤال ${S.k+1} من ${S.per}`)+(S.pax?` · ${paxNow().n} ${paxNow().f?'بتسألك':'بيسألك'}`:'');
+  c.innerHTML=`<p class="kick">${s.c} · ${s.t}${who}</p>${q[6]?`<img class="qimg" src="${q[6]}" alt="">`:''}<h2 class="q">${q[0]}</h2><div class="ans">${btns}</div>${S.msg?`<p class="msg">${S.msg}</p>`:''}${fb}`;
+  c.querySelectorAll('.a').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+  if($('nx')){$('nx').onclick=next;$('nx').focus({preventScroll:true})}
+}
+function newQ(){S.ord=shuf([0,1,2,3]);S.hid=[];S.poll=null;S.msg='';S.ans=null;S.steal=null;S.first=null;render();startT(T)}
+function shake(){const c=$('card');c.classList.remove('shk');void c.offsetWidth;c.classList.add('shk')}
+function pick(i){
+  if(S.ans||S.scr!=='q')return;
+  stopT();
+  const ti=actT(),t=S.teams[ti],o=i<0?-1:S.ord[i],ok=o===0;
+  if(ok){
+    t.wrong=0;t.streak++;const bonus=!S.steal&&t.streak>=3;
+    const pts=S.steal?50:100+Math.round(left*5)+(bonus?50:0);
+    t.score+=pts;t.right++;
+    zag(S.steal?'سرقة ناجحة!':(!S.steal&&t.streak>=5)?'مكنة!':bonus?'زغرودة مضاعفة!':'لولولولولي!');beep(true);
+    S.ans={i,ok:true,pts,bonus,ti,line:S.steal?`فريق ${esc(t.n)} سرقوها!`:(S.pax?`«${rnd(paxNow().ok)}»`:rnd(RIGHT)),by:S.pax&&!S.steal?paxNow().n:''};
+  }else{
+    t.streak=0;t.wrong=(t.wrong||0)+1;const arabi=t.wrong>=3;if(arabi)zag('شهادة عربية؟');beep(false);shake();
+    if(S.mode==='team'&&!S.steal){
+      const si=(ti+1)%S.teams.length;
+      S.first=i;S.steal={t:si};S.poll=null;
+      S.msg=`${arabi?'شكلكم كدا شهادة عربية ولا شنو؟ ':''}${i<0?'الزمن خلص على':'إجابة غلط من'} فريق ${esc(t.n)}! فرصة سرقة لفريق ${esc(S.teams[si].n)} بنص النقاط، عندكم ${TS} ثواني.`;
+      render();startT(TS);return;
+    }
+    if(S.mode==='solo')S.fuel--;
+    S.ans={i,ok:false,pts:0,ti,line:arabi?'شكلك كدا شهادة عربية ولا شنو؟':i<0?'الشاي برد والزمن مشى!':(S.pax?`«${rnd(paxNow().no)}»`:rnd(WRONG)),by:S.pax&&!arabi&&i>=0?paxNow().n:''};
+  }
+  if(S.ans){if(S.mode==='daily')S.marks.push(S.ans.ok?1:0);if(S.ans.ok){ls.set('rk-total',total()+1);const cn=10+(S.ans.bonus?5:0);addCoins(cn);S.ans.coins=cn}}
+  glass();render();
+}
+function next(){
+  if(S.mode==='solo'&&S.fuel<=0&&!(S.lvl!=null&&S.k>=S.per-1)){if(S.lvl!=null){S.ans=null;S.scr='nofuel';render();return}S.stall=true;return end()}
+  S.ans=null;S.steal=null;S.k++;
+  if(S.k>=S.per){S.k=0;
+    if(S.lvl!=null){const L=S.lvl,was=lvStars()[L]||0;if(!was&&MG_AT[L]){S.scr='mini';S.mg=newMini(MG_AT[L]);S.lvlEnd=1;render();return}return end()}
+    if(S.st>=SS.length-1)return end();
+    S.st++;if(S.mode==='daily'){S.scr='q';newQ();return}if(S.mode==='solo'&&MG_AT[S.st-1]){S.scr='mini';S.mg=newMini(MG_AT[S.st-1]);render();return}S.scr='city';render();return}
+  if(S.mode==='team'){S.scr='turn';render()}else newQ();
+}
+function end(){
+  stopT();S.scr='end';S.newBest=false;
+  if(S.lvl!=null){const L=S.lvl,all=lvStars(),was=all[L]||0,n=starsFor();ls.set('rk-lvhold',null);S.stars=n;S.better=n>was;if(n>was){all[L]=n;ls.set('rk-lv',all);addCoins((n-was)*5)}if(n>=1)zag(n===3?'مكنة!':'لولولولولي!');render();return}
+  if(S.mode==='solo'&&S.teams[0].score>best){best=S.teams[0].score;S.newBest=true;try{localStorage.setItem('rk-best',best)}catch(e){}}
+  if(S.mode==='team')zag('لولولولولي!');
+  if(S.mode==='daily'){const t=S.teams[0];const r={right:t.right,score:t.score,marks:S.marks,n:dayNo()};ls.set('rk-daily-'+today(),r);const st=ls.get('rk-streak',{last:'',n:0,b:0});if(st.last!==today()){st.n=st.last===yday()?st.n+1:1;st.last=today();st.b=Math.max(st.b||0,st.n);ls.set('rk-streak',st)}S.daily=r;addCoins(20);zag('لولولولولي!')}
+  render();
+}
+function soloTitle(){
+  const r=S.teams[0].right;
+  const p=r/TOTAL;return p>=.85?['سوداني أصلي','حبوبة فخورة بيك وقالت تعال اتغدى.']:p>=.65?['ود بلد وبت بلد','بس محتاج ونسة زيادة مع ناس البيت.']:p>=.4?['طولت بره يا زول','الحنين موجود، المعلومات شوية.']:['سجمك!','أمشي اسأل حبوبتك وتعال تاني.'];
+}
+const ranked=()=>S.teams.map((t,i)=>({...t,i})).sort((a,b)=>b.score-a.score);
+function shareText(){
+  if(S.mode==='daily'){const r=S.daily;return `ركشة اليوم #${r.n} · ${r.right}/${DAILY_N}\n${r.marks.map(m=>m?'🟨':'⬛').join('')}\nعداد الأيام: ${streakNow()}\nالعب رحلة اليوم وشوف بتجيب كم!`}
+  if(S.mode==='solo'){const t=S.teams[0];return `لعبت ركشة ${S.stall?'والركشة وقفت في '+SS[S.st].c:'ووصلت بيت حبوبة'}\nجبت ${t.right} من ${TOTAL} صاح و${t.score} نقطة\nلقبي: ${soloTitle()[0]}\nقدرك تغلبني؟`}
+  const r=ranked();
+  return `سباق ركشة\n${r.map((t,i)=>`${i+1}. فريق ${t.n}: ${t.score} نقطة`).join('\n')}\nمنو بيتحدانا؟`;
+}
+function endView(){
+  $('lnext').hidden=true;$('lmap').hidden=true;
+  $('again').textContent=S.mode==='daily'?'القائمة':'العب تاني';
+  $('endrk').innerHTML=rkHTML();
+  const unl=S.unl&&S.unl.length?`<p class="unl">فتحت عبارة جديدة لركشتك: ${S.unl.join('، ')}</p>`:'';
+  if(S.mode==='daily'){const r=S.daily,st=streakNow();
+    $('where').textContent=`رحلة اليوم #${r.n}`;
+    $('title').textContent=dailyTitle(r);
+    $('sub').textContent='رحلة جديدة بتطلع بكرة. ما تقطع العداد!';
+    $('res').innerHTML=`<p class="marks">${r.marks.map(m=>`<i class="${m?'y':''}"></i>`).join('')}</p><div class="stats"><div><b>${r.right}/${DAILY_N}</b><span>إجابة صاح</span></div><div><b>${r.score}</b><span>نقطة</span></div><div><b>${st}</b><span>عداد الأيام</span></div></div>`+unl;
+    $('wa').href='https://wa.me/?text='+encodeURIComponent(shareText());$('copied').textContent='';return}
+  if(S.mode==='solo'&&S.lvl!=null){const t=S.teams[0],L=S.lvl,n=S.stars,lastL=L===LVS.length-1;
+    $('again').textContent='عيد المرحلة';$('lmap').hidden=false;$('lnext').hidden=!(n>=1&&!lastL);
+    $('where').textContent=`المرحلة ${L+1}: ${LVS[L].c}`;
+    $('title').textContent=n===3?'مكنة!':n===2?'ود بلد وبت بلد':n===1?'عديت بالدفرة':'الركشة كحت!';
+    $('sub').textContent=S.refuel?'كملتها بعد ما مليت البنزين، فأخدت نجمة وحدة. عيدها من غير ما يخلص البنزين عشان التلاتة نجوم.':n===0?'محتاج 3 إجابات صاح على الأقل عشان تفتح المرحلة الجاية. جرب تاني!':lastL?'وصلت بيت حبوبة! خلصت كل المراحل.':n<3?'عديت! ولو عاوز التلاتة نجوم، عيد المرحلة من غير ما تغلط.':'تلاتة نجوم كاملة، حبوبة فخورة بيك.';
+    $('res').innerHTML=`<p class="lvstars" aria-label="${n} من 3 نجوم">${[0,1,2].map(k=>k<n?'<em>★</em>':'★').join('')}</p><div class="stats"><div><b>${t.right}/${S.per}</b><span>إجابة صاح</span></div><div><b>${S.refuel?'—':S.fuel}</b><span>جالونات فضلت</span></div><div><b>${t.score}</b><span>نقطة</span></div><div><b>${Object.values(lvStars()).reduce((a,b)=>a+b,0)}</b><span>كل نجومك</span></div></div>`+(S.better&&n?'<p class="unl">نجوم جديدة! وكسبت قروش زيادة</p>':'')+unl;
+    $('wa').href='https://wa.me/?text='+encodeURIComponent(`جبت ${n} نجوم في مرحلة ${LVS[L].c} في لعبة ركشة! 🛺`);$('copied').textContent='';return}
+  if(S.mode==='solo'){
+    const t=S.teams[0],tt=soloTitle();
+    $('where').textContent=S.stall?`البنزين خلص والركشة وقفت في ${SS[S.st].c}`:'وصلت بيت حبوبة!';
+    $('title').textContent=tt[0];
+    $('sub').textContent=tt[1]+(S.newBest?' ونتيجة جديدة، أعلى من أي مرة.':'');
+    $('res').innerHTML=`<div class="stats"><div><b>${t.right}/${TOTAL}</b><span>إجابة صاح</span></div><div><b>${t.score}</b><span>نقطة</span></div><div><b>${best}</b><span>أعلى نتيجة</span></div></div>`;
+  }else{
+    const r=ranked(),top=r.filter(t=>t.score===r[0].score);
+    $('where').textContent='كل الركشات وصلت بيت حبوبة!';
+    $('title').textContent=top.length>1?'تعادل!':`فريق ${r[0].n} كسب`;
+    $('sub').textContent=top.length>1?`${top.map(t=>t.n).join(' و')} قسموا الصينية.`:'حبوبة بتزغرد للفايزين، والباقين يغسلوا الصحون.';
+    $('res').innerHTML=`<ol class="rank">${r.map((t,i)=>`<li><i style="background:${t.c}">${i+1}</i><span>فريق ${esc(t.n)}<small>${t.right} إجابة صاح</small></span><em>${t.score}</em></li>`).join('')}</ol>`;
+  }
+  if(unl)$('res').insertAdjacentHTML('beforeend',unl);
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(shareText());
+  $('copied').textContent='';
+}
+function setupView(){
+  const n=S.setup.n;
+  document.querySelectorAll('#cnt button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.n===n)));
+  for(let i=0;i<4;i++){$('tr'+i).hidden=i>=n;const e=$('tn'+i);if(e.value!==S.setup.names[i])e.value=S.setup.names[i]}
+}
+function zag(t){const z=document.createElement('div');z.className='zag disp';z.textContent=t;document.body.appendChild(z);setTimeout(()=>z.remove(),1600)}
+function au(){if(!snd)return null;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac}catch(e){return null}}
+function beep(ok){
+  const a=au();if(!a)return;
+  try{
+  const t=a.currentTime,o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);
+  if(ok){
+    const l=a.createOscillator(),lg=a.createGain();l.frequency.value=17;lg.gain.value=170;l.connect(lg);lg.connect(o.frequency);
+    o.type='triangle';o.frequency.setValueAtTime(1050,t);o.frequency.linearRampToValueAtTime(1250,t+1.1);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.05);g.gain.setValueAtTime(.16,t+.95);g.gain.linearRampToValueAtTime(0,t+1.25);
+    l.start(t);o.start(t);l.stop(t+1.3);o.stop(t+1.3);
+  }else{
+    o.type='square';o.frequency.setValueAtTime(330,t);o.frequency.setValueAtTime(290,t+.22);
+    g.gain.setValueAtTime(0,t);g.gain.setValueAtTime(.1,t+.01);g.gain.setValueAtTime(0,t+.16);g.gain.setValueAtTime(.1,t+.23);g.gain.setValueAtTime(0,t+.4);
+    o.start(t);o.stop(t+.45);
+  }}catch(e){}
+}
+
+function dailyTitle(r){return r.right>=9?'مكنة!':r.right>=7?'ود بلد وبت بلد':r.right>=4?'طولت بره يا زول':'سجمك!'}
+function cardInfo(){
+  if(S.mode==='daily'){const r=S.daily;return{big:dailyTitle(r),l1:`رحلة اليوم #${r.n} · ${r.right} من ${DAILY_N}`,l2:`عداد الأيام: ${streakNow()}`,marks:r.marks}}
+  if(S.mode==='solo'){const t=S.teams[0];return{big:soloTitle()[0],l1:`جبت ${t.right} من ${TOTAL} · ${t.score} نقطة`,l2:S.stall?`الركشة وقفت في ${SS[S.st].c}`:'وصلت بيت حبوبة!'}}
+  const r=ranked(),tie=r.filter(t=>t.score===r[0].score).length>1;
+  return{big:tie?'تعادل!':`فريق ${r[0].n}`,l1:tie?'السباق انتهى بتعادل':'كسب سباق الركشات',l2:r.map(t=>`${t.n} ${t.score}`).join(' · ')};
+}
+async function makeCard(){
+  const W=1080,H=1920,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+  try{await Promise.all(['700 80px "Aref Ruqaa"','80px Jomhuria','80px Lalezar','700 80px "Reem Kufi"','80px Rakkas','700 80px Lemonada','800 40px Tajawal'].map(f=>document.fonts.load(f,'ركشة')))}catch(e){}
+  const img=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src='img/rk-side.webp'});
+  x.fillStyle='#141210';x.fillRect(0,0,W,H);
+  x.direction='rtl';x.textAlign='center';x.textBaseline='middle';
+  const spots=[[230,350,-6],[860,380,5],[190,1300,4],[880,1280,-5],[300,600,3],[820,620,-4]],cols=['#f2c200','#ff3d8b','#7fd7ff','#fff','#18a957','#f2c200'];
+  x.font='700 170px "Aref Ruqaa"';x.fillStyle='#f2c200';x.fillText('ركشة',540,230);
+  const g=garage();let y=520;
+  if(g.name){x.font='700 70px "Aref Ruqaa"';x.fillStyle='#f2c200';x.fillText('ركشة '+g.name,540,420)}
+  if(img){const iw=940,ih=iw*img.height/img.width,ix=70,iy=470;{const ld=SHOP.find(s=>s.id===(g.eq||{}).led);if(ld){x.save();const gr=x.createRadialGradient(ix+iw/2,iy+ih*.91,0,ix+iw/2,iy+ih*.91,iw*.5);gr.addColorStop(0,ld.c[0]);gr.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=gr;x.setTransform(1,0,0,.22,0,(iy+ih*.91)*.78);x.fillRect(ix-40,iy+ih*.91-iw*.5,iw+80,iw);x.restore()}}x.save();x.shadowColor='rgba(0,0,0,.65)';x.shadowBlur=40;x.shadowOffsetY=24;x.drawImage(img,ix,iy,iw,ih);x.restore();
+    const sel=g.sel.filter(i=>ITEMS[i]&&phraseOwn(i)).slice(0,3),eq=g.eq||{},SL=[[.16,.57,.26,.046,-2],[.16,.30,.19,.036,-2],[.80,.60,.14,.032,3]];
+    const FAM={ruq:'700 #px "Aref Ruqaa"',kufi:'700 #px "Reem Kufi"',jom:'#px Jomhuria',rak:'#px Rakkas',lal:'#px Lalezar',lem:'700 #px Lemonada'};
+    sel.forEach((idx,k)=>{const it=ITEMS[idx],[lx,ty,ww,fs,rot]=SL[k];let sz=fs*iw*(it.f==='jom'?1.4:1);x.save();x.translate(ix+lx*iw,iy+ty*ih);x.rotate(rot*Math.PI/180);x.font=FAM[it.f].replace('#',sz);while(x.measureText(it.t).width>ww*iw*1.3&&sz>10){sz*=.92;x.font=FAM[it.f].replace('#',sz)}x.fillStyle=it.s;x.fillText(it.t,3,3);x.fillStyle=it.c;x.fillText(it.t,0,0);x.restore()});
+    const st=SHOP.find(s=>s.id===eq.stripe),tl=SHOP.find(s=>s.id===eq.tassel),ld=SHOP.find(s=>s.id===eq.led);
+    if(st){const bh=ih*.034;st.c.forEach((c,k)=>{x.fillStyle=c;for(const[a,w,t]of[[.025,.28,.448],[.71,.18,.428]])x.fillRect(ix+iw*a,iy+ih*t+k*bh/st.c.length,iw*w,bh/st.c.length)})}
+    
+    if(tl){for(let k=0;k<14;k++){x.fillStyle=tl.c[k%tl.c.length];x.beginPath();x.arc(ix+iw*(.08+k*.047),iy+ih*.25,iw*.011,0,7);x.fill()}}
+    y=iy+ih+30}
+  const R=cardInfo();let bs=200;x.font=bs+'px Jomhuria';while(x.measureText(R.big).width>980&&bs>60){bs-=10;x.font=bs+'px Jomhuria'}
+  x.fillStyle='#fff';x.fillText(R.big,540,y+100);
+  x.font='800 50px Tajawal';x.fillStyle='#f4efe4';x.fillText(R.l1,540,y+230);
+  let ly=y+320;
+  if(R.marks){const m=R.marks.length,s=64,gp=14,tw=m*s+(m-1)*gp,sx=540+tw/2-s;R.marks.forEach((v,i)=>{x.fillStyle=v?'#f2c200':'#35312b';x.fillRect(sx-i*(s+gp),y+300,s,s)});ly=y+410}
+  x.font='54px Lalezar';x.fillStyle='#8a8378';x.fillText('ركشة · العب إنت كمان',540,H-120);
+  return cv;
+}
+let DL=null,cardCv=null;const NAT=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
+if(NAT){const CP=window.Capacitor,FS=CP.registerPlugin('Filesystem'),SH=CP.registerPlugin('Share');DL={save:async({data})=>{const b64=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(String(fr.result).split(',')[1]);fr.readAsDataURL(data)});const w=await FS.writeFile({path:'raksha.png',data:b64,directory:'CACHE'});await SH.share({title:'ركشة',text:'العب ركشة إنت كمان 🛺',url:w.uri})}};$('cm-save').textContent='شارك الصورة';$('cm-save').hidden=false}
+else (async()=>{try{DL=await window.claude?.use?.('downloads')}catch(e){DL=null}if(DL)$('cm-save').hidden=false})();
+
+const TVT=25;
+function tvStart(){stopT();left=TVT;$('tvtime').style.width='100%';tm=setInterval(()=>{left=Math.max(0,left-.1);$('tvtime').style.width=(left/TVT*100)+'%';if(left<=0)tvReveal()},100)}
+function newTvQ(){S.ord=shuf([0,1,2,3]);S.phase='q';S.won=null;S.pts=0;render();tvStart()}
+function tvAward(i){if(S.scr!=='tv'||S.phase!=='q'||!S.teams[i])return;stopT();const pts=100+Math.round(left*4);S.teams[i].score+=pts;S.teams[i].right++;S.won=i;S.pts=pts;S.phase='reveal';zag(rnd(['لولولولولي!','مكنة!','ده الكلام!']));beep(true);render()}
+function tvReveal(){if(S.scr!=='tv'||S.phase!=='q')return;stopT();S.won=null;S.phase='reveal';beep(false);render()}
+function tvNext(){if(S.scr!=='tv'||S.phase!=='reveal')return;if(S.i>=S.seq.length-1){S.scr='tvend';stopT();zag('لولولولولي!');beep(true);render();return}S.i++;newTvQ()}
+function tvPlay(names){stopT();S=fresh('team',names);S.mode='tv';S.scr='tv';SS=STOPS;S.seq=STOPS.map((s,i)=>({st:i,qi:Math.floor(Math.random()*s.q.length)}));S.i=0;au();newTvQ()}
+function tvRender(){
+  show('tv');
+  const top=Math.max(...S.teams.map(t=>t.score));
+  $('tvscore').innerHTML=S.teams.map(t=>`<div class="tvt ${t.score&&t.score===top?'lead':''}" style="--c:${t.c}"><b>${esc(t.n)}</b><em>${t.score}</em></div>`).join('');
+  if(S.scr==='tvend'){
+    const r=ranked(),tie=r.filter(t=>t.score===r[0].score).length>1;
+    $('tvkick').textContent='انتهت الرحلة';$('tvq').textContent=tie?'تعادل!':`فريق ${r[0].n} كسب!`;
+    $('tvans').innerHTML=`<ol class="tvrank">${r.map((t,i)=>`<li style="--c:${t.c}"><span>${i+1}. ${esc(t.n)}</span><span>${t.score}</span></li>`).join('')}</ol>`;
+    $('tvfact').textContent='حبوبة بتزغرد للفايزين، والباقين يغسلوا الصحون.';$('tvtime').style.width='0';
+    $('tvhost').innerHTML='<button class="tvb next" id="tvagain">جولة تانية</button><button class="tvb ghost" id="tvhome">القائمة</button>';
+    $('tvagain').onclick=()=>tvPlay(S.teams.map(t=>t.n));$('tvhome').onclick=()=>{stopT();SS=STOPS;S={scr:'start',setup:S.setup};render()};return;
+  }
+  const it=S.seq[S.i],st=STOPS[it.st],q=st.q[it.qi],rv=S.phase==='reveal';
+  $('tvkick').textContent=`سؤال ${S.i+1} من ${S.seq.length} · ${st.c} · ${st.t}`;
+  $('tvq').textContent=q[0];
+  $('tvans').innerHTML=S.ord.map((o,k)=>`<div class="tva ${rv?(o===0?'ok':'dim'):''}"><i>${'١٢٣٤'[k]}</i><span>${esc(q[o+1])}</span></div>`).join('');
+  $('tvfact').textContent=rv?q[5]:'';
+  $('tvhost').innerHTML=!rv?`<span class="tvh">منو جاوب صاح أول؟</span>${S.teams.map((t,i)=>`<button class="tvb" data-t="${i}" style="--c:${t.c}">${esc(t.n)}<small>${i+1}</small></button>`).join('')}<button class="tvb ghost" data-r="1">وري الإجابة<small>مسافة</small></button>`
+    :`<span class="tvh">${S.won!=null?`+${S.pts} لفريق ${esc(S.teams[S.won].n)}`:'ولا فريق المرة دي'}</span><button class="tvb next" data-n="1">${S.i>=S.seq.length-1?'النتيجة':'السؤال الجاي'}<small>Enter</small></button>`;
+  $('tvhost').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>tvAward(+b.dataset.t));
+  const r=$('tvhost').querySelector('[data-r]');if(r)r.onclick=tvReveal;
+  const n=$('tvhost').querySelector('[data-n]');if(n)n.onclick=tvNext;
+}
+
+const TF=[['النيل الأزرق والنيل الأبيض بلتقوا في الخرطوم',1],['السودان فيهو أهرامات أكتر من مصر',1],['الكسرة بتتعمل من الرز',0],['الهلال والمريخ من أم درمان',1],['عملة السودان اسمها الريال',0],['الحلو مر مشروب رمضان',1],['بورتسودان على البحر المتوسط',0],['العنقريب سرير من خشب وحبال',1],['«زول» يعني عربية',0],['جبل مرة في دارفور',1],['عطبرة بيسموها عروس الرمال',0],['الطيب صالح كتب موسم الهجرة إلى الشمال',1],['صقور الجديان لقب منتخب السودان',1],['الجرتق طقس بيحصل في العيد',0],['الشربوت بيتعمل من البلح',1],['الكمساري هو سواق الحافلة',0],['السودان استقل سنة 1956',1],['جبال التاكا في كسلا',1],['الدلوكة آلة وترية',0],['بيوت سواكن القديمة من حجر المرجان',1],['القراصة بتتعمل من الذرة',0],['النفير يعني عمل جماعي',1],['«مافي عوجة» يعني مافي قروش',0],['محمد وردي من النوبة',1],['السودان فاز بكأس أمم أفريقيا سنة 1970',1],['خزان سنار على النيل الأبيض',0],['الصمغ العربي بيجي من شجرة الهشاب',1],['الأبيض بيسموها مدينة الحديد والنار',0]];
+const TRIPS=[['السوق العربي','موقف جاكسون',0],['جامعة الخرطوم','السوق العربي',0],['المطار','الرياض',0],['شمبات','الحلفايا',0],['السوق العربي','بحري',1],['الرياض','أم درمان',1],['الصحافة','السوق العربي',1],['بري','الخرطوم 2',1],['الكلاكلة','بحري',2],['سوبا','أم درمان',2],['جامعة الخرطوم','سوق ليبيا',2],['الثورة','المطار',2]];
+const TRIPCAT=[['مشوار قصير',20,35],['مشوار متوسط',40,65],['مشوار طويل',75,110]];
+const MG_AT={3:'bargain',7:'tf',11:'bargain'};
+function newMini(type){
+  if(type==='bargain'){const p=Math.floor(Math.random()*PAX.length),tr=rnd(TRIPS),ct=TRIPCAT[tr[2]],M=5*Math.round((ct[1]+Math.random()*(ct[2]-ct[1]))/5);return{type,p,M,tr,price:5*Math.round((ct[2]+15)/5),tries:3,state:'ask',offer:null,pts:0,msg:`«أنا في ${tr[0]}، ${PAX[p].f?'عايزة':'عايز'} أمشي ${tr[1]}. بكم؟»`}}
+  return{type:'tf',order:shuf(TF.map((_,i)=>i)),i:0,right:0,done:0,left:30,state:'go',last:null,pts:0};
+}
+function bargainSay(){
+  const g=S.mg,p=PAX[g.p];if(g.state!=='ask'&&g.state!=='counter')return;
+  if(g.price>g.M*1.6){g.state='lost';g.msg='«ده شنو ده! نزلني هنا.»';beep(false)}
+  else if(g.price>g.M){g.tries--;if(g.tries<=0){g.state='lost';g.msg='«خلاص، أركب أمجاد أحسن.»';beep(false)}else{g.offer=5*Math.round(g.M*(.75+Math.random()*.15)/5);g.state='counter';g.msg=`«كتير يا زول… ${p.f?'بديك':'بديك'} ${g.offer}.»`}}
+  else{g.pts=Math.round(g.price/g.M*150);g.state='won';g.msg=g.price<g.M*.6?'«ده سعر ولا صدقة؟ ماشي، يلا!»':'«تمام، يلا نمشي.»';zag('اتفقنا!');beep(true)}
+  render();
+}
+function bargainAccept(){const g=S.mg;if(g.state!=='counter')return;g.price=g.offer;g.pts=Math.round(g.offer/g.M*135);g.state='won';g.msg='«ده الكلام، يلا.»';beep(true);render()}
+function tfTick(){stopT();tm=setInterval(()=>{const g=S.mg;if(!g||g.type!=='tf'||g.state!=='go'){stopT();return}g.left=Math.max(0,g.left-.1);const k=$('tfk');if(k)k.textContent=`صح ولا كضب · ${Math.ceil(g.left)} ثانية`;const b=$('tfbar');if(b)b.style.width=(g.left/30*100)+'%';if(g.left<=0)tfEnd()},100)}
+function tfEnd(){const g=S.mg;stopT();g.state='end';g.pts=g.right*20;if(g.right)zag(g.right>=10?'مكنة!':'لولولولولي!');render()}
+function tfAnswer(v){const g=S.mg;if(g.state!=='go')return;const s=TF[g.order[g.i]],ok=(v===s[1]);g.done++;if(ok)g.right++;g.last={ok,t:s[0],v:s[1]};beep(ok);g.i++;if(g.i>=g.order.length){tfEnd();return}render()}
+function miniDone(){const g=S.mg;S.teams[0].score+=g.pts||0;if(g.pts)addCoins(Math.round(g.pts/10));S.mg=null;if(S.lvlEnd){S.lvlEnd=0;return end()}if(S.minionly){stopT();SS=STOPS;S={scr:'start',setup:S.setup};render();return}S.scr='city';render()}
+function miniRender(){
+  const g=S.mg,c=$('card');
+  if(g.type==='bargain'){const p=PAX[g.p],live=g.state==='ask'||g.state==='counter';
+    c.innerHTML=`<div class="mini"><p class="kick">لعبة صغيرة · المساومة</p><div class="trip"><span>${g.tr[0]}</span><i></i><span>${g.tr[1]}</span></div><p class="tcat">${TRIPCAT[g.tr[2]][0]}</p><div class="pax">${paxSVG(p)}<div class="bub"><b>${p.n}</b><p>${g.msg}</p></div></div>`+
+    (live?`<div class="price"><button class="pb2" id="pp" aria-label="زيد">+</button><div><b>${g.price}</b><span>جنيه</span></div><button class="pb2" id="pm" aria-label="نقص">−</button></div><div class="acts"><button class="btn" id="say">قول السعر</button>${g.state==='counter'?`<button class="btn alt" id="acc">موافق على ${g.offer}</button>`:''}</div><p class="hint">فرص المساومة الفاضلة: ${g.tries} · لو طلبت كتير شديد الراكب بينزل</p><p class="guide">الأسعار المعروفة: قصير 20–35 · متوسط 40–65 · طويل 75–110 جنيه</p>`
+    :`<p class="disp big mres">${g.state==='won'?`+${g.pts} نقطة`:'الراكب نزل!'}</p><p class="hint">${g.state==='won'?`اتفقتو على ${g.price}، والراكب كان مستعد يدفع لحدي ${g.M}.`:`الراكب كان مستعد يدفع لحدي ${g.M} بس.`}</p><button class="btn" id="mdone">يلا نواصل</button>`)+`</div>`;
+    if(live){$('pp').onclick=()=>{g.price=Math.min(300,g.price+5);render()};$('pm').onclick=()=>{g.price=Math.max(5,g.price-5);render()};$('say').onclick=bargainSay;if($('acc'))$('acc').onclick=bargainAccept}else $('mdone').onclick=miniDone;
+    return;
+  }
+  if(g.state==='go'){const s=TF[g.order[g.i]];
+    c.innerHTML=`<div class="mini tf"><p class="kick" id="tfk">صح ولا كضب · ${Math.ceil(g.left)} ثانية</p><div class="tfbar"><i id="tfbar" style="width:${g.left/30*100}%"></i></div><h2 class="q tfq">${s[0]}</h2><div class="tfb"><button class="btn tft" id="tfT">صح</button><button class="btn tff" id="tfF">كضب</button></div><p class="hint">${g.right} صاح من ${g.done}${g.last?` · آخر واحدة: ${g.last.ok?'جبتها ✓':'غلط ✗'}`:''}</p></div>`;
+    $('tfT').onclick=()=>tfAnswer(1);$('tfF').onclick=()=>tfAnswer(0);if(!tm)tfTick();return}
+  c.innerHTML=`<div class="mini"><p class="kick">صح ولا كضب · خلص الزمن</p><p class="disp big mres">${g.right} صاح من ${g.done}</p><p class="hint">+${g.pts} نقطة</p><button class="btn" id="mdone">يلا نواصل</button></div>`;
+  $('mdone').onclick=miniDone;
+}
+const LV_EXTRA=[{"after": "سنار", "c": "الدمازين", "t": "النيل الأزرق", "n": "الدمازين: الخزان والجبال", "q": [["الدمازين عاصمة ياتو ولاية؟", "النيل الأزرق", "سنار", "الجزيرة", "القضارف", "الدمازين عاصمة ولاية النيل الأزرق، وجنبها خزان الروصيرص."], ["سد النهضة الإثيوبي على ياتو نهر؟", "النيل الأزرق", "النيل الأبيض", "نهر عطبرة", "نهر السوباط", "سد النهضة في إثيوبيا قريب من حدود السودان على النيل الأزرق."], ["النيل الأزرق بيدخل السودان جاي من ياتو بلد؟", "إثيوبيا", "جنوب السودان", "إريتريا", "يوغندا", "النيل الأزرق بيطلع من بحيرة تانا في إثيوبيا."], ["جبال الأنقسنا في ياتو ولاية؟", "النيل الأزرق", "جنوب كردفان", "البحر الأحمر", "شمال دارفور", "جبال الأنقسنا في ولاية النيل الأزرق."], ["النيل الأزرق في الخريف لونو بيبقى كيف؟", "بني من الطمي", "أزرق صافي", "أخضر", "أبيض", "في الخريف بيجيب طمي كتير من الهضبة الإثيوبية."], ["النيل الأزرق بيدي نهر النيل حوالي كم من موياهو؟", "حوالي 60%", "حوالي 10%", "حوالي 25%", "حوالي 95%", "أغلب موية النيل جاية من النيل الأزرق، خصوصاً في الخريف."], ["النيل الأزرق اسمو في إثيوبيا شنو؟", "أباي", "تكزي", "السوباط", "القاش", "الإثيوبيين بيسموهو أباي."], ["خزان الروصيرص قريب شديد من ياتو مدينة؟", "الدمازين", "كوستي", "عطبرة", "كسلا", "الروصيرص والدمازين جنب بعض على النيل الأزرق."]]}, {"after": "كسلا", "c": "القضارف", "t": "سلة الغذاء", "n": "القضارف: مخزن الذرة والسمسم", "q": [["القضارف بيقولوا ليها شنو؟", "سلة غذاء السودان", "عروس الرمال", "مدينة الحديد والنار", "ثغر السودان", "عشان مشاريع الذرة والسمسم الكبيرة."], ["القضارف مشهورة بزراعة شنو؟", "الذرة والسمسم", "البن والشاي", "التفاح والعنب", "الرز والقمح", "القضارف من أكبر مناطق إنتاج الذرة والسمسم."], ["الزراعة في القضارف بتعتمد على شنو أساساً؟", "موية المطر", "الري من النيل", "الآبار بس", "تحلية موية البحر", "أغلبها زراعة مطرية في الخريف."], ["القضارف قريبة من حدود ياتو بلد؟", "إثيوبيا", "تشاد", "ليبيا", "مصر", "ولاية القضارف على الحدود الشرقية مع إثيوبيا."], ["نهر سيتيت بيصب في ياتو نهر؟", "نهر عطبرة", "النيل الأزرق", "النيل الأبيض", "القاش", "سيتيت جاي من إثيوبيا وبيلاقي نهر عطبرة."], ["الطحنية بتتعمل من شنو؟", "السمسم", "الفول", "الذرة", "الكركدي", "الطحنية والزيت من السمسم."], ["المشاريع الكبيرة البالتراكتورات في القضارف بيسموها شنو؟", "الزراعة الآلية", "الزراعة المروية", "السواقي", "الجباريك", "الزراعة الآلية بدت في القضارف من الأربعينات."], ["الجبراكة هي شنو؟", "جنينة صغيرة جنب البيت للخضار", "سوق المحاصيل", "مخزن الذرة", "آلة حصاد", "الجبراكة بيزرعوا فيها البامية والخضار جنب البيت."]]}, {"after": "سواكن", "c": "بورتسودان", "t": "ثغر السودان", "n": "بورتسودان: الميناء والجبال", "q": [["بورتسودان بيسموها شنو؟", "ثغر السودان الباسم", "عروس الرمال", "سلة الغذاء", "المدينة الخضراء", "بورتسودان بوابة السودان على البحر."], ["بورتسودان بدت تتبنى تقريباً في ياتو سنة؟", "1905", "1821", "1956", "1980", "الإنجليز بنوها بداية القرن العشرين بديل لسواكن."], ["السلسلة الجبلية الجنب ساحل السودان اسمها شنو؟", "جبال البحر الأحمر", "جبال النوبة", "جبل مرة", "جبال التاكا", "جبال البحر الأحمر ماشة طول الساحل."], ["سواكن من بورتسودان في ياتو اتجاه؟", "جنوب", "شمال", "غرب", "جوه البحر", "سواكن جنوب بورتسودان بحوالي 50 كيلو."], ["أركويت مشهورة بشنو؟", "مصيف جبلي بارد", "ميناء تجاري", "سوق سمك", "مطار", "أركويت في جبال البحر الأحمر، والناس بتمشيها عشان الجو البارد."], ["خط أنابيب البترول السوداني بيوصل لياتو مدينة؟", "بورتسودان", "كوستي", "عطبرة", "وادي حلفا", "البترول بيتصدر من ميناء بشائر جنب بورتسودان."], ["قهوة الجبنة في الشرق بيخلطوها غالباً مع شنو؟", "الزنجبيل", "الكاكاو", "الحليب المكثف", "الشطة", "الجبنة بالجنزبيل من أشهر عادات الشرق."], ["قصاد بورتسودان في الضفة التانية للبحر الأحمر ياتو بلد؟", "السعودية", "مصر", "اليمن", "إريتريا", "جدة قصاد بورتسودان تقريباً في الضفة التانية."]]}, {"after": "الأبيض", "c": "الفاشر", "t": "دارفور", "n": "الفاشر: أرض السلاطين", "q": [["علي دينار كان سلطان شنو؟", "سلطنة دارفور", "سلطنة سنار", "مملكة المقرة", "مملكة تقلي", "علي دينار آخر سلطان كبير لدارفور، وعاصمتو الفاشر."], ["كسوة الكعبة كانت بتمشي من دارفور أيام منو؟", "السلطان علي دينار", "المهدي", "الخليفة عبد الله", "عمارة دنقس", "علي دينار كان بيرسل كسوة الكعبة كل سنة مع المحمل."], ["جبل مرة في ياتو منطقة؟", "دارفور", "كردفان", "البحر الأحمر", "الشمالية", "جبل مرة أعلى قمة في السودان، في وسط دارفور."], ["عاصمة شمال دارفور؟", "الفاشر", "نيالا", "الجنينة", "زالنجي", "الفاشر عاصمة شمال دارفور."], ["عاصمة جنوب دارفور؟", "نيالا", "الفاشر", "الضعين", "كادقلي", "نيالا عاصمة جنوب دارفور ومن أكبر مدن السودان."], ["قصر السلطان علي دينار في الفاشر بقى شنو؟", "متحف", "مدرسة", "سوق", "مستشفى", "القصر بقى متحف بيحكي تاريخ السلطنة."], ["دارفور اتضمت للسودان رسمياً في ياتو سنة؟", "1916", "1898", "1956", "1821", "بعد ما الإنجليز هزموا علي دينار سنة 1916."], ["دارفور في ياتو جهة من السودان؟", "الغرب", "الشرق", "الشمال", "الوسط", "دارفور في أقصى غرب السودان على حدود تشاد."]]}, {"after": "البجراوية", "c": "شندي", "t": "المك نمر", "n": "شندي: المك نمر والضيافة", "q": [["المك نمر كان ملك ياتو قبيلة؟", "الجعليين", "الشايقية", "الهدندوة", "الفور", "المك نمر ملك الجعليين وعاصمتو شندي."], ["المك نمر حرق منو في شندي؟", "إسماعيل باشا", "غردون", "هكس باشا", "كتشنر", "إسماعيل باشا ابن محمد علي اتحرق في شندي."], ["حادثة حرق إسماعيل باشا كانت في ياتو سنة؟", "1822", "1885", "1898", "1956", "سنة 1822، بعد سنة من دخول الأتراك السودان."], ["شندي في ياتو ولاية؟", "نهر النيل", "الشمالية", "الخرطوم", "الجزيرة", "شندي في ولاية نهر النيل."], ["المتمة قصاد شندي على ياتو ضفة؟", "الغربية", "الشرقية", "جزيرة في النص", "بعيدة من النيل", "شندي في الشرق والمتمة في الغرب على نهر النيل."], ["عاصمة ولاية نهر النيل؟", "الدامر", "شندي", "عطبرة", "بربر", "الدامر عاصمة الولاية، وجنبها عطبرة."], ["مدينة بربر في ياتو ولاية؟", "نهر النيل", "الشمالية", "كسلا", "البحر الأحمر", "بربر في ولاية نهر النيل، وكانت محطة قوافل مشهورة."], ["نهر عطبرة بيلاقي نهر النيل وين؟", "في مدينة عطبرة", "في الخرطوم", "في شندي", "في دنقلا", "عشان كدا المدينة اسمها عطبرة."]]}];
+const LVS=(()=>{const a=STOPS.slice();LV_EXTRA.forEach(e=>{const i=a.findIndex(s=>s.c===e.after);a.splice(i+1,0,{c:e.c,t:e.t,n:e.n,q:e.q})});return a})();
+const LV_N=8,LV_F=3,REFUEL=20,lvStars=()=>ls.get('rk-lv',{}),lvOpen=L=>L===0||(lvStars()[L-1]||0)>=1;
+const starsFor=()=>S.refuel?1:Math.max(1,S.fuel);
+function playLevel(L){stopT();ls.set('rk-lvhold',null);S=fresh('solo');SS=LVS;S.lvl=L;S.st=L;S.fuel=LV_F;S.per=Math.min(LV_N,LVS[L].q.length);S.plan=LVS.map((s,i)=>i===L?shuf(s.q.map((_,j)=>j)).slice(0,S.per):[]);S.pax=shuf(PAX.map((_,i)=>i));boardInit();au();render()}
+function nextLv(){const st=lvStars();for(let i=0;i<LVS.length;i++)if(lvOpen(i)&&!st[i])return i;let lo=0;LVS.forEach((_,i)=>{if((st[i]||0)<(st[lo]||0))lo=i});return lo}
+function levelsView(){const st=lvStars();let tot=0,cur=-1;LVS.forEach((_,i)=>{tot+=st[i]||0;if(cur<0&&lvOpen(i)&&!st[i])cur=i});
+  $('lvsub').textContent=`كل مرحلة محطة فيها لحدي ${LV_N} أسئلة، ومعاك 3 جالونات بنزين. كل غلط بيصرف جالون. نجومك: ${tot} من ${LVS.length*3}`;
+  $('lvgrid').innerHTML=LVS.map((s,i)=>{const o=lvOpen(i),n=st[i]||0;return `<button class="lv${i===cur?' cur':''}${i===LVS.length-1?' home':''}" data-l="${i}" ${o?'':'disabled'} aria-label="المرحلة ${i+1} ${s.c}${o?'':' مقفولة'}"><b>${o?i+1:'🔒'}</b><span>${s.c}</span><i>${[0,1,2].map(k=>k<n?'<em>★</em>':'★').join('')}</i></button>`}).join('');
+  $('lvgrid').querySelectorAll('.lv').forEach(b=>b.onclick=()=>playLevel(+b.dataset.l))}
+function play(mode,names){stopT();S=fresh(mode,names);S.pax=shuf(PAX.map((_,i)=>i));boardInit();au();if(mode==='daily')newQ();else render()}
+
+$('solo').onclick=()=>{S={scr:'levels',setup:S.setup};render()};
+$('play1').onclick=()=>playLevel(nextLv());
+$('lvback').onclick=()=>{ls.set('rk-lvhold',null);S={scr:'start',setup:S.setup};render()};$('lvfull').onclick=()=>play('solo');
+$('lmap').onclick=()=>{S={scr:'levels',setup:S.setup};render()};$('lnext').onclick=()=>{if(S.lvl!=null&&S.lvl<LVS.length-1)playLevel(S.lvl+1)};
+const tryMini=t=>{stopT();S=fresh('solo');SS=STOPS;S.pax=[0];S.scr='mini';S.mg=newMini(t);S.minionly=1;boardInit();au();render()};
+
+
+$('tvmode').onclick=()=>{S.scr='setup';render()};
+$('tvstart').onclick=()=>tvPlay(S.setup.names.slice(0,S.setup.n).map((x,i)=>x.trim()||DEFN[i]));
+$('tvfs').onclick=()=>{try{const p=document.documentElement.requestFullscreen?.();if(p&&p.catch)p.catch(()=>{})}catch(e){}};
+document.addEventListener('keydown',e=>{if(!S||S.mode!=='tv'||S.scr!=='tv'||/INPUT|TEXTAREA/.test(e.target.tagName))return;if(/^[1-4]$/.test(e.key)){tvAward(+e.key-1);e.preventDefault()}else if(e.key===' '){tvReveal();e.preventDefault()}else if(e.key==='Enter'){tvNext();e.preventDefault()}});
+
+$('story').onclick=async()=>{$('cm-img').removeAttribute('src');$('cmodal').hidden=false;$('cm-msg').textContent='بنجهز الصورة…';try{cardCv=await makeCard();$('cm-img').src=cardCv.toDataURL('image/png');$('cm-msg').textContent=DL?'احفظ الصورة ونزلها في الستوري أو الواتساب.':'اضغط على الصورة مطولاً عشان تحفظها، أو صور الشاشة.'}catch(e){$('cm-msg').textContent='ما قدرت أجهز الصورة، صور الشاشة بدلها.'}};
+$('cm-close').onclick=()=>{$('cmodal').hidden=true};
+$('cm-save').onclick=()=>{if(!DL||!cardCv)return;cardCv.toBlob(b=>{DL.save({filename:'raksha.png',data:b}).then(()=>{$('cm-msg').textContent=(NAT?'':'اتحفظت! نزلها في الستوري.')}).catch(e=>{$('cm-msg').textContent=e&&e.code==='declined'?'':'ما قدرت أحفظها، اضغط على الصورة مطولاً.'})},'image/png')};
+
+$('daily').onclick=()=>{const dn=ls.get('rk-daily-'+today(),null);if(dn){stopT();S={scr:'end',mode:'daily',daily:dn,teams:[{n:'إنت',score:dn.score,right:dn.right}],unl:[],setup:S.setup};render()}else play('daily')};
+$('garage').onclick=()=>{S={scr:'garage',setup:S.setup};render()};
+const goDrive=()=>{ls.set('rk-drive-cfg',cfg3());location.href=new URL('drive.html',location.href).href};$('drivego').onclick=goDrive;$('gdrive').onclick=goDrive;
+$('gunlock').onclick=()=>{ls.set('rk-owned',[...SHOP.map(s=>s.id),...ITEMS.map((_,i)=>'p'+i)]);ls.set('rk-coins',Math.max(coins(),999));zag('اتفتح كلو!');garageView()};
+$('gback').onclick=()=>{S={scr:'start',setup:S.setup};render()};
+$('gname').addEventListener('input',e=>{const g=garage();g.name=e.target.value;ls.set('rk-garage',g);if($('g3name'))$('g3name').textContent=g.name?'ركشة '+g.name:''});
+$('teams').onclick=()=>{S.scr='setup';render()};
+$('back').onclick=()=>{S.scr='start';render()};
+$('home').onclick=()=>{stopT();ls.set('rk-lvhold',null);SS=STOPS;S={scr:'start',setup:S.setup};render()};
+document.querySelectorAll('#cnt button').forEach(b=>b.onclick=()=>{S.setup.n=+b.dataset.n;setupView()});
+for(let i=0;i<4;i++)$('tn'+i).addEventListener('input',e=>{S.setup.names[i]=e.target.value});
+$('tstart').onclick=()=>play('team',S.setup.names.slice(0,S.setup.n).map((x,i)=>x.trim()||DEFN[i]));
+$('again').onclick=()=>{if(S.lvl!=null){playLevel(S.lvl);return}if(S.mode==='daily'){SS=STOPS;S={scr:'start',setup:S.setup};render();return}play(S.mode,S.mode==='team'?S.teams.map(t=>t.n):null)};
+$('mute').onclick=()=>{snd=!snd;$('mute').textContent='الصوت: '+(snd?'شغال':'مقفول');$('mute').setAttribute('aria-pressed',String(!snd))};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(shareText());$('copied').textContent='اتنسخت، ألصقها وين ما داير.'}catch(e){$('copied').textContent='ما قدرت أنسخ، جرب زر الواتساب.'}};
+const blocked=()=>{const f=S.first!=null&&S.first>=0?S.ord[S.first]:null;return o=>S.hid.includes(o)||o===f};
+$('lh').onclick=()=>{
+  const t=team();if(!t.help.h||S.ans||S.scr!=='q')return;t.help.h=0;
+  const bl=blocked();const w=shuf([1,2,3].filter(o=>!bl(o)));S.hid.push(...w.slice(0,Math.min(2,w.length)));
+  if(S.poll)S.hid.forEach(o=>delete S.poll[o]);S.msg=rnd(HAB);render();
+};
+$('lw').onclick=()=>{
+  const t=team();if(!t.help.w||S.ans||S.scr!=='q')return;t.help.w=0;
+  const bl=blocked(),vis=[0,1,2,3].filter(o=>!bl(o));
+  const liar=Math.random()<.2&&vis.length>1,top=liar?rnd(vis.filter(o=>o)):0;
+  const big=40+Math.floor(Math.random()*26),others=vis.filter(o=>o!==top),w=others.map(()=>Math.random()+.2),sw=w.reduce((x,y)=>x+y,0);
+  const p={};p[top]=others.length?big:100;let rest=100-big;
+  others.forEach((o,i)=>{const v=i===others.length-1?rest:Math.round((100-big)*w[i]/sw);p[o]=v;rest-=v});
+  S.poll=p;S.msg=(liar?'القروب ما مضمون… ':'')+rnd(GRP);render();
+};
+$('lj').onclick=()=>{const t=team();if(!t.help.j||S.ans||S.scr!=='q')return;t.help.j=0;left=S.tlim;glass();S.msg='شربتوا جبنة بالجنزبيل والزمن رجع من أول.';render()};
+
+function boot(d){
+  S=d&&d.scr?d:(ls.get('rk-lvhold',null)||{scr:'start'});
+  if(!S.setup)S.setup={n:2,names:DEFN.slice()};
+  SS=S.mode==='daily'&&S.seq?buildSS(S.seq):S.lvl!=null?LVS:STOPS;
+  if(S.teams&&S.scr!=='end'&&S.mode!=='tv')boardInit();
+  render();
+  if(S.scr==='q'&&!S.ans)startT(S.steal?TS:T);
+  if(S.mode==='tv'&&S.scr==='tv'&&S.phase==='q')tvStart();
+  if(S.scr==='mini'&&S.mg&&S.mg.type==='tf'&&S.mg.state==='go'){stopT();tfTick()}
+  window.claude?.hot?.snapshot?.(()=>S);
+}
+const H=window.claude?.hot;
+H?.ready?H.ready(boot):boot(H?.data??{});
+}
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!window.Capacitor)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+</body>
+</html>

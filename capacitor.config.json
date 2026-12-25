@@ -1,0 +1,8 @@
+{
+  "appId": "com.raksha.game",
+  "appName": "ركشة",
+  "webDir": "www",
+  "backgroundColor": "#0e0d0b",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "always", "backgroundColor": "#0e0d0b" }
+}
