@@ -723,6 +723,6 @@ $('load').remove();window.__ok=true;$('menu').hidden=false;$('bestm').textConten
 loop();
 }
 </script>
-<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!window.Capacitor)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!window.Capacitor)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{}),window.caches&&caches.keys().then(k=>k.forEach(x=>caches.delete(x)));</script>
 </body>
 </html>
