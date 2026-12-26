@@ -935,10 +935,10 @@ function next(){
 }
 function end(){
   stopT();S.scr='end';S.newBest=false;
-  if(S.lvl!=null){const L=S.lvl,all=lvStars(),was=all[L]||0,n=starsFor();ls.set('rk-lvhold',null);S.stars=n;S.better=n>was;if(n>was){all[L]=n;ls.set('rk-lv',all);addCoins((n-was)*5)}if(n>=1)zag(n===3?'مكنة!':'لولولولولي!');render();return}
+  if(S.lvl!=null){const L=S.lvl,all=lvStars(),was=all[L]||0,n=starsFor();ls.set('rk-lvhold',null);S.stars=n;S.better=n>was;if(n>was){all[L]=n;ls.set('rk-lv',all);addCoins((n-was)*5)}if(n>=1){zag(n===3?'مكنة!':'لولولولولي!');beep(true)}render();return}
   if(S.mode==='solo'&&S.teams[0].score>best){best=S.teams[0].score;S.newBest=true;try{localStorage.setItem('rk-best',best)}catch(e){}}
-  if(S.mode==='team')zag('لولولولولي!');
-  if(S.mode==='daily'){const t=S.teams[0];const r={right:t.right,score:t.score,marks:S.marks,n:dayNo()};ls.set('rk-daily-'+today(),r);const st=ls.get('rk-streak',{last:'',n:0,b:0});if(st.last!==today()){st.n=st.last===yday()?st.n+1:1;st.last=today();st.b=Math.max(st.b||0,st.n);ls.set('rk-streak',st)}S.daily=r;addCoins(20);zag('لولولولولي!')}
+  if(S.mode==='team'){zag('لولولولولي!');beep(true)}
+  if(S.mode==='daily'){const t=S.teams[0];const r={right:t.right,score:t.score,marks:S.marks,n:dayNo()};ls.set('rk-daily-'+today(),r);const st=ls.get('rk-streak',{last:'',n:0,b:0});if(st.last!==today()){st.n=st.last===yday()?st.n+1:1;st.last=today();st.b=Math.max(st.b||0,st.n);ls.set('rk-streak',st)}S.daily=r;addCoins(20);zag('لولولولولي!');beep(true)}
   render();
 }
 function soloTitle(){
@@ -1001,7 +1001,7 @@ function buyS(){const a=au();if(!a)return;const go=b=>{try{const s=a.createBuffe
 let ZRAW=null,ZBUF=null,ZDEC=0;try{fetch('snd/zag-s.mp3').then(r=>r.ok?r.arrayBuffer():null).then(b=>{ZRAW=b}).catch(()=>{})}catch(e){}
 function beep(ok){
   const a=au();if(!a)return;
-  if(ok&&ZRAW){if(ZBUF){try{const s=a.createBufferSource(),g=a.createGain();s.buffer=ZBUF;g.gain.value=.75;s.connect(g);g.connect(a.destination);s.start()}catch(e){}return}if(!ZDEC){ZDEC=1;a.decodeAudioData(ZRAW.slice(0),b=>{ZBUF=b},()=>{ZRAW=null})}}
+  if(ok&&ZRAW){if(ZBUF){try{const s=a.createBufferSource(),g=a.createGain();s.buffer=ZBUF;g.gain.value=.75;s.connect(g);g.connect(a.destination);s.start()}catch(e){}return}if(!ZDEC){ZDEC=1;a.decodeAudioData(ZRAW.slice(0),b=>{ZBUF=b;beep(true)},()=>{ZRAW=null;beep(true)})}return}
   try{
   const t=a.currentTime,o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);
   if(ok){
@@ -1059,7 +1059,7 @@ function tvStart(){stopT();left=TVT;$('tvtime').style.width='100%';tm=setInterva
 function newTvQ(){S.ord=shuf([0,1,2,3]);S.phase='q';S.won=null;S.pts=0;render();tvStart()}
 function tvAward(i){if(S.scr!=='tv'||S.phase!=='q'||!S.teams[i])return;stopT();const pts=100+Math.round(left*4);S.teams[i].score+=pts;S.teams[i].right++;S.won=i;S.pts=pts;S.phase='reveal';zag(rnd(['لولولولولي!','مكنة!','ده الكلام!']));beep(true);render()}
 function tvReveal(){if(S.scr!=='tv'||S.phase!=='q')return;stopT();S.won=null;S.phase='reveal';beep(false);render()}
-function tvNext(){if(S.scr!=='tv'||S.phase!=='reveal')return;if(S.i>=S.seq.length-1){S.scr='tvend';stopT();zag('لولولولولي!');beep(true);render();return}S.i++;newTvQ()}
+function tvNext(){if(S.scr!=='tv'||S.phase!=='reveal')return;if(S.i>=S.seq.length-1){S.scr='tvend';stopT();zag('لولولولولي!');beep(true);beep(true);render();return}S.i++;newTvQ()}
 function tvPlay(names){stopT();S=fresh('team',names);S.mode='tv';S.scr='tv';SS=STOPS;S.seq=STOPS.map((s,i)=>({st:i,qi:Math.floor(Math.random()*s.q.length)}));S.i=0;au();newTvQ()}
 function tvRender(){
   show('tv');
