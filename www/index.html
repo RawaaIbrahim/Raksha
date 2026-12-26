@@ -993,8 +993,10 @@ function setupView(){
 }
 function zag(t){const z=document.createElement('div');z.className='zag disp';z.textContent=t;document.body.appendChild(z);setTimeout(()=>z.remove(),1600)}
 function au(){if(!snd)return null;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac}catch(e){return null}}
+let ZRAW=null,ZBUF=null,ZDEC=0;try{fetch('snd/zag-s.mp3').then(r=>r.ok?r.arrayBuffer():null).then(b=>{ZRAW=b}).catch(()=>{})}catch(e){}
 function beep(ok){
   const a=au();if(!a)return;
+  if(ok&&ZRAW){if(ZBUF){try{const s=a.createBufferSource(),g=a.createGain();s.buffer=ZBUF;g.gain.value=.75;s.connect(g);g.connect(a.destination);s.start()}catch(e){}return}if(!ZDEC){ZDEC=1;a.decodeAudioData(ZRAW.slice(0),b=>{ZBUF=b},()=>{ZRAW=null})}}
   try{
   const t=a.currentTime,o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);
   if(ok){
