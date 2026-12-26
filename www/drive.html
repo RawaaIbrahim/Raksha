@@ -713,7 +713,7 @@ function step(dt,t){
   if(banT>0){banT-=dt;if(banT<=0)$('station').classList.remove('on')}
 }
 function loop(){requestAnimationFrame(loop);if(paused)return;const dt=Math.min(.05,clock.getDelta());if(state!=='barg'&&state!=='pause'&&state!=='police')step(dt,clock.elapsedTime);renderer.render(scene,cam)}
-window.__step=(n,dt)=>{for(let i=0;i<n;i++)step(dt||1/30,clock.elapsedTime+i/30)};window.__god=()=>{lives=999};window.__g=()=>({state,traveled,lives,coins,pax,objs:objs.length,lane});
+
 const fontsReady=(document.fonts&&document.fonts.load)?Promise.all(['700 40px "Aref Ruqaa"','40px Jomhuria','40px Lalezar','700 40px "Reem Kufi"','40px Rakkas','700 40px Lemonada'].map(f=>document.fonts.load(f,'ركشة').catch(()=>{}))):Promise.resolve();
 rebuild();makeRivals();
 fontsReady.then(()=>{rebuild();texs.forEach(t=>t._draw&&t._draw());});

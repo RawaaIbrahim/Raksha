@@ -37,8 +37,8 @@ jobs:
       - name: Publish download link
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: android-latest
-          name: ركشة — نسخة أندرويد للتجربة
-          body: نزل ملف Raksha.apk في تلفون أندرويد وثبته عشان تجرب اللعبة.
+          tag_name: v1.0
+          name: ركشة 🛺
+          body: لعبة ركشة السودانية — نزل ملف Raksha.apk في تلفون أندرويد وثبته.
           files: Raksha.apk
           make_latest: true

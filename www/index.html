@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="theme-color" content="#0e0d0b"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ركشة (نسخة تجربة)</title>
+<title>ركشة</title>
 <meta name="claude:search" content="A Sudanese trivia road-trip game in Arabic, played solo or as a race between two to four teams on one phone. A decorated rickshaw drives through fifteen Sudanese stops answering questions on Kush and Nubian history, proverbs, slang, weddings, music, football, Khartoum life and food. It has a tea-glass timer, petrol cans for lives, a number-plate score, steal chances for teams and lifelines like ask grandma and the family WhatsApp group. Calm sand-studio style with an animated black-and-yellow rickshaw and rotating rickshaw-talk stickers.">
 
 <link href="fonts.css" rel="stylesheet">
@@ -224,7 +224,6 @@ main{max-width:860px;margin:14px auto 0;padding:0 16px 36px}
 <label class="gname">اسم ركشتك<input id="gname" maxlength="16" placeholder="مثلاً: الأميرة"></label>
 <p class="ghint">لف ركشتك بإصبعك، واضغط «سوق» عشان تشوفها ماشية.</p>
 <p><button class="btn drv" id="gdrive">🛺 سوق ركشتك في الخرطوم</button></p>
-<p><button class="pill" id="gunlock">افتح كل حاجة (للتجربة بس)</button></p>
 <div id="gitems"></div>
 <div class="acts"><button class="btn alt" id="gback">رجوع</button></div>
 </div>
@@ -508,7 +507,7 @@ footer{color:#bdb5a6}
 #cmodal .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 </style>
 <div id="cmodal" hidden role="dialog" aria-label="صورة النتيجة"><img id="cm-img" alt="صورة نتيجتك في ركشة"><p id="cm-msg" aria-live="polite"></p><div class="row"><button class="btn" id="cm-save" hidden>حفظ الصورة</button><button class="btn alt" id="cm-close">قفل</button></div></div>
-<footer>الأسئلة نسخة أولى للتجربة.</footer>
+<footer>ركشة 🛺 لعبة سودانية</footer>
 <div class="weave"></div>
 
 <script>
@@ -1150,7 +1149,7 @@ $('cm-save').onclick=()=>{if(!DL||!cardCv)return;cardCv.toBlob(b=>{DL.save({file
 $('daily').onclick=()=>{const dn=ls.get('rk-daily-'+today(),null);if(dn){stopT();S={scr:'end',mode:'daily',daily:dn,teams:[{n:'إنت',score:dn.score,right:dn.right}],unl:[],setup:S.setup};render()}else play('daily')};
 $('garage').onclick=()=>{S={scr:'garage',setup:S.setup};render()};
 const goDrive=()=>{ls.set('rk-drive-cfg',cfg3());location.href=new URL('drive.html',location.href).href};$('drivego').onclick=goDrive;$('gdrive').onclick=goDrive;
-$('gunlock').onclick=()=>{ls.set('rk-owned',[...SHOP.map(s=>s.id),...ITEMS.map((_,i)=>'p'+i)]);ls.set('rk-coins',Math.max(coins(),999));zag('اتفتح كلو!');garageView()};
+
 $('gback').onclick=()=>{S={scr:'start',setup:S.setup};render()};
 $('gname').addEventListener('input',e=>{const g=garage();g.name=e.target.value;ls.set('rk-garage',g);if($('g3name'))$('g3name').textContent=g.name?'ركشة '+g.name:''});
 $('teams').onclick=()=>{S.scr='setup';render()};
