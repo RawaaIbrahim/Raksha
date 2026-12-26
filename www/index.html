@@ -548,8 +548,8 @@ const DECO=[
  {cat:'mir',id:'mir',n:'مرايات كتيرة',e:'🪞',p:45,v:1},
  {cat:'beads',id:'b-brown',n:'مسبحة يسر',e:'📿',p:25,v:'#5a2e12'},{cat:'beads',id:'b-green',n:'مسبحة خضرا',e:'💚',p:25,v:'#18a957'},
  {cat:'spk',id:'spk',n:'مسجل وسماعات بأنوار',e:'🔊',p:70,v:1},
- {cat:'rim',id:'r-gold',n:'ستاير دهبية',e:'🟡',p:40,v:'#e0b020'},{cat:'rim',id:'r-red',n:'ستاير حمرا',e:'🔴',p:35,v:'#d42a1c'},{cat:'rim',id:'r-green',n:'ستاير خضرا',e:'🟢',p:35,v:'#18a957'}];
-const DECON={curt:'ستاير الشبابيك',seat:'فرش الكراسي',mir:'مرايات',beads:'مسبحة في المراية',spk:'مسجل وسماعات',rim:'ستاير الكفرات'};
+ {cat:'rim',id:'r-gold',n:'جنوط دهبية',e:'🟡',p:40,v:'#e0b020'},{cat:'rim',id:'r-red',n:'جنوط حمرا',e:'🔴',p:35,v:'#d42a1c'},{cat:'rim',id:'r-green',n:'جنوط خضرا',e:'🟢',p:35,v:'#18a957'}];
+const DECON={curt:'ستاير الشبابيك',seat:'فرش الكراسي',mir:'مرايات',beads:'مسبحة في المراية',spk:'مسجل وسماعات',rim:'جنوط'};
 const CUSTOM_P=100,WASH_P=15,CFONTS=[['ruq','رقعة'],['kufi','كوفي'],['jom','جمهورية'],['rak','ركاز'],['lal','لاله زار'],['lem','ليمونادة']],CCOLS=[['#f2c200','#141210'],['#ffffff','#ff3d8b'],['#ff3d8b','#ffffff'],['#7fd7ff','#141210'],['#3dff8b','#141210']];
 const dirtOf=()=>ls.get('rk-dirt',{d:0,red:false});
 const backOf=g=>{const k=(g.eq||{}).back;if(!k)return null;if(k==='b-custom')return g.custom&&g.custom.t?g.custom:null;const b=BACKS.find(x=>x.id===k);return b?{t:b.t,f:b.f,c:b.c,s:b.s}:null};
