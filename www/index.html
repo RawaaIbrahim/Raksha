@@ -564,8 +564,8 @@ function layersHTML(eq){let s='';const t=SHOP.find(x=>x.id===eq.tassel),st=SHOP.
   if(t)s+=`<i class="ly tas">${Array.from({length:14},(_,k)=>`<b style="background:${t.c[k%t.c.length]}"></b>`).join('')}</i>`;
   return s}
 function rkHTML(){const g=garage();const sel=g.sel.filter(i=>ITEMS[i]&&phraseOwn(i)).slice(0,3);return `<div class="myrk">${g.name?`<p class="myname">ركشة ${esc(g.name)}</p>`:''}<div class="myrk-in">${(()=>{const l=SHOP.find(x=>x.id===(g.eq||{}).led);return l?`<i class="ly led" style="--lc:${l.c[0]}"></i>`:''})()}<img src="img/rk-side.webp" alt="ركشتك">${layersHTML(g.eq||{})}<div class="slots">${sel.map((i,k)=>{const it=ITEMS[i];return `<span class="slot s${k} ${it.f}" style="color:${it.c};text-shadow:2px 2px 0 ${it.s}">${it.t}</span>`}).join('')}</div></div></div>`}
-function honk(id){const a=au();if(!a)return;try{const t=a.currentTime,seq=id==='h-tune'?[[523,.12],[659,.12],[784,.12],[1047,.25]]:id==='h-two'?[[440,.18],[554,.18],[440,.18],[554,.25]]:[[330,.15],[0,.07],[300,.25]];let o=t;seq.forEach(([f,d])=>{if(f){const os=a.createOscillator(),g=a.createGain();os.type='square';os.frequency.value=f;g.gain.setValueAtTime(.09,o);g.gain.setValueAtTime(0,o+d*.9);os.connect(g);g.connect(a.destination);os.start(o);os.stop(o+d)}o+=d})}catch(e){}}
-function buy(id,price){if(owned().includes(id))return true;if(coins()<price){$('gsub').textContent=`محتاج ${price-coins()} قرش زيادة. جاوب أسئلة أكتر!`;beep(false);return false}addCoins(-price);ls.set('rk-owned',[...owned(),id]);zag('اشتريتها!');buyS();return true}
+function honk(id){const a=au();if(!a)return;if(id!=='h-tune'&&id!=='h-two'){buyS();return}try{const t=a.currentTime,seq=id==='h-tune'?[[523,.12],[659,.12],[784,.12],[1047,.25]]:id==='h-two'?[[440,.18],[554,.18],[440,.18],[554,.25]]:[[330,.15],[0,.07],[300,.25]];let o=t;seq.forEach(([f,d])=>{if(f){const os=a.createOscillator(),g=a.createGain();os.type='square';os.frequency.value=f;g.gain.setValueAtTime(.09,o);g.gain.setValueAtTime(0,o+d*.9);os.connect(g);g.connect(a.destination);os.start(o);os.stop(o+d)}o+=d})}catch(e){}}
+function buy(id,price){if(owned().includes(id))return true;if(coins()<price){$('gsub').textContent=`محتاج ${price-coins()} قرش زيادة. جاوب أسئلة أكتر!`;beep(false);return false}addCoins(-price);ls.set('rk-owned',[...owned(),id]);zag('اشتريتها!');beep(true);return true}
 
 const R3=(()=>{let ready=null,api=null;
 const FAM3={ruq:'700 #px "Aref Ruqaa"',kufi:'700 #px "Reem Kufi"',jom:'#px Jomhuria',rak:'#px Rakkas',lal:'#px Lalezar',lem:'700 #px Lemonada'};
@@ -736,7 +736,7 @@ function garageView(){
    if($('gwashb'))$('gwashb').onclick=()=>{if(washing)return;if(coins()<WASH_P){$('gsub').textContent=`محتاج ${WASH_P-coins()} قرش زيادة عشان تجلخها.`;beep(false);return}if(!R3.api||!R3.api.scrub){addCoins(-WASH_P);ls.set('rk-dirt',{d:0,red:false});garageView();return}
      addCoins(-WASH_P);washing=true;$('g3d').scrollIntoView({behavior:'smooth',block:'center'});
      const wb=$('gwash');wb.innerHTML=`<p class="scr" id="scrt">🧽 ليف الركشة بإصبعك، حك عليها لحدي ما تتملي صابون</p><div class="dbar"><span id="scrl">الصابون</span><i><b id="scrb" style="width:0%;background:#fff"></b></i></div>`;
-     R3.api.scrub({prog(ph,p){if(ph===2&&!wb.dataset.p2){wb.dataset.p2=1;$('scrt').textContent='🚿 هسي اشطفها بالموية، مرق إصبعك على الصابون';$('scrl').textContent='الشطيف';$('scrb').style.background='#7fd7ff';buyS()}$('scrb').style.width=Math.round(p*100)+'%'},
+     R3.api.scrub({prog(ph,p){if(ph===2&&!wb.dataset.p2){wb.dataset.p2=1;$('scrt').textContent='🚿 هسي اشطفها بالموية، مرق إصبعك على الصابون';$('scrl').textContent='الشطيف';$('scrb').style.background='#7fd7ff';beep(true)}$('scrb').style.width=Math.round(p*100)+'%'},
        done(ok){washing=false;delete wb.dataset.p2;if(ok){ls.set('rk-dirt',{d:0,red:false});zag('لمعت!');beep(true)}garageView()}})}}
   if($('gname').value!==g.name)$('gname').value=g.name;
   const card=(key,label,price,own,on,extra='')=>`<button class="gi" data-k="${key}" data-p="${price}" aria-pressed="${on}">${extra}${label}<small>${on?'على الركشة':own?'عندك، اضغط عشان تلبسها':`${price} قرش`}</small></button>`;
@@ -993,7 +993,7 @@ function setupView(){
 }
 function zag(t){const z=document.createElement('div');z.className='zag disp';z.textContent=t;document.body.appendChild(z);setTimeout(()=>z.remove(),1600)}
 function au(){if(!snd)return null;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac}catch(e){return null}}
-let BRAW=null,BBUF=null,BDEC=0;try{fetch('snd/buy.mp3').then(r=>r.ok?r.arrayBuffer():null).then(b=>{BRAW=b}).catch(()=>{})}catch(e){}
+let BRAW=null,BBUF=null,BDEC=0;try{fetch('snd/horn.mp3').then(r=>r.ok?r.arrayBuffer():null).then(b=>{BRAW=b}).catch(()=>{})}catch(e){}
 function buyS(){const a=au();if(!a)return;const go=b=>{try{const s=a.createBufferSource(),g=a.createGain();s.buffer=b;g.gain.value=.7;s.connect(g);g.connect(a.destination);s.start()}catch(e){}};
   if(BBUF)return go(BBUF);if(BRAW&&!BDEC){BDEC=1;a.decodeAudioData(BRAW.slice(0),b=>{BBUF=b;go(b)},()=>{BRAW=null})}
   if(!BRAW)try{const t=a.currentTime;[988,1319].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.12,t+i*.08);g.gain.exponentialRampToValueAtTime(.001,t+i*.08+.25);o.connect(g);g.connect(a.destination);o.start(t+i*.08);o.stop(t+i*.08+.3)})}catch(e){}}
