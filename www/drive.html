@@ -72,6 +72,13 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 .best{font-weight:800;color:#7dff9e!important}
 #flash{position:fixed;inset:0;background:#ff3020;opacity:0;pointer-events:none;transition:opacity .3s}
 #load{position:fixed;inset:0;display:grid;place-items:center;font-weight:800;font-size:18px}
+.ctrl .side{display:flex;flex-direction:column;gap:14px;align-items:center}
+.ctrl .ph{width:56px;height:56px}
+.ctrl #pzb{width:56px;height:56px;font-size:28px;background:rgba(20,18,16,.78);color:#fff;box-shadow:0 4px 0 #000;border:2px solid rgba(255,255,255,.35)}
+.ctrl #bk{height:64px!important;padding:0 30px!important;font-size:22px!important}
+.ctrl #bh{height:50px!important;font-size:18px!important}
+.ctrl .mid{gap:14px!important}
+.hud #pz{display:none}
 </style>
 </head>
 <body>
@@ -84,7 +91,7 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 </div>
 <div class="banner" id="station"></div>
 <div class="msg" id="msg"></div>
-<div class="ctrl" hidden id="ctrl"><button id="bl" aria-label="شمال">◀</button><span class="mid"><button id="bh">📢 بوري</button><button id="bk">🛑 فرامل</button></span><button id="br" aria-label="يمين">▶</button></div>
+<div class="ctrl" hidden id="ctrl"><span class="side"><button id="pzb" aria-label="وقف">⏸</button><button id="bl" aria-label="شمال">◀</button></span><span class="mid"><button id="bh">📢 بوري</button><button id="bk">🛑 فرامل</button></span><span class="side"><span class="ph"></span><button id="br" aria-label="يمين">▶</button></span></div>
 
 <div class="over" id="menu" hidden><div class="card">
   <h1>سوق الركشة</h1>
@@ -652,7 +659,7 @@ function honk(){if(state==='menu'){sfx.horn();return}if(state!=='play'||hornCD>0
 $('bl').onpointerdown=e=>{e.preventDefault();move(-1)};$('br').onpointerdown=e=>{e.preventDefault();move(1)};$('bh').onpointerdown=e=>{e.preventDefault();honk()};
 addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='s'){brk(true);e.preventDefault();return}if(e.key==='Escape'||e.key==='p'){state==='pause'?resumeGame():pauseGame();e.preventDefault();return}if(state==='barg'||state==='pause'||state==='police')return;if(e.key==='ArrowLeft'||e.key==='a'){move(-1);e.preventDefault()}else if(e.key==='ArrowRight'||e.key==='d'){move(1);e.preventDefault()}else if(e.key===' '||e.key==='h'){honk();e.preventDefault()}else if(e.key==='Enter'&&(state==='menu'||state==='over'))start()});
 let sx=null,sy=0;stage.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY});stage.addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>28&&Math.abs(dx)>Math.abs(dy)){move(dx>0?1:-1);lastTap=0}else if(Math.abs(dy)>40&&dy<0)honk();else{const n=performance.now();if(n-lastTap<340){honk();lastTap=0}else lastTap=n}});let lastTap=0,braking=false;const bk=$('bk');const brk=on=>{braking=on&&state==='play';bk.classList.toggle('on',braking)};bk.onpointerdown=e=>{e.preventDefault();brk(true)};['pointerup','pointerleave','pointercancel'].forEach(ev=>bk.addEventListener(ev,()=>brk(false)));addEventListener('keyup',e=>{if(e.key==='ArrowDown'||e.key==='s')brk(false)});
-$('pz').onclick=pauseGame;$('resume').onclick=resumeGame;$('restart').onclick=()=>{$('pause').hidden=true;start()};$('quit').onclick=quitGame;
+$('pz').onclick=pauseGame;$('pzb').onclick=pauseGame;$('resume').onclick=resumeGame;$('restart').onclick=()=>{$('pause').hidden=true;start()};$('quit').onclick=quitGame;
 $('go').onclick=start;const goBack=()=>{dirtSave();location.href=new URL('index.html',location.href).href};$('back1').onclick=goBack;$('back3').onclick=goBack;$('back2').onclick=goBack;
 {const g=ls.get('rk-garage',{});if(g&&g.name)$('rkname').textContent='ركشة '+g.name}$('again').onclick=start;
 
