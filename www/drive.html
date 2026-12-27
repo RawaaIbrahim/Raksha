@@ -78,7 +78,6 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 .ctrl #bk{height:64px!important;padding:0 30px!important;font-size:22px!important}
 .ctrl #bh{height:50px!important;font-size:18px!important}
 .ctrl .mid{gap:14px!important}
-.hud #pz{display:none}
 .hud #mute,.hud #mus{display:none}
 .srow{display:flex;gap:10px;margin:6px 0 14px}
 .sopt{flex:1;border:2px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:inherit;font:800 17px Tajawal,sans-serif;border-radius:16px;padding:14px 8px;cursor:pointer}
@@ -91,11 +90,11 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 <p id="load">بنجهز الشارع…</p>
 <div class="hud" hidden id="hud">
   <div class="grp"><span class="chip" id="hearts">❤️❤️❤️</span><span class="chip"><b id="dist">0</b> متر</span></div>
-  <div class="grp"><span class="chip">🪙 <b id="coins">0</b></span><span class="chip">🧍 <b id="pax">0</b></span><button class="chip" id="mute" aria-label="الصوت">🔊</button><button class="chip" id="mus" aria-label="المزيكا">🎵</button><button class="chip" id="pz" aria-label="وقف">⏸</button></div>
+  <div class="grp"><span class="chip">🪙 <b id="coins">0</b></span><span class="chip">🧍 <b id="pax">0</b></span><button class="chip" id="mute" aria-label="الصوت">🔊</button><button class="chip" id="mus" aria-label="المزيكا">🎵</button><button class="chip" id="pz" aria-label="الإعدادات">⚙️</button></div>
 </div>
 <div class="banner" id="station"></div>
 <div class="msg" id="msg"></div>
-<div class="ctrl" hidden id="ctrl"><span class="side"><button id="pzb" aria-label="الإعدادات">⚙️</button><button id="bl" aria-label="شمال">◀</button></span><span class="mid"><button id="bh">📢 بوري</button><button id="bk">🛑 فرامل</button></span><span class="side"><span class="ph"></span><button id="br" aria-label="يمين">▶</button></span></div>
+<div class="ctrl" hidden id="ctrl"><button id="bl" aria-label="شمال">◀</button><span class="mid"><button id="bh">📢 بوري</button><button id="bk">🛑 فرامل</button></span><button id="br" aria-label="يمين">▶</button></div>
 
 <div class="over" id="menu" hidden><div class="card">
   <h1>سوق الركشة</h1>
@@ -666,7 +665,7 @@ function honk(){if(state==='menu'){sfx.horn();return}if(state!=='play'||hornCD>0
 $('bl').onpointerdown=e=>{e.preventDefault();move(-1)};$('br').onpointerdown=e=>{e.preventDefault();move(1)};$('bh').onpointerdown=e=>{e.preventDefault();honk()};
 addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='s'){brk(true);e.preventDefault();return}if(e.key==='Escape'||e.key==='p'){state==='pause'?resumeGame():pauseGame();e.preventDefault();return}if(state==='barg'||state==='pause'||state==='police')return;if(e.key==='ArrowLeft'||e.key==='a'){move(-1);e.preventDefault()}else if(e.key==='ArrowRight'||e.key==='d'){move(1);e.preventDefault()}else if(e.key===' '||e.key==='h'){honk();e.preventDefault()}else if(e.key==='Enter'&&(state==='menu'||state==='over'))start()});
 let sx=null,sy=0;stage.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY});stage.addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>28&&Math.abs(dx)>Math.abs(dy)){move(dx>0?1:-1);lastTap=0}else if(Math.abs(dy)>40&&dy<0)honk();else{const n=performance.now();if(n-lastTap<340){honk();lastTap=0}else lastTap=n}});let lastTap=0,braking=false;const bk=$('bk');const brk=on=>{braking=on&&state==='play';bk.classList.toggle('on',braking)};bk.onpointerdown=e=>{e.preventDefault();brk(true)};['pointerup','pointerleave','pointercancel'].forEach(ev=>bk.addEventListener(ev,()=>brk(false)));addEventListener('keyup',e=>{if(e.key==='ArrowDown'||e.key==='s')brk(false)});
-$('pz').onclick=pauseGame;$('pzb').onclick=pauseGame;$('resume').onclick=resumeGame;$('restart').onclick=()=>{$('pause').hidden=true;start()};$('quit').onclick=quitGame;
+$('pz').onclick=pauseGame;$('resume').onclick=resumeGame;$('restart').onclick=()=>{$('pause').hidden=true;start()};$('quit').onclick=quitGame;
 $('go').onclick=start;const goBack=()=>{dirtSave();location.href=new URL('index.html',location.href).href};$('back1').onclick=goBack;$('back3').onclick=goBack;$('back2').onclick=goBack;
 {const g=ls.get('rk-garage',{});if(g&&g.name)$('rkname').textContent='ركشة '+g.name}$('again').onclick=start;
 
