@@ -79,6 +79,10 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 .ctrl #bh{height:50px!important;font-size:18px!important}
 .ctrl .mid{gap:14px!important}
 .hud #pz{display:none}
+.hud #mute,.hud #mus{display:none}
+.srow{display:flex;gap:10px;margin:6px 0 14px}
+.sopt{flex:1;border:2px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:inherit;font:800 17px Tajawal,sans-serif;border-radius:16px;padding:14px 8px;cursor:pointer}
+.sopt.off{opacity:.55;text-decoration:line-through}
 </style>
 </head>
 <body>
@@ -91,7 +95,7 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 </div>
 <div class="banner" id="station"></div>
 <div class="msg" id="msg"></div>
-<div class="ctrl" hidden id="ctrl"><span class="side"><button id="pzb" aria-label="وقف">⏸</button><button id="bl" aria-label="شمال">◀</button></span><span class="mid"><button id="bh">📢 بوري</button><button id="bk">🛑 فرامل</button></span><span class="side"><span class="ph"></span><button id="br" aria-label="يمين">▶</button></span></div>
+<div class="ctrl" hidden id="ctrl"><span class="side"><button id="pzb" aria-label="الإعدادات">⚙️</button><button id="bl" aria-label="شمال">◀</button></span><span class="mid"><button id="bh">📢 بوري</button><button id="bk">🛑 فرامل</button></span><span class="side"><span class="ph"></span><button id="br" aria-label="يمين">▶</button></span></div>
 
 <div class="over" id="menu" hidden><div class="card">
   <h1>سوق الركشة</h1>
@@ -114,7 +118,8 @@ html,body{margin:0;height:100%;background:#0e0d0b;color:#fff;font-family:Tajawal
 
 <div class="tfbox" id="tfbox" hidden><p>صح ولا كضب؟ ادخل في البوابة الصاح</p><b id="tfq"></b></div>
 <div class="over" id="barg" hidden><div class="card bcard" id="bcard"></div></div>
-<div class="over" id="pause" hidden><div class="card"><h1>واقف ⏸</h1><p>الركشة راكنة جنب الشارع.</p>
+<div class="over" id="pause" hidden><div class="card"><h1>⚙️ الإعدادات</h1><p>الركشة واقفة جنب الشارع لحدي ما ترجع.</p>
+  <div class="srow"><button class="sopt" id="smute"></button><button class="sopt" id="smus"></button></div>
   <button class="big" id="resume">كمل السواقة</button>
   <div class="brow" style="margin-top:10px"><button class="big alt" id="restart">من الأول</button><button class="big alt" id="quit">انزل</button></div>
   <p><button class="back" id="back3">رجوع للعبة الأسئلة</button></p></div></div>
@@ -514,6 +519,8 @@ $('mute').textContent=muted?'🔇':'🔊';
 $('mus').style.opacity=musOn?1:.45;$('mus').onclick=()=>{musOn=!musOn;ls.set('rkd-music',musOn);$('mus').style.opacity=musOn?1:.45;if(musOn&&state==='play')music(true);else music(false)};
 $('mute').onclick=()=>{muted=!muted;ls.set('rkd-mute',muted);$('mute').textContent=muted?'🔇':'🔊';engine(!muted&&state==='play')};
 
+function sLbl(){$('smute').textContent=muted?'🔇 الصوت مقفول':'🔊 الصوت شغال';$('smute').classList.toggle('off',!!muted);$('smus').textContent=musOn?'🎵 المزيكا شغالة':'🎵 المزيكا مقفولة';$('smus').classList.toggle('off',!musOn)}
+$('smute').onclick=()=>{$('mute').click();sLbl()};$('smus').onclick=()=>{$('mus').click();sLbl()};sLbl();
 /* ---------- passengers & true/false (from the questions game) ---------- */
 const PAX=[
 {n:'ست الشاي',f:1,hat:'tob',c:'#e0256f',c2:'#ff8fb8',bg:'#f2c200',hi:['يا ولدي وديني السوق، بس جاوبني دي أول.','قبل ما أنزل، عندي ليك سؤال على حساب الشاي.'],ok:['عليك الله ده شاي على حسابي!','سمح، أشرب كبايتك بالهناء.'],no:['سجمي! أشرب ليك كباية شاي وفكر تاني.','الشاي برد وإنت لسه ما عرفتها؟']},
