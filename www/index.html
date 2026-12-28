@@ -567,7 +567,7 @@ function layersHTML(eq){let s='';const t=SHOP.find(x=>x.id===eq.tassel),st=SHOP.
   return s}
 function rkHTML(){const g=garage();const sel=g.sel.filter(i=>ITEMS[i]&&phraseOwn(i)).slice(0,3);return `<div class="myrk">${g.name?`<p class="myname">ركشة ${esc(g.name)}</p>`:''}<div class="myrk-in">${(()=>{const l=SHOP.find(x=>x.id===(g.eq||{}).led);return l?`<i class="ly led" style="--lc:${l.c[0]}"></i>`:''})()}<img src="img/rk-side.webp" alt="ركشتك">${layersHTML(g.eq||{})}<div class="slots">${sel.map((i,k)=>{const it=ITEMS[i];return `<span class="slot s${k} ${it.f}" style="color:${it.c};text-shadow:2px 2px 0 ${it.s}">${it.t}</span>`}).join('')}</div></div></div>`}
 function honk(id){const a=au();if(!a)return;if(id!=='h-tune'&&id!=='h-two'){buyS();return}try{const t=a.currentTime,seq=id==='h-tune'?[[523,.12],[659,.12],[784,.12],[1047,.25]]:id==='h-two'?[[440,.18],[554,.18],[440,.18],[554,.25]]:[[330,.15],[0,.07],[300,.25]];let o=t;seq.forEach(([f,d])=>{if(f){const os=a.createOscillator(),g=a.createGain();os.type='square';os.frequency.value=f;g.gain.setValueAtTime(.09,o);g.gain.setValueAtTime(0,o+d*.9);os.connect(g);g.connect(a.destination);os.start(o);os.stop(o+d)}o+=d})}catch(e){}}
-function buy(id,price){if(owned().includes(id))return true;if(coins()<price){$('gsub').textContent=`محتاج ${price-coins()} قرش زيادة. جاوب أسئلة أكتر!`;beep(false);return false}addCoins(-price);ls.set('rk-owned',[...owned(),id]);zag('اشتريتها!');beep(true);return true}
+function buy(id,price){if(owned().includes(id))return true;if(coins()<price){$('gsub').textContent=`محتاج ${price-coins()} قرش زيادة. جاوب أسئلة أكتر!`;beep(false);return false}addCoins(-price);ls.set('rk-owned',[...owned(),id]);zag('اشتريتها!');zagS();return true}
 
 const R3=(()=>{let ready=null,api=null;
 const FAM3={ruq:'700 #px "Aref Ruqaa"',kufi:'700 #px "Reem Kufi"',jom:'#px Jomhuria',rak:'#px Rakkas',lal:'#px Lalezar',lem:'700 #px Lemonada'};
@@ -744,8 +744,8 @@ function garageView(){
    if($('gwashb'))$('gwashb').onclick=()=>{if(washing)return;if(coins()<WASH_P){$('gsub').textContent=`محتاج ${WASH_P-coins()} قرش زيادة عشان تجلخها.`;beep(false);return}if(!R3.api||!R3.api.scrub){addCoins(-WASH_P);ls.set('rk-dirt',{d:0,red:false});garageView();return}
      addCoins(-WASH_P);washing=true;$('g3d').scrollIntoView({behavior:'smooth',block:'center'});
      const wb=$('gwash');wb.innerHTML=`<p class="scr" id="scrt">🧽 ليف الركشة بإصبعك، حك عليها لحدي ما تتملي صابون</p><div class="dbar"><span id="scrl">الصابون</span><i><b id="scrb" style="width:0%;background:#fff"></b></i></div>`;
-     R3.api.scrub({prog(ph,p){if(ph===2&&!wb.dataset.p2){wb.dataset.p2=1;$('scrt').textContent='🚿 هسي اشطفها بالموية، مرق إصبعك على الصابون';$('scrl').textContent='الشطيف';$('scrb').style.background='#7fd7ff';beep(true)}$('scrb').style.width=Math.round(p*100)+'%'},
-       done(ok){washing=false;delete wb.dataset.p2;if(ok){ls.set('rk-dirt',{d:0,red:false});zag('لمعت!');beep(true)}garageView()}})}}
+     R3.api.scrub({prog(ph,p){if(ph===2&&!wb.dataset.p2){wb.dataset.p2=1;$('scrt').textContent='🚿 هسي اشطفها بالموية، مرق إصبعك على الصابون';$('scrl').textContent='الشطيف';$('scrb').style.background='#7fd7ff';zagS()}$('scrb').style.width=Math.round(p*100)+'%'},
+       done(ok){washing=false;delete wb.dataset.p2;if(ok){ls.set('rk-dirt',{d:0,red:false});zag('لمعت!');zagS()}garageView()}})}}
   if($('gname').value!==g.name)$('gname').value=g.name;
   const card=(key,label,price,own,on,extra='')=>`<button class="gi" data-k="${key}" data-p="${price}" aria-pressed="${on}">${extra}${label}<small>${on?'على الركشة':own?'عندك، اضغط عشان تلبسها':`${price} قرش`}</small></button>`;
   let html=`<h3 class="gcat">عبارات (لحدي 3)</h3><div class="gitems">${ITEMS.map((it,i)=>card('p'+i,`<span class="${it.f}">${it.t}</span>`,PPRICE[i],phraseOwn(i),g.sel.includes(i))).join('')}</div>`;
@@ -1006,16 +1006,15 @@ function buyS(){const a=au();if(!a)return;const go=b=>{try{const s=a.createBuffe
   if(BBUF)return go(BBUF);if(BRAW&&!BDEC){BDEC=1;a.decodeAudioData(BRAW.slice(0),b=>{BBUF=b;go(b)},()=>{BRAW=null})}
   if(!BRAW)try{const t=a.currentTime;[988,1319].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.12,t+i*.08);g.gain.exponentialRampToValueAtTime(.001,t+i*.08+.25);o.connect(g);g.connect(a.destination);o.start(t+i*.08);o.stop(t+i*.08+.3)})}catch(e){}}
 let ZRAW=null,ZBUF=null,ZDEC=0;try{fetch('snd/zag-s.mp3').then(r=>r.ok?r.arrayBuffer():null).then(b=>{ZRAW=b}).catch(()=>{})}catch(e){}
+function zagS(){const a=au();if(!a)return;if(ZRAW){if(ZBUF){try{const s=a.createBufferSource(),g=a.createGain();s.buffer=ZBUF;g.gain.value=.75;s.connect(g);g.connect(a.destination);s.start()}catch(e){}return}if(!ZDEC){ZDEC=1;a.decodeAudioData(ZRAW.slice(0),b=>{ZBUF=b;zagS()},()=>{ZRAW=null;beep(true)})}return}beep(true)}
 function beep(ok){
   const a=au();if(!a)return;
-  if(ok&&ZRAW){if(ZBUF){try{const s=a.createBufferSource(),g=a.createGain();s.buffer=ZBUF;g.gain.value=.75;s.connect(g);g.connect(a.destination);s.start()}catch(e){}return}if(!ZDEC){ZDEC=1;a.decodeAudioData(ZRAW.slice(0),b=>{ZBUF=b;beep(true)},()=>{ZRAW=null;beep(true)})}return}
   try{
   const t=a.currentTime,o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);
   if(ok){
-    const l=a.createOscillator(),lg=a.createGain();l.frequency.value=17;lg.gain.value=170;l.connect(lg);lg.connect(o.frequency);
-    o.type='triangle';o.frequency.setValueAtTime(1050,t);o.frequency.linearRampToValueAtTime(1250,t+1.1);
-    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.05);g.gain.setValueAtTime(.16,t+.95);g.gain.linearRampToValueAtTime(0,t+1.25);
-    l.start(t);o.start(t);l.stop(t+1.3);o.stop(t+1.3);
+    o.type='sine';o.frequency.setValueAtTime(784,t);o.frequency.setValueAtTime(1175,t+.1);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.02);g.gain.setValueAtTime(.16,t+.22);g.gain.exponentialRampToValueAtTime(.001,t+.45);
+    o.start(t);o.stop(t+.5);
   }else{
     o.type='square';o.frequency.setValueAtTime(330,t);o.frequency.setValueAtTime(290,t+.22);
     g.gain.setValueAtTime(0,t);g.gain.setValueAtTime(.1,t+.01);g.gain.setValueAtTime(0,t+.16);g.gain.setValueAtTime(.1,t+.23);g.gain.setValueAtTime(0,t+.4);
@@ -1066,7 +1065,7 @@ function tvStart(){stopT();left=TVT;$('tvtime').style.width='100%';tm=setInterva
 function newTvQ(){S.ord=shuf([0,1,2,3]);S.phase='q';S.won=null;S.pts=0;render();tvStart()}
 function tvAward(i){if(S.scr!=='tv'||S.phase!=='q'||!S.teams[i])return;stopT();const pts=100+Math.round(left*4);S.teams[i].score+=pts;S.teams[i].right++;S.won=i;S.pts=pts;S.phase='reveal';zag(rnd(['لولولولولي!','مكنة!','ده الكلام!']));beep(true);render()}
 function tvReveal(){if(S.scr!=='tv'||S.phase!=='q')return;stopT();S.won=null;S.phase='reveal';beep(false);render()}
-function tvNext(){if(S.scr!=='tv'||S.phase!=='reveal')return;if(S.i>=S.seq.length-1){S.scr='tvend';stopT();zag('لولولولولي!');beep(true);beep(true);render();return}S.i++;newTvQ()}
+function tvNext(){if(S.scr!=='tv'||S.phase!=='reveal')return;if(S.i>=S.seq.length-1){S.scr='tvend';stopT();zag('لولولولولي!');beep(true);render();return}S.i++;newTvQ()}
 function tvPlay(names){stopT();S=fresh('team',names);S.mode='tv';S.scr='tv';SS=STOPS;S.seq=STOPS.map((s,i)=>({st:i,qi:Math.floor(Math.random()*s.q.length)}));S.i=0;au();newTvQ()}
 function tvRender(){
   show('tv');
